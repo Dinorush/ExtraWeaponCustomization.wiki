@@ -9,7 +9,7 @@ Upon launch, EWC will generate a template file in your datablock path that conta
   - [Object]
     - `ArchetypeID` [int]: ID of the Archetype datablock to modify.
     - `Name` [string]: Solely exists to help organize the file. Has no other use.
-    - `Properties` [List[Property]]: A list of property objects.
+    - `Properties` [List[Object]]: A list of property objects.
       - [Object]
         - `Name` [string]: Name of the property to add.
         - Additional fields may be modified, depending on the property.
