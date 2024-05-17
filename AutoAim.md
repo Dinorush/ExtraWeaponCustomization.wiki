@@ -54,7 +54,7 @@ Resets the lock progress when acquiring a new target.
 
 ### RequireLock
 
-Requires the weapon to have a lock before it can shoot.
+Requires the weapon to have a lock before it can shoot. Burst weapons still fire their full burst even if the lock is lost partway.
 - Type: bool
 - Default: false
 
