@@ -2,19 +2,29 @@ When the trigger condition occurs, grants or takes away ammo from the clip and/o
 
 # Fields
 
-### ClipChange | Clip `[int: 0]`
-
+### ClipChange
 The amount of bullets to add to the clip. Negative numbers take away bullets instead. Can never grant more than the clip size.
+- Alt. Names: Clip
+- Type: int
+- Default: 0
 
-### ReserveChange | Reserve `[int: 0]`
+### ReserveChange
 
 The amount of bullets to add to reserves. Negative numbers take away bullets instead. Can never grant more than the maximum reserve capacity.
+- Alt. Names: Reserve
+- Type: int
+- Default: 0
 
-### ReserveChange | Reserve `[bool: false]`
+### PullFromReserve
 
 Reduces reserve ammo by the amount changed on the clip. If the change is negative, ammo is added to reserves instead.
+- Type: bool
+- Default: false
 
-### TriggerType | Trigger `[TriggerType: Invalid]`
+### TriggerType
 
 The trigger condition for this effect.
 
+- Alt. Names: Trigger
+- Type: TriggerType
+- Default: Invalid
