@@ -1,0 +1,61 @@
+Causes bullets to create explosions where they land. Explosions damage the nearest limb to their position and are affected by its weakspot and armor multipliers. The damage falloff of the original hit is also applied. The explosion itself has linear damage falloff between its inner and outer radii.
+
+# Fields
+
+### MaxDamage
+
+The maximum damage dealt.
+- Type: float
+- Default: 0
+
+### MinDamage
+
+The minimum damage dealt.
+- Type: float
+- Default: 0
+
+### InnerRadius
+
+The radius from the explosion within which maximum damage is dealt. Must be smaller than or equal to Radius.
+- Alt. Names: MinRadius
+- Type: float
+- Default: 0
+
+### Radius
+
+The maximum radius from the explosion within which damage is dealt.
+- Alt. Names: MaxRadius
+- Type: float
+- Default: 0
+
+### PrecisionMult
+
+The precision multiplier when damaging a weakspot. Cannot deal less than non-weakspot damage.
+- Alt. Names: Precision
+- Type: float
+- Default: 0
+
+### StaggerMult
+
+The stagger multiplier. If set to 0, will not flinch enemies.
+- Alt. Names: Stagger
+- Type: float
+- Default: 0
+
+### IgnoreFalloff
+
+Ignores damage falloff (from the original hit, not explosion falloff) when calculating damage.
+- Type: bool
+- Default: false
+
+### DamageLimb
+
+Damages the limb that the explosion hit. If disabled, the damage dealt is still affected by armor and weakspot multipliers.
+- Type: bool
+- Default: false
+
+### IgnoreArmor
+
+Ignores armor when calculating damage dealt.
+- Type: bool
+- Default: false
