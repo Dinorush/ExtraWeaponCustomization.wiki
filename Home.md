@@ -26,7 +26,7 @@ Applies a damage modifier unique to each target. [Hits only]
 ### DamageOverTime
 Applies a damage over time effect. [Hits only]
 ### FireRateMod
-Applies a fire rate modifier.
+Applies a fire rate modifier. [Automatic weapons only]
 
 # Traits
 ### Ammopack Refill
