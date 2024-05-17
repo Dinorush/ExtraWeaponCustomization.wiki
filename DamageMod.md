@@ -1,4 +1,4 @@
-When the trigger condition occurs, grants a damage modifier for a duration. Only affects direct damage (i.e. DamageOverTime and Explosion are unaffected).
+When the trigger condition occurs, grants a damage modifier for a duration. Only affects direct damage (i.e. DamageOverTime and Explosive are unaffected).
 
 # Fields
 
