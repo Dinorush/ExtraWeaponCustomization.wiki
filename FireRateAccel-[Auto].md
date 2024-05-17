@@ -1,0 +1,48 @@
+Modifies the fire rate of the weapon as the trigger is held. Compatible with FireRateMod, which is multiplied on top of the fire rate determined by this trait.
+
+# Fields
+
+### EndShotDelay
+
+The shot delay to reach when acceleration is finished. It can be higher than the initial shot delay. Equivalent in effect to EndFireRate; only one needs to be set.
+- Alt. Names: AccelShotDelay
+- Type: Float
+- Default: 1
+
+### EndFireRate
+
+The fire rate in shots per second to reach when acceleration is finished. It can be lower than the initial fire rate. Equivalent in effect to EndShotDelay; only one needs to be set.
+- Alt. Names: AccelFireRate
+- Type: Float
+- Default: 1
+
+### AccelTime
+
+The time in seconds to reach full acceleration.
+- Type: Float
+- Default: 1
+
+### AccelExponent
+
+The exponent to apply to the acceleration/deceleration curve.
+- Type: Float
+- Default: 1
+
+### DecelTime
+
+The time in seconds to fully decelerate when not firing.
+- Type: Float
+- Default: 0.001
+
+### DecelDelay
+
+The time in seconds before deceleration begins.
+- Type: Float
+- Default: 0.001
+
+### ResetTriggerType
+
+Resets acceleration to 0 instantly when the trigger condition occurs.
+- Alt. Names: ResetTrigger, TriggerType, Trigger
+- Type: TriggerType
+- Default: Invalid
