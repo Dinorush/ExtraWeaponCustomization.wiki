@@ -1,0 +1,66 @@
+Upon hitting an enemy, applies a damage over time effect for a duration. These can stack and are affected by the damage falloff of the original hit. The damage is affected by armor and weakspots and does not cause flinch (but can still stagger).
+
+# Fields
+
+### TotalDamage
+
+The total damage to deal over the duration.
+- Alt. Names: Damage
+- Type: float
+- Default: 0
+
+### PrecisionMult
+
+The precision multiplier of the effect when applied to a weakspot. Cannot deal less than non-weakspot damage.
+- Alt. Names: Precision
+- Type: float
+- Default: 0
+
+### StaggerMult
+
+The stagger multiplier of the effect.
+- Alt. Names: Stagger
+- Type: float
+- Default: 0
+
+### Duration
+
+The length of time in seconds that the effect lasts.
+- Type: float
+- Default: 0
+
+### TickRate
+
+The number of times damage is dealt per second.
+
+- Alt. Names: HitRate
+- Type: float
+- Default: 2
+
+### Stacks
+
+Allows multiple damage over time instances to apply to the same enemy. If disabled, consecutive hits will refresh the duration and move the effect to the last limb hit.
+
+- Type: bool
+- Default: true
+
+### IgnoreFalloff
+
+Ignores damage falloff when calculating damage dealt.
+
+- Type: bool
+- Default: false
+
+### DamageLimb
+
+Damages the limb that the effect was applied to. If disabled, the damage dealt is still affected by armor and weakspot multipliers from the limb it hit.
+
+- Type: bool
+- Default: true
+
+### IgnoreArmor
+
+Ignores armor when calculating damage dealt.
+
+- Type: bool
+- Default: false
