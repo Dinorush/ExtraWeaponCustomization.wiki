@@ -1,0 +1,78 @@
+Highly configurable system that adds a lock-on system. Locks are acquired automatically when aiming near enemies. While a lock is acquired, bullets are automatically aimed towards the target.
+
+# Fields
+
+### HipActive
+
+Allows utilizing Auto Aim locks from the hip. If disabled, can still acquire locks.
+- Alt. Names: Hip
+- Type: boolean
+- Default: false
+
+### AimActive
+
+Allows utilizing Auto Aim locks while aiming. If disabled, can still acquire locks.
+- Alt. Names: Aim
+- Type: boolean
+- Default: true
+
+### Angle
+
+The angle within which targets are detected. This represents the angle from the reticle, not the entire angle (e.g. a value of 90 covers 180 degrees).
+- Type: float
+- Default: 0
+
+### Range
+
+The range in meters within which targets are detected.
+- Type: float
+- Default: 0
+
+### LockTime
+
+The time in seconds it takes to acquire a lock.
+- Type: float
+- Default: 0
+
+### LockDecayTime
+
+The time in seconds it takes to lose all lock progress when no target exists.
+- Type: float
+- Default: 0
+
+### StayOnTarget
+
+Forces the lock to stay on its current target until they are no longer valid.
+- Type: bool
+- Default: false
+
+### ResetOnNewTarget
+
+Resets the lock progress when acquiring a new target.
+- Type: bool
+- Default: false
+
+### RequireLock
+
+Requires the weapon to have a lock before it can shoot.
+- Type: bool
+- Default: false
+
+### TagOnly
+
+Requires targets to be tagged before they can be locked.
+- Type: bool
+- Default: false
+
+### IgnoreInvisibility
+
+Allows locking onto untagged shadows (or invisible enemies with EEC). Incompatible with TagOnly.
+- Alt. Names: IgnoreInvis
+- Type: bool
+- Default: false
+
+### TargetBody
+
+Locks only aim for the body of targets.
+- Type: bool
+- Default: false
