@@ -14,7 +14,7 @@ Upon launch, EWC will generate a template file in your datablock path that conta
         - `Name` [string]: Name of the property to add.
         - Additional fields may be modified, depending on the property.
 
-Although the template and this wiki use the original names of properties and their fields, they are space- and case-insensitive (TriggerType and StackType values are only case-insensitive).
+Although the template and this wiki use the original names of properties and their fields, they are space- and case-insensitive.
 
 The following is a list of the properties. For additional documentation on these and their fields, see their individual pages.
 
