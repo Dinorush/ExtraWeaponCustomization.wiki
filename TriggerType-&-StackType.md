@@ -4,10 +4,6 @@ Enum used to determine what triggers an effect.
 
 ## Values
 
-### Invalid
-
-Invalid trigger type. Will never occur.
-
 ### OnFire
 
 Triggers after a shot is fired. Does not take effect on the shot that triggered it.
