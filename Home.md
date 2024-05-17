@@ -14,34 +14,36 @@ Upon launch, EWC will generate a template file in your datablock path that conta
         - `Name` [string]: Name of the property to add.
         - Additional fields may be modified, depending on the property.
 
+Although the template and this wiki use the original names of properties and their fields, they are space- and case-insensitive (TriggerType and StackType values are only case-insensitive).
+
 The following is a list of the properties. For additional documentation on these and their fields, see their individual pages.
 
 # Effects
-### AmmoMod
+### [Ammo Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoMod)
 Modifies the magazine/reserve ammo counts.
-### DamageMod
+### [Damage Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageMod)
 Applies a damage modifier.
-### DamageModPerTarget
+### [Damage Mod Per Target](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageModPerTarget)
 Applies a damage modifier unique to each target. [Hits only]
-### DamageOverTime
+### [Damage Over Time](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageOverTime)
 Applies a damage over time effect. [Hits only]
-### FireRateMod
+### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod-%5BAuto%5D)
 Applies a fire rate modifier. [Automatic weapons only]
 
 # Traits
-### Ammopack Refill
+### [Ammopack Refill](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmopackRefill)
 Specify the % of reserves ammopacks refill.
-### Auto Aim
+### [Auto Aim](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoAim)
 Automatically fire toward targets.
-### Auto Burst
-Hold the trigger to fire. [Burst weapons only]
-### Enforce Fire Rate
+### [Auto Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoTrigger-%5BSemi,-Burst%5D)
+Hold the trigger to fire. [Semi or Burst weapons only]
+### [Enforce Fire Rate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BAuto%5D)
 Increases damage/ammo cost when FPS is lower than fire rate. [Automatic weapons only]
-### Explosive
+### [Explosive](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Explosive)
 Causes explosions where bullets land.
-### Fire Rate Acceleration
+### [Fire Rate Accel](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateAccel-%5BAuto%5D)
 Fire rate changes as the trigger is held. [Automatic weapons only]
-### Hold Burst
+### [Hold Burst](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BBurst%5D)
 Releasing the trigger ends a burst early. [Burst weapons only]
-### Reserve Clip
+### [Reserve Clip](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReserveClip)
 Combines reserve ammo with the magazine.
