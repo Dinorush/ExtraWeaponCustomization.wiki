@@ -3,16 +3,16 @@ When the trigger condition occurs, grants or takes away ammo from the clip and/o
 # Fields
 
 ### ClipChange
-The amount of bullets to add to the clip. Negative numbers take away bullets instead. Can never grant more than the clip size.
+The amount of bullets to add to the clip. Decimal values accrue in the background until a whole number is reached. Negative numbers take away bullets instead. Can never grant more than the clip size.
 - Alt. Names: Clip
-- Type: int
+- Type: float
 - Default: 0
 
 ### ReserveChange
 
-The amount of bullets to add to reserves. Negative numbers take away bullets instead. Can never grant more than the maximum reserve capacity.
+The amount of bullets to add to reserves. Decimal values accrue in the background until a whole number is reached. Negative numbers take away bullets instead. Can never grant more than the maximum reserve capacity.
 - Alt. Names: Reserve
-- Type: int
+- Type: float
 - Default: 0
 
 ### PullFromReserve
