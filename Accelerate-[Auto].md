@@ -1,4 +1,4 @@
-Modifies the fire rate of the weapon as the trigger is held. Compatible with FireRateMod, which is multiplied on top of the fire rate determined by this trait.
+Modifies the fire rate or damage of the weapon as the trigger is held. Compatible with FireRateMod, which is multiplied on top of the fire rate determined by this trait.
 
 # Fields
 
@@ -13,6 +13,13 @@ The shot delay to reach when acceleration is finished. It can be higher than the
 
 The fire rate in shots per second to reach when acceleration is finished. It can be lower than the initial fire rate. Equivalent in effect to EndShotDelay; only one needs to be set.
 - Alt. Names: AccelFireRate
+- Type: Float
+- Default: 1
+
+### EndDamageMod
+
+The damage modifier to reach when acceleration is finished. It is a direct multiplier to damage.
+- Alt. Names: AccelDamageMod
 - Type: Float
 - Default: 1
 
