@@ -33,6 +33,8 @@ Causes explosions where bullets land. [Hits only]
 Applies a fire rate modifier. [Automatic weapons only]
 
 # Traits
+### [Accelerate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate-%5BAuto%5D)
+Fire rate and/or damage changes as the trigger is held. [Automatic weapons only]
 ### [Ammopack Refill](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmopackRefill)
 Specify the % of reserves ammopacks refill.
 ### [Auto Aim](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoAim)
@@ -41,8 +43,6 @@ Automatically fire toward targets.
 Hold the trigger to fire. [Semi or Burst weapons only]
 ### [Enforce Fire Rate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BAuto%5D)
 Increases damage/ammo cost when FPS is lower than fire rate. [Automatic weapons only]
-### [Accelerate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate-%5BAuto%5D)
-Fire rate and/or damage changes as the trigger is held. [Automatic weapons only]
 ### [Hold Burst](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BBurst%5D)
 Releasing the trigger ends a burst early. [Burst weapons only]
 ### [Reserve Clip](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReserveClip)
