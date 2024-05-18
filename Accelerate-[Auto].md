@@ -50,6 +50,6 @@ The time in seconds before deceleration begins.
 ### ResetTriggerType
 
 Resets acceleration to 0 instantly when the trigger condition occurs.
-- Alt. Names: ResetTrigger, TriggerType, Trigger
+- Alt. Names: ResetTrigger
 - Type: TriggerType
 - Default: Invalid
