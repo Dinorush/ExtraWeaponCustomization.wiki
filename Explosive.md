@@ -1,4 +1,4 @@
-Causes bullets to create explosions where they land. Explosions damage the nearest limb to their position and are affected by its weakspot and armor multipliers. The damage falloff of the original hit is also applied. The explosion itself has linear damage falloff between its inner and outer radii.
+Causes bullets to create explosions where they land. Explosions damage the nearest limb to their position and are affected by its weakspot and armor multipliers. It has linear damage falloff between its inner and outer radii. The damage falloff of the original hit is also applied.
 
 # Fields
 
