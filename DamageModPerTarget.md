@@ -26,6 +26,6 @@ Determines how multiple damage modifiers stack.
 
 Clears out existing damage multiplier stacks when this trigger condition occurs.
 
-Alt. Names: ResetTrigger
-Type: TriggerType
-Default: Invalid
+- Alt. Names: ResetTrigger
+- Type: TriggerType
+- Default: Invalid
