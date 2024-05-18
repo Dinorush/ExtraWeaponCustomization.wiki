@@ -11,7 +11,16 @@ Triggers after a shot is fired. Does not take effect on the shot that triggered 
 
 ### OnHit
 
+Triggers after a shot or explosion hits an enemy. Does not take effect on the hit that triggered it.
+
+### OnHitBullet
+
 Triggers after a shot hits an enemy. Does not take effect on the hit that triggered it.
+
+### OnHitExplosive
+
+Triggers after an explosion hits an enemy. Does not take effect on the hit that triggered it.
+- Alt. Names: OnHitExplo
 
 ### OnKill
 
