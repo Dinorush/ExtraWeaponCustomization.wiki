@@ -1,4 +1,4 @@
-Upon hitting an enemy, grants a damage modifier specific to that enemy for a duration. Only affects direct damage (i.e. DamageOverTime and Explosive are unaffected).
+Upon hitting an enemy, grants a damage modifier specific to that enemy for a duration.
 
 # Fields
 
