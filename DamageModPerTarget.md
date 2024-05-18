@@ -22,6 +22,14 @@ Determines how multiple damage modifiers stack.
 - Type: StackType
 - Default: None
 
+### TriggerType
+
+The trigger condition for this effect.
+
+- Alt. Names: Trigger
+- Type: TriggerType - OnHit | OnHitBullet | OnHitExplosive
+- Default: OnHit
+
 ### ResetTriggerType
 
 Clears out existing damage multiplier stacks when this trigger condition occurs.
