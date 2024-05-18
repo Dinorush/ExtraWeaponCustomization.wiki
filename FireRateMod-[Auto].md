@@ -29,3 +29,11 @@ The trigger condition for this effect.
 - Alt. Names: Trigger
 - Type: TriggerType
 - Default: Invalid
+
+### ResetTriggerType
+
+Clears out existing fire rate multiplier stacks when this trigger condition occurs.
+
+- Alt. Names: ResetTrigger
+- Type: TriggerType
+- Default: Invalid
