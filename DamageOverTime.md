@@ -1,4 +1,4 @@
-Upon hitting an enemy, applies a damage over time effect for a duration. These can stack, are affected by the damage falloff of the original hit, and are affected by damage modifiers at the time of firing. The damage is affected by armor and weakspots and does not cause flinch (but can still stagger). If applied by an explosion, damage is affected by both damage falloff of the original shot and the explosion falloff.
+Upon hitting an enemy, applies a damage over time effect for a duration. These can stack, are affected by the damage falloff of the original hit, and are affected by damage modifiers at the time of firing. The damage is affected by armor and weakspots and does not cause flinch (but can still stagger). If applied by an explosion, damage is affected by both damage falloff of the original shot and the explosion falloff. *Note*: The first damage tick does not occur instantly.
 
 # Fields
 
@@ -25,7 +25,7 @@ The stagger multiplier of the effect.
 
 ### Duration
 
-The length of time in seconds that the effect lasts.
+The length of time in seconds that the effect lasts. If Duration * TickRate is not a whole number, it is rounded down.
 - Type: float
 - Default: 0
 
