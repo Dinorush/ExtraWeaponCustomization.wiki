@@ -29,3 +29,11 @@ The trigger condition for this effect.
 - Alt. Names: Trigger
 - Type: TriggerType
 - Default: Invalid
+
+### ResetTriggerType
+
+Clears out existing damage multiplier stacks when this trigger condition occurs.
+
+- Alt. Names: Trigger
+- Type: ResetTrigger
+- Default: Invalid
