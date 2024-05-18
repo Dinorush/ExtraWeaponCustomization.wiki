@@ -34,6 +34,6 @@ The trigger condition for this effect.
 
 Clears out existing damage multiplier stacks when this trigger condition occurs.
 
-- Alt. Names: Trigger
-- Type: ResetTrigger
+- Alt. Names: ResetTrigger
+- Type: TriggerType
 - Default: Invalid
