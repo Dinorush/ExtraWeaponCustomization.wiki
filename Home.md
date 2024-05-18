@@ -27,6 +27,8 @@ Applies a damage modifier.
 Applies a damage modifier unique to each target. [Hits only]
 ### [Damage Over Time](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageOverTime)
 Applies a damage over time effect. [Hits only]
+### [Explosive](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Explosive)
+Causes explosions where bullets land. [Hits only]
 ### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod-%5BAuto%5D)
 Applies a fire rate modifier. [Automatic weapons only]
 
@@ -39,10 +41,8 @@ Automatically fire toward targets.
 Hold the trigger to fire. [Semi or Burst weapons only]
 ### [Enforce Fire Rate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BAuto%5D)
 Increases damage/ammo cost when FPS is lower than fire rate. [Automatic weapons only]
-### [Explosive](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Explosive)
-Causes explosions where bullets land.
-### [Fire Rate Accel](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateAccel-%5BAuto%5D)
-Fire rate changes as the trigger is held. [Automatic weapons only]
+### [Accelerate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate-%5BAuto%5D)
+Fire rate and/or damage changes as the trigger is held. [Automatic weapons only]
 ### [Hold Burst](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BBurst%5D)
 Releasing the trigger ends a burst early. [Burst weapons only]
 ### [Reserve Clip](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReserveClip)
