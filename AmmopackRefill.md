@@ -5,6 +5,6 @@ Modifies the amount of ammunition received when using an ammo pack.
 ### AmmoRefillRel
 
 The fraction of reserves to refill. (e.g. 0.2 = 20%)
-- Alt. Names: AmmoRefill, AmmoRel, Ammo
+- Alt. Names: RefillRel, AmmoRel
 - Type: float
 - Default: 0.2
