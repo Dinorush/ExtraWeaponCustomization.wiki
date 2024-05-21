@@ -72,3 +72,10 @@ The trigger condition for this effect.
 - Alt. Names: Trigger
 - Type: TriggerType - OnHit | OnHitBullet | OnHitExplosive
 - Default: OnHit
+
+### IgnoreDamageMods
+
+Ignores damage modifiers when calculating damage dealt.
+- Alt. Names: IgnoreDamageMod
+- Type: bool
+- Default: false
