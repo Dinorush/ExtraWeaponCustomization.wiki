@@ -22,9 +22,20 @@ Triggers after a shot hits an enemy. Does not take effect on the hit that trigge
 Triggers after an explosion hits an enemy. Does not take effect on the hit that triggered it.
 - Alt. Names: OnHitExplo
 
+### OnPrecisionHit
+
+Triggers after hitting an enemy weakpoint. Does not take effect on the hit that triggered it.
+- Alt. Names: OnPrecHit
+- Has same variations as OnHit, e.g. OnPrecisionHitBullet
+
 ### OnKill
 
 Triggers after killing an enemy.
+
+### OnPrecisionKill
+
+Triggers after killing an enemy with a weakspot hit.
+- Alt. Names: OnPrecKill
 
 ### OnReload
 
@@ -42,7 +53,7 @@ Modifiers do not stack. Applying a new modifier refreshes the duration. Total mo
 
 ### Add
 
-Modifiers stack additively. Total modifier is `1 + [Sum of modifiers]`.
+Modifiers stack additively. Total modifier is `[1 + (Modifier - 1) * Num of Modifiers]`.
 
 ### Multiply
 
