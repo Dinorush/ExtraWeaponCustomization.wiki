@@ -1,4 +1,4 @@
-When the trigger condition occurs, grants a fire rate modifier for a duration. Only works correctly for fully automatic weapons.
+When the trigger condition occurs, grants a fire rate modifier for a duration. Burst weapons have burst delay reduced proportionally (as long as shot delay > 0).
 
 # Fields
 
@@ -7,6 +7,12 @@ When the trigger condition occurs, grants a fire rate modifier for a duration. O
 The fire rate multiplier to apply. The exact calculation depends on StackType.
 - Type: float
 - Default: 1
+
+### Cap
+
+The maximum or minimum total modifier if above or below 1 respectively.
+- Type: float
+- Default: 0
 
 ### Duration
 
