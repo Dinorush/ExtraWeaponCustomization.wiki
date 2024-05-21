@@ -16,7 +16,7 @@ If no custom files exist, EWC will generate a template file in your datablock pa
 
 Although the template and this wiki use the original names of properties and their fields, they are space- and case-insensitive.
 
-You may create any number of json files within the ExtraWeaponCustomization folder with any name you want. Additionally, on-the-fly edits are supported - you do not need to reboot or even swap off/on the weapon.
+You may create any number of JSON files within the ExtraWeaponCustomization folder with any name you want. Additionally, on-the-fly edits are supported - you do not need to reboot or even swap off/on the weapon.
 
 The following is a list of the properties. For additional documentation on these and their fields, see their individual pages.
 
