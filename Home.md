@@ -3,7 +3,7 @@ ExtraWeaponCustomization allows rundown developers to modify their guns with sev
 - Effects: Trigger on a condition, can have multiple of the same type on the same weapon.
 - Traits: Modify the innate behavior of a weapon. Can only have one of each.
 
-Upon launch, EWC will generate a template file in your datablock path that contains one of every possibly property with all fields listed. The structure is:
+If no custom files exist, EWC will generate a template file in your datablock path that contains one of every possibly property with all fields listed. The structure is:
 
 - [List[Object]]: A list of custom weapon data objects.
   - [Object]
@@ -15,6 +15,8 @@ Upon launch, EWC will generate a template file in your datablock path that conta
         - Additional fields may be modified, depending on the property.
 
 Although the template and this wiki use the original names of properties and their fields, they are space- and case-insensitive.
+
+You may create any number of json files within the ExtraWeaponCustomization folder with any name you want. Additionally, on-the-fly edits are supported - you do not need to reboot or even swap off/on the weapon.
 
 The following is a list of the properties. For additional documentation on these and their fields, see their individual pages.
 
