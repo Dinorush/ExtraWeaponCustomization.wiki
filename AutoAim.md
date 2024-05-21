@@ -76,3 +76,10 @@ Allows locking onto untagged shadows (or invisible enemies with EEC). Incompatib
 Locks only aim for the body of targets.
 - Type: bool
 - Default: false
+
+### FavorLookPoint
+
+Prioritizes the user's aim if they are looking directly at an enemy.
+- Alt. Names: FavourLookPoint
+- Type: bool
+- Default: false
