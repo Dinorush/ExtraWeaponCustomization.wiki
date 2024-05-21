@@ -1,4 +1,4 @@
-Modifies the fire rate or damage of the weapon as the trigger is held. Compatible with FireRateMod, which is multiplied on top of the fire rate determined by this trait.
+Modifies the fire rate or damage of the weapon with continuous fire. Burst weapons have burst delay reduced proportionally to fire rate increase. Compatible with FireRateMod, which is multiplied on top of the fire rate determined by this trait.
 
 # Fields
 
@@ -43,9 +43,9 @@ The time in seconds to fully decelerate when not firing.
 
 ### DecelDelay
 
-The time in seconds before deceleration begins.
+The time in seconds before deceleration begins. The timer starts after the weapon is next able to shoot.
 - Type: Float
-- Default: 0.001
+- Default: 0
 
 ### ResetTriggerType
 
