@@ -8,6 +8,12 @@ The damage multiplier to apply. The exact calculation depends on StackType.
 - Type: float
 - Default: 1
 
+### Cap
+
+If above 1, the maximum total modifier. If below 0, the minimum total modifier. Unused if below 0.
+- Type: float
+- Default: -1
+
 ### Duration
 
 The length of time in seconds that the modifier lasts.
