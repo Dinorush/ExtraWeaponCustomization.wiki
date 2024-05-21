@@ -8,6 +8,12 @@ The damage multiplier to apply. The exact calculation depends on StackType.
 - Type: float
 - Default: 1
 
+### Cap
+
+The maximum or minimum total modifier if above or below 1 respectively.
+- Type: float
+- Default: 0
+
 ### Duration
 
 The length of time in seconds that the modifier lasts.
@@ -27,7 +33,7 @@ Determines how multiple damage modifiers stack.
 The trigger condition for this effect.
 
 - Alt. Names: Trigger
-- Type: TriggerType - OnHit | OnHitBullet | OnHitExplosive
+- Type: TriggerType - OnHit or any variant
 - Default: OnHit
 
 ### ResetTriggerType
