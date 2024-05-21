@@ -30,11 +30,11 @@ Applies a damage over time effect. [Hits only]
 ### [Explosive](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Explosive)
 Causes explosions where bullets land. [Bullet fired only]
 ### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod-%5BAuto%5D)
-Applies a fire rate modifier. [Automatic weapons only]
+Applies a fire rate modifier.
 
 # Traits
 ### [Accelerate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate-%5BAuto%5D)
-Fire rate and/or damage changes as the trigger is held. [Automatic weapons only]
+Fire rate and/or damage changes with continuous fire.
 ### [Ammopack Refill](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmopackRefill)
 Specify the % of reserves ammopacks refill.
 ### [Auto Aim](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoAim)
