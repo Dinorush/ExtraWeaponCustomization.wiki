@@ -59,3 +59,10 @@ Damages the limb that the explosion hit. If disabled, the damage dealt is still 
 Ignores armor when calculating damage dealt.
 - Type: bool
 - Default: false
+
+### IgnoreDamageMods
+
+Ignores damage modifiers when calculating damage dealt.
+- Alt. Names: IgnoreDamageMod
+- Type: bool
+- Default: false
