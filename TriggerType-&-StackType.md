@@ -11,7 +11,7 @@ Triggers after a shot is fired. Does not take effect on the shot that triggered 
 
 ### OnHit
 
-Triggers after a shot or explosion hits an enemy. Does not take effect on the hit that triggered it, but affects consecutive hits on piercing shots.
+Triggers after a shot or explosion hits an enemy. Does not take effect on the hit that triggered it, but affects following hits on piercing shots.
 
 ### OnHitBullet
 
