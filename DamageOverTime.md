@@ -1,4 +1,4 @@
-Upon hitting an enemy, applies a damage over time effect for a duration. These can stack, are affected by the damage falloff of the original hit, and are affected by damage modifiers at the time of firing. The damage is affected by armor and weakspots and does not cause flinch (but can still stagger). If applied by an explosion, damage is affected by both damage falloff of the original shot and the explosion falloff. *Note*: The first damage tick does not occur instantly.
+Upon hitting an enemy, applies a damage over time effect for a duration. These can stack, are affected by the damage falloff and backstab bonus of the original hit, and are affected by damage modifiers at the time of firing. The damage is affected by armor and weakspots and does not cause flinch (but can still stagger). If applied by an explosion, damage is affected by both damage falloff of the original shot and the explosion falloff. *Note*: The first damage tick does not occur instantly.
 
 # Fields
 
@@ -62,6 +62,13 @@ Damages the limb that the effect was applied to. If disabled, the damage dealt i
 
 Ignores armor when calculating damage dealt.
 
+- Type: bool
+- Default: false
+
+### IgnoreBackstab
+
+Ignores backstab bonus when calculating damage dealt.
+- Alt. Names: IgnoreBackDamage, IgnoreBackBonus
 - Type: bool
 - Default: false
 
