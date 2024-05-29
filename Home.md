@@ -34,7 +34,7 @@ Causes explosions where bullets land. [Bullet fired]
 ### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod)
 Applies a fire rate modifier.
 ### [Trigger Type & Stack Type](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TriggerType-&-StackType)
-Enum for determining effect stacking behavior or trigger conditions.
+Enums for determining trigger conditions or effect stacking behavior.
 
 # Traits
 ### [Accelerate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate)
