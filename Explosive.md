@@ -1,4 +1,4 @@
-Causes bullets to create explosions where they land. Explosions damage the nearest limb to their position and are affected by its weakspot and armor multipliers. It has linear damage falloff between its inner and outer radii. The damage falloff of the original hit is also applied. *Note*: On direct hits, explosion damage is applied before direct damage.
+Causes bullets to create explosions where they land. Explosions damage the nearest limb to their position and are affected by its weakspot and armor multipliers. It has linear damage falloff between its inner and outer radii. The damage falloff of the original hit is also applied. *Note*: On host direct hits, explosion damage is applied before direct damage.
 
 # Fields
 
@@ -57,6 +57,13 @@ Damages the limb that the explosion hit. If disabled, the damage dealt is still 
 ### IgnoreArmor
 
 Ignores armor when calculating damage dealt.
+- Type: bool
+- Default: false
+
+### IgnoreBackstab
+
+Ignores backstab bonus when calculating damage dealt.
+- Alt. Names: IgnoreBackDamage, IgnoreBackBonus
 - Type: bool
 - Default: false
 
