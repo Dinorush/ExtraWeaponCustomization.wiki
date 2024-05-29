@@ -26,11 +26,11 @@ Modifies the magazine/reserve ammo counts.
 ### [Damage Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageMod)
 Applies a damage modifier.
 ### [Damage Mod Per Target](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageModPerTarget)
-Applies a damage modifier unique to each target. [Hits only]
+Applies a damage modifier unique to each target. [On Hit, On Damage]
 ### [Damage Over Time](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageOverTime)
-Applies a damage over time effect. [Hits only]
+Applies a damage over time effect. [On Hit]
 ### [Explosive](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Explosive)
-Causes explosions where bullets land. [Bullet fired only]
+Causes explosions where bullets land. [Bullet fired]
 ### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod)
 Applies a fire rate modifier.
 ### [Trigger Type & Stack Type](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TriggerType-&-StackType)
