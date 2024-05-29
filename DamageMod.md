@@ -26,7 +26,15 @@ Determines how multiple damage modifiers stack.
 
 - Alt. Names: Stack
 - Type: StackType
-- Default: None
+- Default: Add
+
+### StackLayer
+
+Determines how this effect stacks with other damage modifier effects.
+
+- Alt. Names: Layer
+- Type: StackType
+- Default: Multiply
 
 ### TriggerType
 
