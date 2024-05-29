@@ -23,6 +23,14 @@ The damage modifier to reach when acceleration is finished. It is a direct multi
 - Type: Float
 - Default: 1
 
+### DamageStackLayer
+
+Determines how this effect stacks with other damage modifier effects.
+
+- Alt. Names: StackLayer, Layer
+- Type: StackType
+- Default: Multiply
+
 ### AccelTime
 
 The time in seconds to reach full acceleration.
