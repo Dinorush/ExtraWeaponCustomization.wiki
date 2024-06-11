@@ -1,0 +1,53 @@
+When the trigger condition occurs, grants a recoil modifier for a duration.
+
+# Fields
+
+### Mod
+
+The recoil multiplier to apply. The exact calculation depends on StackType.
+- Type: float
+- Default: 1
+
+### Cap
+
+The maximum or minimum total modifier if above or below 1 respectively.
+- Type: float
+- Default: 0
+
+### Duration
+
+The length of time in seconds that the modifier lasts.
+- Type: float
+- Default: 0
+
+### StackType
+
+Determines how multiple recoil modifiers stack.
+
+- Alt. Names: Stack
+- Type: StackType
+- Default: Add
+
+### StackLayer
+
+Determines how this effect stacks with other recoil modifier effects.
+
+- Alt. Names: Layer
+- Type: StackType
+- Default: Multiply
+
+### TriggerType
+
+The trigger condition for this effect.
+
+- Alt. Names: Trigger
+- Type: TriggerType
+- Default: Invalid
+
+### ResetTriggerType
+
+Clears out existing recoil multiplier stacks when this trigger condition occurs.
+
+- Alt. Names: ResetTrigger
+- Type: TriggerType
+- Default: Invalid
