@@ -33,6 +33,10 @@ Applies a damage over time effect. [On Hit]
 Causes explosions where bullets land. [Bullet fired]
 ### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod)
 Applies a fire rate modifier.
+### [Health Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthMod)
+Modifies the user's health.
+### [Recoil Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/RecoilMod)
+Applies a recoil modifier.
 ### [Trigger Type & Stack Type](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TriggerType-&-StackType)
 Enums for determining trigger conditions or effect stacking behavior.
 
