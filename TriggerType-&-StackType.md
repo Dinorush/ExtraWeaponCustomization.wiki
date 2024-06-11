@@ -50,6 +50,10 @@ Triggers after killing an enemy with a weakspot hit.
 
 Triggers when a reload updates the number of bullets in the clip.
 
+### OnWield
+
+Triggers when swapping to the weapon.
+
 # StackType
 
 Enum used to determine how modifiers stack.
