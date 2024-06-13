@@ -43,8 +43,8 @@ Enums for determining trigger conditions or effect stacking behavior.
 # Traits
 ### [Accelerate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate)
 Fire rate and/or damage changes with continuous fire.
-### [Ammopack Refill](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmopackRefill)
-Specify the % of reserves ammopacks refill.
+### [Ammo Cap](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoCap)
+Adjust the value used to calculate ammopack refills and starting ammo.
 ### [Auto Aim](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoAim)
 Automatically fire toward targets.
 ### [Auto Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoTrigger-%5BSemi,-Burst%5D)
