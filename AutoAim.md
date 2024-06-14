@@ -79,7 +79,7 @@ Locks only aim for the body of targets.
 
 ### FavorLookPoint
 
-Prioritizes the user's aim if they are looking directly at an enemy.
+Prioritizes the user's aim if they are looking directly at the locked enemy.
 - Alt. Names: FavourLookPoint
 - Type: bool
 - Default: false
