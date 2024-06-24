@@ -14,6 +14,12 @@ The maximum or minimum total modifier if above or below 1 respectively.
 - Type: float
 - Default: 0
 
+### Cooldown
+
+After being triggered, the length of time in seconds before this effect can be triggered again.
+- Type: float
+- Default: 0
+
 ### Duration
 
 The length of time in seconds that the modifier lasts.
