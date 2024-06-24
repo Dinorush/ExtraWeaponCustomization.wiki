@@ -20,6 +20,12 @@ The length of time in seconds that the modifier lasts.
 - Type: float
 - Default: 0
 
+### Cooldown
+
+After being triggered, the length of time in seconds before this effect can be triggered again.
+- Type: float
+- Default: 0
+
 ### StackType
 
 Determines how multiple damage modifiers stack.
