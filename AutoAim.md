@@ -1,4 +1,4 @@
-Highly configurable system that adds a lock-on system. Locks are acquired automatically when aiming near enemies. While a lock is acquired, bullets are automatically aimed towards the target.
+Highly configurable lock-on system. Locks are acquired automatically when aiming near enemies. While a lock is acquired, bullets are automatically aimed towards the target.
 
 # Fields
 
