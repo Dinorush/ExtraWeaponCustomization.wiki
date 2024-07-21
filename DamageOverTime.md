@@ -79,10 +79,10 @@ Ignores damage modifiers when calculating damage dealt.
 - Type: bool
 - Default: false
 
-### TriggerType
+### Trigger
 
 The trigger condition for this effect.
 
-- Alt. Names: Trigger
-- Type: TriggerType - OnHit | OnHitBullet | OnHitExplosive
-- Default: OnHit
+- Alt. Names: TriggerType
+- Type: Trigger - Hit, Damage
+- Default: Hit
