@@ -81,7 +81,7 @@ Ignores damage modifiers when calculating damage dealt.
 
 ### Trigger
 
-The trigger condition for this effect.
+The trigger condition for this effect. Cannot use DOT-type triggers.
 
 - Alt. Names: TriggerType
 - Type: Trigger - Hit, Damage
