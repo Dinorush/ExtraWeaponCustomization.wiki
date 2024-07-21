@@ -26,25 +26,29 @@ Modifies the magazine/reserve ammo counts.
 ### [Damage Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageMod)
 Applies a damage modifier.
 ### [Damage Mod Per Target](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageModPerTarget)
-Applies a damage modifier unique to each target. [On Hit, On Damage]
+Applies a damage modifier unique to each target. [Hit, Damage]
 ### [Damage Over Time](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageOverTime)
-Applies a damage over time effect. [On Hit]
+Applies a damage over time effect. [Hit, Damage]
 ### [Explosive](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Explosive)
-Causes explosions where bullets land. [Bullet fired]
+Causes explosions where bullets land. [Bullet Landed, Hit, Damage]
 ### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod)
 Applies a fire rate modifier.
 ### [Health Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthMod)
 Modifies the user's health.
 ### [Recoil Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/RecoilMod)
 Applies a recoil modifier.
-### [Trigger Type & Stack Type](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TriggerType-&-StackType)
-Enums for determining trigger conditions or effect stacking behavior.
+### [Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger)
+Object used to control when effects occur.
+### [Stack Type](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/StackType)
+Enums for determining effect stacking behavior on modifiers.
 
 # Traits
 ### [Accelerate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate)
 Fire rate and/or damage changes with continuous fire.
 ### [Ammo Cap](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoCap)
 Adjust the value used to calculate ammopack refills and starting ammo.
+### [Armor Pierce](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ArmorPierce)
+Pierces armor or modifies bullet damage dealt to armor.
 ### [Auto Aim](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoAim)
 Automatically fire toward targets.
 ### [Auto Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoTrigger-%5BSemi,-Burst%5D)
@@ -53,5 +57,9 @@ Hold the trigger to fire. [Semi or Burst weapons only]
 Increases damage/ammo cost when FPS is lower than fire rate. [Automatic weapons only]
 ### [Hold Burst](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BBurst%5D)
 Releasing the trigger ends a burst early. [Burst weapons only]
+### [Pierce Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/PierceMulti)
+Applies a damage multiplier with each enemy pierced.
 ### [Reserve Clip](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReserveClip)
 Combines reserve ammo with the magazine.
+### [Tumor Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TumorMulti)
+Applies a multiplier to tumor damage.
