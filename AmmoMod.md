@@ -15,12 +15,6 @@ The amount of bullets to add to reserves. Decimal values accrue in the backgroun
 - Type: float
 - Default: 0
 
-### Cooldown
-
-After being triggered, the length of time in seconds before this effect can be triggered again.
-- Type: float
-- Default: 0
-
 ### OverflowToReserve
 
 Excess ammo changes in the clip overflow to reserve ammo. Applies to both negative or positive changes. Does nothing if PullFromReserve is enabled.
@@ -33,10 +27,10 @@ Reduces reserve ammo by the amount changed on the clip. If the change is negativ
 - Type: bool
 - Default: false
 
-### TriggerType
+### Trigger
 
-The trigger condition for this effect.
+The trigger for this effect. Resets will clear any bullets in the decimal buffers.
 
-- Alt. Names: Trigger
-- Type: TriggerType
+- Alt. Names: TriggerType
+- Type: Trigger
 - Default: Invalid
