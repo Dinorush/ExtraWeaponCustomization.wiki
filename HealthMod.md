@@ -15,16 +15,10 @@ Maximum or minimum health the change is bounded by. Ignored if less than 0.
 - Type: float
 - Default: -1
 
-### Cooldown
+### Trigger
 
-After being triggered, the length of time in seconds before this effect can be triggered again.
-- Type: float
-- Default: 0
+The trigger for this effect.
 
-### TriggerType
-
-The trigger condition for this effect.
-
-- Alt. Names: Trigger
-- Type: TriggerType
+- Alt. Names: TriggerType
+- Type: Trigger
 - Default: Invalid
