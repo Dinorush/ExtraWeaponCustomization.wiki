@@ -41,5 +41,6 @@ Determines how this effect stacks with other damage modifier effects.
 The trigger for this effect.
 
 - Alt. Names: TriggerType
-- Type: Trigger - Hit, Damage
+- Type: Trigger
+  - Valid Activate Triggers: Hit, Damage
 - Default: Hit
