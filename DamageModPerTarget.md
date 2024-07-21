@@ -14,12 +14,6 @@ The maximum or minimum total modifier if above or below 1 respectively.
 - Type: float
 - Default: 0
 
-### Cooldown
-
-After being triggered, the length of time in seconds before this effect can be triggered again.
-- Type: float
-- Default: 0
-
 ### Duration
 
 The length of time in seconds that the modifier lasts.
@@ -42,18 +36,10 @@ Determines how this effect stacks with other damage modifier effects.
 - Type: StackType
 - Default: Multiply
 
-### TriggerType
+### Trigger
 
-The trigger condition for this effect.
+The trigger for this effect.
 
-- Alt. Names: Trigger
-- Type: TriggerType - OnHit or any variant
-- Default: OnHit
-
-### ResetTriggerType
-
-Clears out existing damage multiplier stacks when this trigger condition occurs.
-
-- Alt. Names: ResetTrigger
-- Type: TriggerType
-- Default: Invalid
+- Alt. Names: TriggerType
+- Type: Trigger - Hit, Damage
+- Default: Hit
