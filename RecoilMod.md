@@ -20,12 +20,6 @@ The length of time in seconds that the modifier lasts.
 - Type: float
 - Default: 0
 
-### Cooldown
-
-After being triggered, the length of time in seconds before this effect can be triggered again.
-- Type: float
-- Default: 0
-
 ### StackType
 
 Determines how multiple recoil modifiers stack.
@@ -42,18 +36,10 @@ Determines how this effect stacks with other recoil modifier effects.
 - Type: StackType
 - Default: Multiply
 
-### TriggerType
+### Trigger
 
-The trigger condition for this effect.
+The trigger for this effect.
 
-- Alt. Names: Trigger
-- Type: TriggerType
-- Default: Invalid
-
-### ResetTriggerType
-
-Clears out existing recoil multiplier stacks when this trigger condition occurs.
-
-- Alt. Names: ResetTrigger
-- Type: TriggerType
+- Alt. Names: TriggerType
+- Type: Trigger
 - Default: Invalid
