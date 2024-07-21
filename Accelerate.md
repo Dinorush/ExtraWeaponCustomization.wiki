@@ -55,9 +55,9 @@ The time in seconds before deceleration begins. The timer starts after the weapo
 - Type: Float
 - Default: 0
 
-### ResetTriggerType
+### ResetTrigger
 
-Resets acceleration to 0 instantly when the trigger condition occurs.
-- Alt. Names: ResetTrigger
-- Type: TriggerType
+Resets acceleration to 0 instantly when the Trigger occurs. If using a Coordinator, both Activate and Reset triggers reset acceleration.
+- Alt. Names: ResetTriggerType
+- Type: Trigger
 - Default: Invalid
