@@ -79,5 +79,6 @@ Ignores damage modifiers when calculating damage dealt.
 The trigger condition for this effect. Cannot use Explosive-type triggers.
 
 - Alt. Names: TriggerType
-- Type: Trigger - BulletLanded, Hit
+- Type: Trigger
+  - Valid Activate Triggers: BulletLanded, Hit
 - Default: BulletLanded
