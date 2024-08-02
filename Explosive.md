@@ -74,6 +74,20 @@ Ignores damage modifiers when calculating damage dealt.
 - Type: bool
 - Default: false
 
+### GlowColor
+
+The color used for the explosion FX.
+- Alt. Names: Color
+- Type: Color
+- Default: #FF3300FF
+
+### GlowDuration
+
+The time in seconds that the explosion FX stays visible.
+- Alt. Names: Duration
+- Type: float
+- Default: 0.05
+
 ### Trigger
 
 The trigger condition for this effect. Cannot use Explosive-type triggers.
