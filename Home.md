@@ -59,6 +59,10 @@ Increases damage/ammo cost when FPS is lower than fire rate. [Automatic weapons 
 Releasing the trigger ends a burst early. [Burst weapons only]
 ### [Pierce Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/PierceMulti)
 Applies a damage multiplier with each enemy pierced.
+### [Pierce Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/PierceMulti)
+Applies a damage multiplier with each enemy pierced.
+### [Projectile](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Projectile)
+Fires a projectile instead of a hitscan bullet.
 ### [Reserve Clip](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReserveClip)
 Combines reserve ammo with the magazine.
 ### [Tumor Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TumorMulti)
