@@ -44,6 +44,14 @@ Scalar applied to the projectile model size.
 - Type: float
 - Default: 1
 
+### EnableTrail
+
+Enables the projectile's trail FX.
+
+- Alt. Names: Trail
+- Type: boolean
+- Default: true
+
 ### GlowColor
 
 The color used for the projectile's glow (if applicable). If black (#000000XX), uses the projectile's original glow color.
