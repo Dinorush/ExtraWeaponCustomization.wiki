@@ -49,7 +49,7 @@ Scalar applied to the projectile model size.
 Enables the projectile's trail FX.
 
 - Alt. Names: Trail
-- Type: boolean
+- Type: bool
 - Default: true
 
 ### GlowColor
