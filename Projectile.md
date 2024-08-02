@@ -1,6 +1,15 @@
-Causes the weapon to fire projectiles instead of hitscan bullets. Damage modifiers are applied when the projectile lands, rather than when the projectile is fired.
+Causes the weapon to fire projectiles instead of hitscan bullets. Damage modifiers are applied when the projectile lands rather than when the projectile is fired.
 
 # Fields
+
+### ProjectileType
+
+The base projectile type to use.
+
+- Alt. Names: Type
+- Type: ProjectileType
+  - Values: TargetingTiny, TargetingSmall, TargetingMedium, TargetingLarge, SemiTargetingQuick, InfectionBomb, TargetingSmallFast, NotTargetingSmallFast, SemiTargetingBoss, SemiTargetingBossArtillery, RagingBoss, NotTargetingBigFast, NotTargetingSmallPellet, TargetSpread
+- Default: NotTargetingSmallFast
 
 ### Speed
 
