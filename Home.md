@@ -63,5 +63,7 @@ Applies a damage multiplier with each enemy pierced.
 Fires a projectile instead of a hitscan bullet.
 ### [Reserve Clip](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReserveClip)
 Combines reserve ammo with the magazine.
+### [Thick Bullet](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ThickBullet)
+Gives bullets a bigger entity hitbox.
 ### [Tumor Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TumorMulti)
 Applies a multiplier to tumor damage.
