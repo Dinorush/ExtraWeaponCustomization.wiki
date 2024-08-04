@@ -1,4 +1,4 @@
-Causes the weapon to fire projectiles instead of hitscan bullets. Damage modifiers are applied when the projectile lands rather than when the projectile is fired.
+Causes the weapon to fire projectiles instead of hitscan bullets. Damage modifiers are applied when the projectile lands rather than when the projectile is fired. Backstab damage is calculated using the projectile's movement direction.
 
 # Fields
 
