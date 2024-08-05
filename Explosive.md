@@ -94,5 +94,5 @@ The trigger condition for this effect. Cannot use Explosive-type triggers.
 
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: BulletLanded, Hit
+  - Valid Activate Triggers: BulletLanded, Hit, Kill
 - Default: BulletLanded
