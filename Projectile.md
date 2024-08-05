@@ -17,6 +17,26 @@ The speed of the projectile (in meters/s).
 - Type: float
 - Default: 0
 
+### AccelScale
+
+The scalar multiplied with speed that the projectile accelerates to.
+- Alt. Names: Accel
+- Type: float
+- Default: 1
+
+### AccelExponent
+
+The exponent used on acceleration progress.
+- Alt. Names: AccelExpo
+- Type: float
+- Default: 1
+
+### AccelTime
+
+The time for the projectile to fully accelerate.
+- Type: float
+- Default: 0
+
 ### Gravity
 
 The gravity scale applied to the projectile.
@@ -66,9 +86,30 @@ The radius of the projectile's glow. If less than 0, uses the projectile's origi
 - Type: float
 - Default: -1
 
+### DamageFriendly
+
+Enables direct hit damage to teammates.
+- Alt. Names: FriendlyFire
+- Type: bool
+- Default: true
+
+### DamageOwner
+
+Enables direct hit damage to the user.
+- Alt. Names: DamageUser
+- Type: bool
+- Default: false
+
 ### VisualLerpDist
 
 Distance in meters at which the projectile aligns with its true position. Projectiles fire from the player's viewpoint but visually fire from the weapon, moving toward their true position as they travel. Consider adjusting for fast/slow projectiles or large projectile models that may blind the user.
 - Alt. Names: LerpDist
 - Type: float
 - Default: 5
+
+### Lifetime
+
+The lifetime of the projectile in seconds.
+- Alt. Names: MaxLifetime
+- Type: float
+- Default: 20
