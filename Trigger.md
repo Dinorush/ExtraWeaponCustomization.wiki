@@ -73,6 +73,13 @@ The trigger(s) that reset the effect. Also clears stored activations.
 - Alt. Names: Triggers, Trigger
 - Type: List[Trigger] | Trigger
 
+### Cap
+
+The maximum number of stored triggers. Any activations past the cap are ignored. Ignored if 0.
+
+- Type: int
+- Default: 0
+
 ### Cooldown
 
 After an Activate trigger occurs, the length of time in seconds before any activations can occur again.
