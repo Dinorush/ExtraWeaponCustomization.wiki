@@ -19,7 +19,7 @@ The speed of the projectile (in meters/s).
 
 ### AccelScale
 
-The scalar multiplied with speed that the projectile accelerates to.
+The scalar multiplied with speed that the projectile accelerates to. Does not apply to gravity.
 - Alt. Names: Accel
 - Type: float
 - Default: 1
