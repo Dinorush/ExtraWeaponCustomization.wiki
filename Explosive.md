@@ -74,6 +74,14 @@ Ignores damage modifiers when calculating damage dealt.
 - Type: bool
 - Default: false
 
+### SoundID
+
+The ID of the sound to play.
+
+- Alt. Names: Sound
+- Type: uint
+- Default: 704948356 (Mine explosion)
+
 ### GlowColor
 
 The color used for the explosion FX.
