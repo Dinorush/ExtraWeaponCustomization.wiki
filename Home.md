@@ -53,6 +53,8 @@ Pierces armor or modifies bullet damage dealt to armor.
 Automatically fire toward targets.
 ### [Auto Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoTrigger-%5BSemi,-Burst%5D)
 Hold the trigger to fire. [Semi or Burst weapons only]
+### [Backstab Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BackstabMulti)
+Applies a multiplier to backstab damage.
 ### [Enforce Fire Rate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BAuto%5D)
 Increases damage/ammo cost when FPS is lower than fire rate. [Automatic weapons only]
 ### [Hold Burst](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BBurst%5D)
