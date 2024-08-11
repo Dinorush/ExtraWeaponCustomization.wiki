@@ -12,14 +12,14 @@ The total damage to deal over the duration.
 ### PrecisionDamageMulti
 
 The precision multiplier of the effect when applied to a weakspot. Cannot deal less than non-weakspot damage.
-- Alt. Names: PrecisionMulti, PrecisionMult, Mult
+- Alt. Names: PrecisionMulti, PrecisionMult, Precision
 - Type: float
 - Default: 0
 
 ### StaggerDamageMulti
 
 The stagger multiplier of the effect.
-- Alt. Names: StaggerMulti, StaggerMult, Mult
+- Alt. Names: StaggerMulti, StaggerMult, Stagger
 - Type: float
 - Default: 0
 
