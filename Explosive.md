@@ -31,14 +31,14 @@ The maximum radius from the explosion within which damage is dealt.
 ### PrecisionDamageMulti
 
 The precision multiplier when damaging a weakspot. Cannot deal less than non-weakspot damage.
-- Alt. Names: PrecisionMulti, PrecisionMult, Mult
+- Alt. Names: PrecisionMulti, PrecisionMult, Precision
 - Type: float
 - Default: 0
 
 ### StaggerDamageMulti
 
 The stagger multiplier. If set to 0, will not flinch enemies.
-- Alt. Names: StaggerMulti, StaggerMult, Mult
+- Alt. Names: StaggerMulti, StaggerMult, Stagger
 - Type: float
 - Default: 0
 
