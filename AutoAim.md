@@ -71,11 +71,15 @@ Allows locking onto untagged shadows (or invisible enemies with EEC). Incompatib
 - Type: bool
 - Default: false
 
-### TargetBody
+### TargetMode
 
-Locks only aim for the body of targets.
-- Type: bool
-- Default: false
+Adjusts the body part targeting behavior.
+- Alt. Names: TargetingMode
+- Default: Normal
+- Accepted values:
+  - Normal: Sentry targeting. Aim for the head if it exists, then the body.
+  - Body: Aim for the body.
+  - Weakspot: Aim for weakspots not blocked by other body parts. Similar to Normal, but can aim for tumors.
 
 ### FavorLookPoint
 
