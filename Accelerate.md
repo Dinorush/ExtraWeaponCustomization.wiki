@@ -41,7 +41,7 @@ The time in seconds to reach full acceleration.
 
 The exponent to apply to the acceleration/deceleration curve. If set to "e", uses a continuous growth curve instead.
 - Type: Float | String ("e")
-- Default: "e"
+- Default: 1
 
 ### DecelTime
 
