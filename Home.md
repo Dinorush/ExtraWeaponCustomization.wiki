@@ -69,3 +69,5 @@ Combines reserve ammo with the magazine.
 Gives bullets a bigger entity hitbox.
 ### [Tumor Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TumorMulti)
 Applies a multiplier to tumor damage.
+### [Wall Pierce](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/WallPierce)
+Bullets can damage enemies through walls.
