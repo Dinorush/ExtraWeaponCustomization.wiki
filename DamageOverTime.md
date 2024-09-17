@@ -85,5 +85,5 @@ The trigger condition for this effect. Cannot use DOT-type triggers.
 
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: Hit, Damage
+  - Valid Activate Triggers: Hit, Damage, Charge
 - Default: Hit
