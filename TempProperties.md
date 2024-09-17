@@ -1,4 +1,4 @@
-When the trigger condition occurs, temporarily adds a set of properties to the weapon.
+When the trigger condition occurs, temporarily adds a set of properties to the weapon. Properties are added after the current trigger ends.
 
 # Fields
 
