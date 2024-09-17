@@ -7,13 +7,19 @@ The object used to determine what causes an effect to occur. The base trigger at
 Triggers may be expressed as a string with the name of a trigger OR as an object with the field "Name" matching the corresponding trigger. The object format may be used if the trigger contains fields you wish to modify.
 
 - Basic Triggers
-  - Fire | Shot: Triggers after a shot is fired.
+  - Aim | Zoom In: Triggers when entering aim down sights.
+  - Aim End | Zoom Out: Triggers when exiting aim down sights.
+  - Pre Fire | Pre Shot | Pre Swing: Triggers before a shot is fired or at the start of a melee swing.
+  - Fire | Shot | Swing: Triggers after a shot is fired or at the end of a melee swing.
   - Reload: Triggers when a reload updates the bullets in the magazine.
+  - Reload Start: Triggers when a reload is started.
   - Wield: Triggers when swapping to the weapon.
-  - Bullet Landed: Triggers when a bullet hits anything.
+  - Bullet Landed | Melee Landed: Triggers when a bullet or melee hits anything.
 - Damage Type Triggers
   - Hit: Triggers after damage is dealt to an enemy.
   - Damage: Triggers after damage is dealt to an enemy, applying an activation for each damage dealt.
+    - Has expanded fields.
+  - Charge: Triggers after damage is dealt to an enemy, applying an activation for the corresponding charge strength.
     - Has expanded fields.
   - Kill: Triggers after killing an enemy.
 
@@ -26,7 +32,7 @@ Triggers with no customization.
 Triggers that may be restricted to damage that contains all specified types. Can be specified in the name (anywhere) or as a field. Set to Any by default. Accepted types:
 
 - Any
-- Bullet
+- Bullet | Melee
 - Explo (Explosive)
 - DOT (Damage Over Time)
 - Prec | Weakspot
@@ -49,6 +55,31 @@ The maximum amount of damage a single trigger will accept (activations are clamp
 
 - Type: float
 - Default: 0
+
+## Charge Trigger
+
+Triggers after damage is dealt to an enemy, applying an activation for the corresponding charge strength. Charge amount is calculated after being cubed, like the normal charge-scaling melee multipliers.
+
+### Min
+
+The minimum amount of charge that will apply an activation. Ignored if 0 or less.
+
+- Type: float
+- Default: 0
+
+### Max
+
+The maximum amount of charge that will apply an activation.
+
+- Type: float
+- Default: 1
+
+### Scale
+
+Modifies the trigger amount by the charge amount. If disabled, the trigger amount is always set to 1.
+
+- Type: bool
+- Default: true
 
 # Trigger Coordinator
 
