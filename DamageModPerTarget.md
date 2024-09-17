@@ -42,5 +42,5 @@ The trigger for this effect.
 
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: Hit, Damage
+  - Valid Activate Triggers: Hit, Damage, Charge
 - Default: Hit
