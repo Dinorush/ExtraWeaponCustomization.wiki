@@ -1,6 +1,6 @@
 When the trigger condition occurs, grants a fire rate modifier for a duration. Burst weapons have burst delay reduced proportionally (as long as shot delay > 0).
 
-On melee weapons, modifies the charge speed and push speed.
+On melee weapons, modifies the charge time and push speed.
 
 # Fields
 
