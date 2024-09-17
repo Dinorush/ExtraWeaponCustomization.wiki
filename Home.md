@@ -38,7 +38,7 @@ Modifies the user's health.
 ### [Recoil Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/RecoilMod-%5BGun%5D)
 Applies a recoil modifier.
 ### [Temp Properties](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TempProperties)
-Temporarily adds another set of Traits and Effects.
+Temporarily adds another set of properties.
 ### [Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger)
 Object used to control when effects occur.
 ### [Stack Type](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/StackType)
