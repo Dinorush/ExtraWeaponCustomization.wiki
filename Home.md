@@ -51,14 +51,14 @@ Fire rate and/or damage changes with continuous fire.
 Adjust the value used to calculate ammopack refills and starting ammo.
 ### [Armor Pierce](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ArmorPierce)
 Pierces armor or modifies direct damage dealt to armor.
-### [Audio Swap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AudioSwap-%5BGun%5D)
-Toggles audio on a trigger.
 ### [Auto Aim \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoAim-%5BGun%5D)
 Automatically fire toward targets.
 ### [Auto Trigger \[Semi, Burst\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoTrigger-%5BSemi,-Burst%5D)
 Hold the trigger to fire.
 ### [Backstab Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BackstabMulti)
 Applies a multiplier to backstab damage.
+### [Data Swap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DataSwap-%5BGun%5D)
+Toggles archetype and audio on a trigger.
 ### [Enforce Fire Rate \[Auto\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BAuto%5D)
 Increases damage/ammo cost when FPS is lower than fire rate.
 ### [Hold Burst \[Burst\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BBurst%5D)
@@ -69,6 +69,8 @@ Applies a damage multiplier with each enemy pierced.
 Fires a projectile instead of a hitscan bullet.
 ### [Reserve Clip \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReserveClip-%5BGun%5D)
 Combines reserve ammo with the magazine.
+### [Silence \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Silence-%5BGun%5D)
+Modifies the stealth properties for firing.
 ### [Thick Bullet \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ThickBullet-%5BGun%5D)
 Gives bullets a bigger entity hitbox.
 ### [Tumor Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TumorMulti)
