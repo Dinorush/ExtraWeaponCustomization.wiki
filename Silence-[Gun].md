@@ -1,0 +1,41 @@
+Modifies stealth properties of the gun when firing. Can reduce instant wakeup range, allow for standard stealth detection akin to movement, and cause fake pulses.
+
+# Fields
+
+### FakeAlertRadius
+
+Range in meters within which fake pulses are triggered on enemies (purely visual).
+
+- Alt. Names: FakeAlert
+- Type: float
+- Default: 0
+
+### AlertRadius
+
+Range in meters within which standard stealth interactions are triggered on enemies. Enemies that are asleep transition to alert and alert enemies will accrue buildup/pulsing based on AlertAmount. Note: this exists separately from other stealth mechanics and will not contribute to movement/flashlight mechanics.
+
+- Alt. Names: Alert
+- Type: float
+- Default: 0
+
+### AlertAmount
+
+The fraction of buildup to give to enemies in AlertRadius (e.g. 0.2 = 20%). Enemies are woken up when this accumulates to 1 and it resets when they go back to sleeping.
+
+- Type: float
+- Default: 0
+
+### WakeupRadius
+
+Range in meters within which enemies are instantly woken up like normal guns.
+
+- Alt. Names: Wakeup
+- Type: float
+- Default: 0
+
+### CrossDoors
+
+Allows sounds to pass through open doors/room dividers. Unlike normal gun behavior, sound distance is not penalized for each door it passes.
+
+- Type: bool
+- Default: false
