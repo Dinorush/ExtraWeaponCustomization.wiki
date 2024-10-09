@@ -1,4 +1,4 @@
-When the trigger condition occurs, temporarily adds a set of properties to the weapon. Properties are added after the current trigger ends.
+When the trigger condition occurs, temporarily adds a set of properties to the weapon. Properties are added immediately and can be triggered off the trigger that added them. If a property has an invalid trigger, it will automatically be triggered or reset alongside TempProperties' trigger.
 
 # Fields
 
