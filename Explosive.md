@@ -94,7 +94,14 @@ The color used for the explosion FX.
 The time in seconds that the explosion FX stays visible.
 - Alt. Names: Duration
 - Type: float
-- Default: 0.05
+- Default: 0.1
+
+### GlowFadeDuration
+
+The time in seconds at the end of the explosion FX duration that it fades over. Fades linearly.
+- Alt. Names: FadeDuration
+- Type: float
+- Default: 0.1
 
 ### Trigger
 
