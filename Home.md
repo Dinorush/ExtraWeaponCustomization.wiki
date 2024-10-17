@@ -63,6 +63,8 @@ Toggles archetype and audio on a trigger.
 Increases damage/ammo cost when FPS is lower than fire rate.
 ### [Hold Burst \[Burst\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BBurst%5D)
 Releasing the trigger ends a burst early.
+### [Multi Shot \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/MultiShot-%5BGun%5D)
+Fires additional bullets per shot at given offsets.
 ### [Pierce Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/PierceMulti-%5BGun%5D)
 Applies a damage multiplier with each enemy pierced.
 ### [Projectile \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Projectile-%5BGun%5D)
