@@ -1,0 +1,50 @@
+Causes the weapon to fire additional bullets per shot at offsets.
+
+# Fields
+
+### Offsets
+
+(x, y) offsets in degrees to fire the additional bullet(s) at. One bullet is fired per pair. x specifies the yaw (positive = right), y specifies the pitch (positive = up).
+
+- Type: List[float] | List[List[float]]
+  - Accepts [x1, y1, x2, y2, ...] | [[x1, y1], [x2, y2], ...]
+- Default: []
+
+### AimOffsetMod
+
+Modifier applied to offsets when aiming down sights.
+
+- Alt. Names: AimMod
+- Type: float
+- Default: 1
+
+### Repeat
+
+Number of times to repeat the offsets, increasing by a factor each time. For instance, offset (2,1) repeats to (4,2), (6,3), ...
+
+- Alt. Names: Repeats
+- Type: int
+- Default: 0
+
+### IgnoreSpread
+
+Offsets fire from the center of view rather than using the original shot's spread. Always enabled on shotguns.
+
+- Type: bool
+- Default: false
+
+### ApplySpreadPerShot
+
+Applies weapon spread to each individual bullet. Shotgun cone size is always applied.
+
+- Alt. Names: ApplySpread
+- Type: bool
+- Default: false
+
+### ForceSingleBullet
+
+Only applies to shotguns. Fires a single bullet at offsets rather than a whole shotgun blast.
+
+- Alt. Names: SingleBullet
+- Type: bool
+- Default: false
