@@ -41,6 +41,14 @@ Applies weapon spread to each individual bullet. Shotgun cone size is always app
 - Type: bool
 - Default: false
 
+### CancelShot
+
+Cancels the shot that the gun would normally fire.
+
+- Alt. Names: CancelNormalShot
+- Type: bool
+- Default: false
+
 ### ForceSingleBullet
 
 Only applies to shotguns. Fires a single bullet at offsets rather than a whole shotgun blast.
