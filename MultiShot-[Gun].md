@@ -4,7 +4,7 @@ Causes the weapon to fire additional bullets per shot at offsets.
 
 ### Offsets
 
-(x, y) offsets in degrees to fire the additional bullet(s) at. One bullet is fired per pair. x specifies the yaw (positive = right), y specifies the pitch (positive = up).
+(x, y) offsets in degrees to fire the additional bullets at. One bullet is fired per pair. x specifies the yaw (positive = right), y specifies the pitch (positive = up).
 
 - Type: List[float] | List[List[float]]
   - Accepts [x1, y1, x2, y2, ...] | [[x1, y1], [x2, y2], ...]
