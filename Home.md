@@ -57,6 +57,8 @@ Automatically fire toward targets.
 Hold the trigger to fire.
 ### [Backstab Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BackstabMulti)
 Applies a multiplier to backstab damage.
+### [Bio Ping](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BioPing)
+Damaging an enemy applies a Bio Tracker ping.
 ### [Data Swap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DataSwap-%5BGun%5D)
 Toggles archetype and audio on a trigger.
 ### [Enforce Fire Rate \[Auto\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BAuto%5D)
