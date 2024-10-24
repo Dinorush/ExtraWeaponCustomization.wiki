@@ -11,10 +11,10 @@ The modifier on reserve capacity for ammunition changes.
 - Type: float
 - Default: 1
 
-### AmmoRefillRel
+### AmmopackRefillRel
 
 Specifies the fraction of reserves an ammopack should refill (e.g. 0.2 = 20%), modifying the reserve capacity for ammunition changes to match this behavior. Ignored if 0 or less.
-- Alt. Names: AmmoRefill, RefillRel, Refill
+- Alt. Names: AmmopackRefill, AmmoRefillRel, AmmoRefill, RefillRel, Refill
 - Type: float
 - Default: 0
 
