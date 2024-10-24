@@ -76,10 +76,10 @@ Ignores damage modifiers when calculating damage dealt.
 
 ### SoundID
 
-The ID of the sound to play.
+The ID or name of the sound to play.
 
 - Alt. Names: Sound
-- Type: uint
+- Type: uint | string
 - Default: 704948356 (Mine explosion)
 
 ### GlowColor
