@@ -180,6 +180,16 @@ Adjusts the body part targeting behavior.
   - Body: Aim for the body.
   - Weakspot: Aim for weakspots. Similar to Normal, but can aim for tumors.
 
+### TargetPriority
+
+Adjusts the enemy prioritization behavior.
+- Alt. Names: TargetingPriority
+- Default: Angle
+- Accepted values:
+  - Angle: Choose the enemy closest to the projectile's flight direction.
+  - Distance: Choose the closest enemy to the projectile.
+  - Health: Choose the enemy with the highest maximum health. Ties are resolved by angle.
+
 ### SearchAngle
 
 The angle within which targets are detected.
@@ -196,3 +206,49 @@ The range in meters within which targets are detected.
 
 ### SearchCooldown
 
+Cooldown on searches for a valid target, one frame at minimum. Ignored when the current target dies or is hit. Can increase to improve performance when spawning many homing projectiles.
+- Alt. Names: Cooldown
+- Type: float
+- Default: 0.1
+
+### SearchInitialMode
+
+Determines how the first target is chosen.
+- Alt. Names: InitialMode
+- Default: Normal
+- Accepted Values:
+  - Normal: Follows TargetPriority rules.
+  - AimDir | AimDirection: Follows TargetPriority rules, but angle is determined by the user's aim.
+  - AutoAim: Chooses the target locked by auto aim. If no lock exists, homing is disabled.
+
+### SearchStopMode
+
+Determines when the projectile stops homing.
+- Alt. Names: StopMode
+- Default: None
+- Accepted Values:
+  - None: Homing never stops.
+  - Pierce: Stops homing upon hitting an enemy.
+  - Dead: Stops homing when the initial target dies (or if there was no initial target).
+  - PierceDead | DeadPierce: Stops homing when the initial target dies or upon hitting an enemy.
+
+### SearchIgnoreWalls
+
+Ignore walls when choosing a target, otherwise selects visible targets. Only picks targets that have an open path to the user. With WallPierce, picks targets that are within open zones.
+- Alt. Names: IgnoreWalls
+- Type: bool
+- Default: false
+
+### SearchIgnoreInvisibility
+
+Allows homing onto untagged shadows (or invisible enemies with EEC). Incompatible with TagOnly.
+- Alt. Names: SearchIgnoreInvis, IgnoreInvisibility, IgnoreInvis
+- Type: bool
+- Default: false
+
+### SearchTagOnly
+
+Restricts homing to tagged enemies.
+- Alt. Names: TagOnly
+- Type: bool
+- Default: false
