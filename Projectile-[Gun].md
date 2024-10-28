@@ -116,7 +116,7 @@ The lifetime of the projectile in seconds.
 
 ### HomingSettings
 
-Defines homing properties for the projectile. Homing projectiles choose the closest (angular) visible target to their flight direction and stick to the target until they are no longer valid (hit/died).
+Object that defines homing properties for the projectile. Homing projectiles choose the closest (angular) visible target to their flight direction and stick to the target until they are no longer valid (hit/died).
 - Alt. Names: Homing
 
 # HomingSettings Fields
