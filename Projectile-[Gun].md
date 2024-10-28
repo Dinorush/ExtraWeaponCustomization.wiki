@@ -113,3 +113,86 @@ The lifetime of the projectile in seconds.
 - Alt. Names: MaxLifetime
 - Type: float
 - Default: 20
+
+### HomingSettings
+
+Defines homing properties for the projectile. Homing projectiles choose the closest (angular) visible target to their flight direction and stick to the target until they are no longer valid (hit/died).
+- Alt. Names: Homing
+
+# HomingSettings Fields
+
+### InitialHomingStrength
+
+Homing strength applied for the first InitialHomingDuration seconds after HomingDelay passes. Ignores distance modifiers.
+- Alt. Names: InitialStrength
+- Type: float
+- Default: 0
+
+### InitialHomingDuration
+
+Duration in seconds after HomingDelay passes during which InitialHomingStrength applies.
+- Alt. Names: InitialDuration
+- Type: float
+- Default: 0
+
+### HomingStrength
+
+Base homing strength applied to projectiles.
+- Alt. Names: Strength
+- Type: float
+- Default: 0
+
+### HomingDelay
+
+Delay in seconds after the shot is fired before homing activates.
+- Alt. Names: delay
+- Type: float
+- Default: 0
+
+### HomingMaxDist
+
+Distance at or beyond which homing no longer applies.
+- Alt. Names: MaxDist
+- Type: float
+- Default: 50
+
+### HomingMinDist
+
+Distance at or below which homing applies at full strength.
+- Alt. Names: MinDist
+- Type: float
+- Default: 15
+
+### HomingDistExponent
+
+Exponent applied to homing distance scalars when between min and max distances.
+- Alt. Names: DistExponent
+- Type: float
+- Default: 2
+
+### TargetMode
+
+Adjusts the body part targeting behavior.
+- Alt. Names: TargetingMode
+- Default: Normal
+- Accepted values:
+  - Normal: Sentry targeting. Aim for the head if it exists, then the body.
+  - Body: Aim for the body.
+  - Weakspot: Aim for weakspots. Similar to Normal, but can aim for tumors.
+
+### SearchAngle
+
+The angle within which targets are detected.
+- Alt. Names: Angle
+- Type: float
+- Default: 0
+
+### SearchRange
+
+The range in meters within which targets are detected.
+- Alt. Names: Range
+- Type: float
+- Default: 0
+
+### SearchCooldown
+
