@@ -81,17 +81,20 @@ Adjusts the body part targeting behavior.
   - Body: Aim for the body.
   - Weakspot: Aim for weakspots not blocked by other body parts. Similar to Normal, but can aim for tumors.
 
+### TargetPriority
+
+Adjusts the enemy prioritization behavior.
+- Alt. Names: TargetingPriority
+- Default: Angle
+- Accepted values:
+  - Angle: Choose the enemy closest to the user's aim.
+  - Distance: Choose the closest enemy.
+  - Health: Choose the enemy with the highest maximum health. Ties are resolved by angle.
+
 ### FavorLookPoint
 
 Prioritizes the user's aim if they are looking directly at the locked enemy.
 - Alt. Names: FavourLookPoint
-- Type: bool
-- Default: false
-
-### FavorClosest
-
-Prioritizes closer enemies rather than enemies closest to the reticle.
-- Alt. Names: FavourClosest
 - Type: bool
 - Default: false
 
