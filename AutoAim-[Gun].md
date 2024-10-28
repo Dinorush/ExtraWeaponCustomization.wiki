@@ -87,3 +87,16 @@ Prioritizes the user's aim if they are looking directly at the locked enemy.
 - Alt. Names: FavourLookPoint
 - Type: bool
 - Default: false
+
+### FavorClosest
+
+Prioritizes closer enemies rather than enemies closest to the reticle.
+- Alt. Names: FavourClosest
+- Type: bool
+- Default: false
+
+### HomingOnly
+
+Disables automatic aim. Should be used in tandem with the SearchUseAutoAim property on Projectile.
+- Type: bool
+- Default: false
