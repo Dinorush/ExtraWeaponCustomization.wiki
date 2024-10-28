@@ -6,14 +6,14 @@ Highly configurable lock-on system. Locks are acquired automatically when aiming
 
 Allows utilizing Auto Aim locks from the hip. If disabled, can still acquire locks.
 - Alt. Names: Hip
-- Type: boolean
+- Type: bool
 - Default: false
 
 ### AimActive
 
 Allows utilizing Auto Aim locks while aiming. If disabled, can still acquire locks.
 - Alt. Names: Aim
-- Type: boolean
+- Type: bool
 - Default: true
 
 ### Angle
