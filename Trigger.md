@@ -131,3 +131,11 @@ The chance for Activate triggers to occur. Does not cause a Cooldown if the chan
 
 - Type: float
 - Default: 1
+
+### ResetPreviousOnly
+
+Reset triggers only reset previous activations, allowing newly accumulated triggers to apply. Accumulated triggers are cleared if they fail to apply.
+
+- Alt. Names: ResetPrevious
+- Type: bool
+- Default: false
