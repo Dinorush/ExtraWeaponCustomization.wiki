@@ -2,10 +2,18 @@ Damaging an enemy applies a Bio Tracker ping.
 
 # Fields
 
-### DamageType
+### CooldownPerTarget
 
-Restricts the bio ping to only occur on damage of this type.
+After applying a ping to an enemy, the length of time in seconds before another ping can be applied to that enemy.
 
-- Alt. Names: Type
-- Type: DamageType - See [Damage Type Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger) section
-- Default: Bullet | Melee
+- Type: float
+- Default: 0
+
+### Trigger
+
+The trigger for this effect. Resets will not clear pings, only cooldowns and accumulated triggers.
+
+- Alt. Names: TriggerType
+- Type: Trigger
+  - Valid Activate Triggers: Hit, Damage, Charge
+- Default: Hit
