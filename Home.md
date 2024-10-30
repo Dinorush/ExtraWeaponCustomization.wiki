@@ -21,8 +21,12 @@ You may create any number of JSON files within the ExtraWeaponCustomization fold
 The following is a list of the properties. For additional documentation on these and their fields, see their individual pages.
 
 # Effects
+### [Accelerate \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate-%5BGun%5D)
+Fire rate and/or damage changes with continuous fire.
 ### [Ammo Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoMod-%5BGun%5D)
 Modifies the magazine/reserve ammo counts.
+### [Bio Ping](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BioPing)
+Damaging an enemy applies a Bio Tracker ping.
 ### [Damage Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageMod)
 Applies a damage modifier.
 ### [Damage Mod Per Target](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageModPerTarget)
@@ -45,8 +49,6 @@ Object used to control when effects occur.
 Enum for determining effect stacking behavior on modifiers.
 
 # Traits
-### [Accelerate \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate-%5BGun%5D)
-Fire rate and/or damage changes with continuous fire.
 ### [Ammo Cap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoCap-%5BGun%5D)
 Adjust the value used to calculate ammopack refills and starting ammo.
 ### [Armor Pierce](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ArmorPierce)
@@ -57,8 +59,6 @@ Automatically fire toward targets.
 Hold the trigger to fire.
 ### [Backstab Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BackstabMulti)
 Applies a multiplier to backstab damage.
-### [Bio Ping](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BioPing)
-Damaging an enemy applies a Bio Tracker ping.
 ### [Data Swap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DataSwap-%5BGun%5D)
 Toggles archetype and audio on a trigger.
 ### [Enforce Fire Rate \[Auto\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BAuto%5D)
