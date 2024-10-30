@@ -1,4 +1,4 @@
-Modifies the fire rate or damage of the weapon with continuous fire. Burst weapons have burst delay reduced proportionally to fire rate increase. Compatible with FireRateMod, which is multiplied on top of the fire rate determined by this trait.
+Modifies the fire rate or damage of the weapon with continuous fire. Burst weapons have burst delay reduced proportionally to fire rate increase.
 
 # Fields
 
