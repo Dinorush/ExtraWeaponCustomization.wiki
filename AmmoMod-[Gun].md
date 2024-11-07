@@ -27,6 +27,24 @@ Reduces reserve ammo by the amount changed on the clip. If the change is negativ
 - Type: bool
 - Default: false
 
+### UseRawAmmo
+
+Applies ammo changes as raw ammo values rather than bullets. Does not apply until the accrued amount exceeds 1 CostOfBullet.
+- Alt. Names: UseAmmo
+- Type: bool
+- Default: false
+
+### ReceiverSlot
+
+The slot to grant ammo to. Applies to the weapon with this effect if set to None.
+- Alt. Names: Slot
+- Default: None
+- Accepted values:
+  - None
+  - Main | Primary
+  - Special | Secondary
+  - Tool | Class
+
 ### Trigger
 
 The trigger for this effect. Resets will clear any bullets in the decimal buffers.
