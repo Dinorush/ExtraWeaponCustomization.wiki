@@ -104,12 +104,26 @@ The trigger(s) that reset the effect. Also clears stored activations.
 - Alt. Names: Triggers, Trigger
 - Type: List[Trigger] | Trigger
 
+### Chance
+
+The chance for Activate triggers to occur. Does not cause a Cooldown if the chance failed.
+
+- Type: float
+- Default: 1
+
 ### Cap
 
 The maximum number of stored triggers. Any activations past the cap are ignored. Ignored if 0.
 
 - Type: int
 - Default: 0
+
+### Threshold
+
+The minimum number of stored triggers that must be accrued before they can be applied.
+
+- Type: int
+- Default: 1
 
 ### Cooldown
 
@@ -148,13 +162,6 @@ The number of Apply triggers that must occur before CooldownOnApply applies.
 Delay in seconds after the last Apply trigger before stored Apply occurrences are cleared (for the cooldown threshold). Ignored if 0.
 - Type: float
 - Default: 0
-
-### Chance
-
-The chance for Activate triggers to occur. Does not cause a Cooldown if the chance failed.
-
-- Type: float
-- Default: 1
 
 ### ResetPreviousOnly
 
