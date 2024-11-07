@@ -15,6 +15,12 @@ Maximum or minimum health the change is bounded by. Ignored if less than 0.
 - Type: float
 - Default: -1
 
+### CancelRegen
+
+Cancels health regen when this effect is triggered, applying the `healthRegenStartDelayAfterDamage` delay.
+- Type: bool
+- Default: false
+
 ### Trigger
 
 The trigger for this effect.
