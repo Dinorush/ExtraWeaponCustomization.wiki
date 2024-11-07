@@ -1,3 +1,3 @@
-Enforces the intended fire rate of a weapon by increasing the damage, recoil, and ammo cost per shot to match it. Works for fire rates up to 512 shots/s. Increases are applied only in whole numbers, e.g. 2x or 3x but not 1.5x. Increased damage applies to Damage Over Time and Explosive effects unless their IgnoreDamageMods field is enabled.
+Enforces the intended fire rate of a weapon, firing more shots to compensate for lower FPS or accrued error across frames. Works for fire rates up to 512 shots/s.
 
 No fields.
