@@ -62,7 +62,7 @@ Applies a multiplier to backstab damage.
 ### [Data Swap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DataSwap-%5BGun%5D)
 Toggles archetype and audio on a trigger.
 ### [Enforce Fire Rate \[Auto\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BAuto%5D)
-Increases damage/ammo cost when FPS is lower than fire rate.
+Fires more bullets per frame to match the exact fire rate.
 ### [Hold Burst \[Burst\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BBurst%5D)
 Releasing the trigger ends a burst early.
 ### [Multi Shot \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/MultiShot-%5BGun%5D)
