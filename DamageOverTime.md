@@ -37,12 +37,12 @@ The number of times damage is dealt per second.
 - Type: float
 - Default: 2
 
-### Stacks
+### StackLimit
 
-Allows multiple damage over time instances to apply to the same enemy. If disabled, consecutive hits will refresh the duration and move the effect to the last limb hit.
-
-- Type: bool
-- Default: true
+The maximum number of damage over time instances that can be applied to a single enemy. When exceeded, the oldest instance is replaced. Ignored if 0.
+- Alt. Names: Limit
+- Type: int
+- Default: 0
 
 ### IgnoreFalloff
 
