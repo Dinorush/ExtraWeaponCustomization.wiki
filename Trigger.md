@@ -118,10 +118,34 @@ After an Activate trigger occurs, the length of time in seconds before any activ
 - Type: float
 - Default: 0
 
+### CooldownThreshold
+
+The number of stored activations that must be accrued before Cooldown applies.
+- Type: float
+- Default: 1
+
+### ActivateResetDelay
+
+Delay in seconds after the last activation before stored activations are cleared. Ignored if 0.
+- Type: float
+- Default: 0
+
 ### CooldownOnApply
 
 After an Apply trigger occurs, the length of time in seconds before any activations can occur again.
 
+- Type: float
+- Default: 0
+
+### CooldownOnApplyThreshold
+
+The number of Apply triggers that must occur before CooldownOnApply applies.
+- Type: float
+- Default: 1
+
+### ApplyResetDelay
+
+Delay in seconds after the last Apply trigger before stored Apply occurrences are cleared (for the cooldown threshold). Ignored if 0.
 - Type: float
 - Default: 0
 
