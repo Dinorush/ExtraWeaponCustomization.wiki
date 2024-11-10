@@ -25,6 +25,8 @@ The following is a list of the properties. For additional documentation on these
 Fire rate and/or damage changes with continuous fire.
 ### [Ammo Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoMod-%5BGun%5D)
 Modifies the magazine/reserve ammo counts.
+### [Ammo Regen \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoRegen-%5BGun%5D)
+Continually modifies magazine/reserve ammo counts.
 ### [Bio Ping](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BioPing)
 Damaging an enemy applies a Bio Tracker ping.
 ### [Damage Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageMod)
