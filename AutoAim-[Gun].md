@@ -58,6 +58,12 @@ Requires the weapon to have a lock before it can shoot. Burst weapons still fire
 - Type: bool
 - Default: false
 
+### LockWhileEmpty
+
+Allows locking while the magazine is empty.
+- Type: bool
+- Default: true
+
 ### TagOnly
 
 Requires targets to be tagged before they can be locked.
