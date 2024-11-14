@@ -36,7 +36,7 @@ Applies a damage modifier unique to each target. [Hit, Damage, Charge]
 ### [Damage Over Time](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageOverTime)
 Applies a damage over time effect. [Hit, Damage, Charge]
 ### [Explosive](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Explosive)
-Causes explosions where bullets land. [Bullet Landed, Hit, Damage, Charge, Kill]
+Causes explosions where bullets land.
 ### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod)
 Applies a fire rate modifier.
 ### [Health Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthMod)
