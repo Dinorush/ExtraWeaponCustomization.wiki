@@ -74,6 +74,41 @@ Ignores damage modifiers when calculating damage dealt.
 - Type: bool
 - Default: false
 
+### FriendlyDamageMulti
+
+Additional multiplier on friendly fire, multiplied with the PlayerDataBlock modifier.
+- Alt. Names: FriendlyMulti, FriendlyMult
+- Type: float
+- Default: 1
+
+### DamageFriendly
+
+Allows explosions to damage teammates.
+- Alt. Names: FriendlyFire
+- Type: bool
+- Default: true
+
+### DamageOwner
+
+Allows explosions to damage the user.
+- Alt. Names: DamageUser
+- Type: bool
+- Default: true
+
+### DamageLocks
+
+Allows explosions to damage locks.
+- Type: bool
+- Default: true
+
+### Trigger
+
+The trigger condition for this effect. Cannot use Explosive-type triggers. If the trigger does not occur on a specific position/entity, the explosion is created on the user.
+- Alt. Names: TriggerType
+- Type: Trigger
+  - Positional Activate Triggers: BulletLanded, Hit, Damage, Charge, Kill
+- Default: BulletLanded
+
 ### SoundID
 
 The ID or name of the sound to play.
@@ -102,12 +137,3 @@ The time in seconds at the end of the explosion FX duration that it fades over. 
 - Alt. Names: FadeDuration
 - Type: float
 - Default: 0.1
-
-### Trigger
-
-The trigger condition for this effect. Cannot use Explosive-type triggers.
-
-- Alt. Names: TriggerType
-- Type: Trigger
-  - Valid Activate Triggers: BulletLanded, Hit, Damage, Charge, Kill
-- Default: BulletLanded
