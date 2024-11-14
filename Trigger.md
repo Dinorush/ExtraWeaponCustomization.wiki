@@ -35,12 +35,14 @@ Triggers that may be restricted to damage that contains all specified types. Can
 - Bullet | Melee
 - Explo (Explosive)
 - DOT (Damage Over Time)
-- Prec | Weakspot (Enemy Only)
-- Armor (Enemy Only)
-- Flesh
+- Prec | Weakspot
+- Armor
+- Flesh (Unarmored)
 - Enemy
 - Player | Friendly
 - Lock
+
+Players and locks always use Body and Flesh types.
 
 ### DamageType
 
