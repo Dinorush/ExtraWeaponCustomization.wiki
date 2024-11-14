@@ -35,6 +35,7 @@ Triggers that may be restricted to damage that contains all specified types. Can
 - Bullet | Melee
 - Explo (Explosive)
 - DOT (Damage Over Time)
+- Body
 - Prec | Weakspot
 - Armor
 - Flesh (Unarmored)
