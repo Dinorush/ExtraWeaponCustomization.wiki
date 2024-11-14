@@ -1,4 +1,4 @@
-Upon hitting an enemy, applies a damage over time effect for a duration. These can stack, are affected by the damage falloff and backstab bonus of the original hit, and are affected by damage modifiers at the time of firing. The damage is affected by armor and weakspots and does not cause flinch (but can still stagger). If applied by an explosion, damage is affected by both damage falloff of the original shot and the explosion falloff. *Note*: The first damage tick does not occur instantly.
+Upon hitting a target, applies a damage over time effect for a duration. These can stack, are affected by the damage falloff and backstab bonus of the original hit, and are affected by damage modifiers at the time of firing. The damage is affected by armor and weakspots and does not cause flinch (but can still stagger). If applied by an explosion, damage is affected by both damage falloff of the original shot and the explosion falloff. *Note*: The first damage tick does not occur instantly.
 
 # Fields
 
@@ -79,11 +79,23 @@ Ignores damage modifiers when calculating damage dealt.
 - Type: bool
 - Default: false
 
+### FriendlyDamageMulti
+
+Additional multiplier on friendly fire, multiplied with the PlayerDataBlock modifier.
+- Alt. Names: FriendlyMulti, FriendlyMult
+- Type: float
+- Default: 1
+
 ### Trigger
 
 The trigger condition for this effect. Cannot use DOT-type triggers.
-
 - Alt. Names: TriggerType
 - Type: Trigger
   - Valid Activate Triggers: Hit, Damage, Charge
 - Default: Hit
+
+### BatchStacks
+
+Allows multiple damage over time stacks to group into the same instance. Always disabled if StackLimit is used. Disable if the number of damage over time hits needs to be accurate, e.g. for a damage over time hit trigger.
+- Type: bool
+- Default: true
