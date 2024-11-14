@@ -35,7 +35,12 @@ Triggers that may be restricted to damage that contains all specified types. Can
 - Bullet | Melee
 - Explo (Explosive)
 - DOT (Damage Over Time)
-- Prec | Weakspot
+- Prec | Weakspot (Enemy Only)
+- Armor (Enemy Only)
+- Flesh
+- Enemy
+- Player | Friendly
+- Lock
 
 ### DamageType
 
@@ -122,8 +127,8 @@ The maximum number of stored triggers. Any activations past the cap are ignored.
 
 The minimum number of stored triggers that must be accrued before they can be applied.
 
-- Type: int
-- Default: 1
+- Type: float
+- Default: 0
 
 ### Cooldown
 
@@ -136,11 +141,17 @@ After an Activate trigger occurs, the length of time in seconds before any activ
 
 The number of stored triggers that must be accrued before Cooldown applies.
 - Type: float
-- Default: 1
+- Default: 0
 
 ### ActivateResetDelay
 
 Delay in seconds after the last activation before stored triggers are cleared. Ignored if 0.
+- Type: float
+- Default: 0
+
+### ApplyDelay
+
+Delay in seconds after an Apply trigger occurs before the stored activations are applied. Resets will clear any applications still in the delay.
 - Type: float
 - Default: 0
 
@@ -153,7 +164,7 @@ After an Apply trigger occurs, the length of time in seconds before any activati
 
 ### CooldownOnApplyThreshold
 
-The number of Apply triggers that must occur before CooldownOnApply applies.
+The number of Apply triggers that must occur before CooldownOnApply applies. Unlike other thresholds, is not dependent on total stored triggers and only increments by 1 with every application.
 - Type: float
 - Default: 1
 
