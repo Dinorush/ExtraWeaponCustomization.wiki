@@ -1,4 +1,4 @@
-Upon hitting an enemy, grants a damage modifier specific to that enemy for a duration.
+Upon hitting a target, grants a damage modifier specific to that target for a duration.
 
 # Fields
 
