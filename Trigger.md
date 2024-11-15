@@ -29,7 +29,7 @@ Triggers with no customization.
 
 ## Damage Type Triggers
 
-Triggers that may be restricted to damage that contains all specified types. Can be specified in the name (anywhere) or as a field. Set to Any by default. Accepted types:
+Triggers that may be restricted to damage that contains all specified types. Types are specified in the name (anywhere). Set to Any by default. Accepted types:
 
 - Any
 - Bullet | Melee
@@ -44,14 +44,6 @@ Triggers that may be restricted to damage that contains all specified types. Can
 - Lock
 
 Players and locks always use Body and Flesh types.
-
-### DamageType
-
-Field that may be used to specify the damage type rather than the name.
-
-- Alt. Names: Type
-- Type: DamageType
-- Default: Any
 
 ## Damage Trigger
 
