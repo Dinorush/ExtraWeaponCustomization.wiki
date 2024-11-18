@@ -11,7 +11,7 @@ After applying a ping to an enemy, the length of time in seconds before another 
 
 ### Trigger
 
-The trigger for this effect. Resets will not clear pings, only cooldowns and accumulated triggers.
+The trigger for this effect. Only applies to enemies. Resets will not clear pings, only cooldowns and accumulated triggers.
 
 - Alt. Names: TriggerType
 - Type: Trigger
