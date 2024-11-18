@@ -23,9 +23,18 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
     - Has expanded fields.
   - Kill: Triggers after killing an enemy.
 
+All triggers have the "Amount" field:
+
+### Amount
+
+The amount of activations to apply when triggered.
+- Alt. Names: TriggerAmount
+- Type: float
+- Default: 1
+
 ## Basic Triggers
 
-Triggers with no customization.
+Triggers with little customization.
 
 ## Damage Type Triggers
 
@@ -47,7 +56,7 @@ Players and locks always use Body and Flesh types.
 
 ## Damage Trigger
 
-Triggers after damage is dealt to an enemy, applying an activation for each damage dealt.
+Triggers after damage is dealt to an enemy, applying an activation for each damage dealt (multiplied with "Amount").
 
 ### Cap
 
@@ -58,7 +67,7 @@ The maximum amount of damage a single trigger will accept (activations are clamp
 
 ## Charge Trigger
 
-Triggers after damage is dealt to an enemy, applying an activation for the corresponding charge strength. Charge amount is calculated after being cubed, like the normal charge-scaling melee multipliers.
+Triggers after damage is dealt to an enemy, applying an activation for the corresponding charge strength (multiplied with "Amount"). Charge amount is calculated after being cubed, like the normal charge-scaling melee multipliers.
 
 ### Min
 
@@ -76,7 +85,7 @@ The maximum amount of charge that will apply an activation.
 
 ### Scale
 
-Modifies the trigger amount by the charge amount. If disabled, the trigger amount is always set to 1.
+Modifies the trigger amount by the charge amount. If disabled, the trigger amount is always set to "Amount".
 
 - Type: bool
 - Default: true
