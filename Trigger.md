@@ -90,7 +90,7 @@ The Trigger Coordinator object allows for greater customization beyond a single 
 ### Activate
 
 The trigger(s) that store an effect activation. Must have at least one trigger. If Apply is empty, the activations apply immediately.
-- Alt. Names: Triggers, Trigger
+- Alt. Names: Name, Triggers, Trigger
 - Type: List[Trigger] | Trigger
 
 ### Apply
