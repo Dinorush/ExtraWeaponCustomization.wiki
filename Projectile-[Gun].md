@@ -118,7 +118,7 @@ Enables direct hit damage to the user.
 
 ### HitCooldown
 
-Cooldown in seconds before the projectile can hit the same enemy again. If less than 0, can never hit the same enemy twice.
+Time in seconds before the projectile can hit the same enemy again. If less than 0, can never hit the same enemy twice.
 - Type: float
 - Default: -1
 
