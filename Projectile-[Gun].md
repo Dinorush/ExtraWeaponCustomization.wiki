@@ -72,17 +72,33 @@ Enables the projectile's trail FX.
 - Type: bool
 - Default: true
 
+### TrailColor
+
+The color used for the projectile's trail (if applicable). If black (#000000XX), uses the projectile's original trail color.
+- Type: Color
+- Default: #000000FF
+
+### TrailWidth
+
+The width of the projectile's trail. If less than 0, uses the projectile's original trail width.
+- Type: float
+- Default: -1
+
+### TrailTime
+
+The time in seconds that the projectile's trail lasts. If less than 0, uses the projectile's original trail time.
+- Type: float
+- Default: -1
+
 ### GlowColor
 
 The color used for the projectile's glow (if applicable). If black (#000000XX), uses the projectile's original glow color.
-- Alt. Names: Color
 - Type: Color
 - Default: #000000FF
 
 ### GlowRange
 
 The radius of the projectile's glow. If less than 0, uses the projectile's original glow range.
-- Alt. Names: Range
 - Type: float
 - Default: -1
 
@@ -99,6 +115,18 @@ Enables direct hit damage to the user.
 - Alt. Names: DamageUser
 - Type: bool
 - Default: false
+
+### HitCooldown
+
+Cooldown in seconds before the projectile can hit the same enemy again. If less than 0, can never hit the same enemy twice.
+- Type: float
+- Default: -1
+
+### HitIgnoreWallsDuration
+
+Time in seconds after a hit during which the projectile ignores walls. Useful when used in tandem with Homing.
+- Type: float
+- Default: -1
 
 ### VisualLerpDist
 
