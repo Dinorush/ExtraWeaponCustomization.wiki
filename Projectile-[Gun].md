@@ -179,14 +179,14 @@ Delay in seconds after the shot is fired before homing activates.
 
 ### HomingMaxDist
 
-Distance at or beyond which homing no longer applies.
+Distance between the projectile and the target at or beyond which homing no longer applies.
 - Alt. Names: MaxDist
 - Type: float
 - Default: 50
 
 ### HomingMinDist
 
-Distance at or below which homing applies at full strength.
+Distance between the projectile and the target at or below which homing applies at full strength.
 - Alt. Names: MinDist
 - Type: float
 - Default: 15
@@ -259,6 +259,13 @@ Determines when the projectile stops homing.
   - Pierce: Stops homing upon hitting an enemy.
   - Dead: Stops homing when the initial target dies (or if there was no initial target).
   - PierceDead | DeadPierce: Stops homing when the initial target dies or upon hitting an enemy.
+
+### SearchStayOnTarget
+
+Forces the projectile to remain locked onto its current target until it dies. Overrides Pierce SearchStopMode.
+- Alt. Names: StayOnTarget
+- Type: bool
+- Default: false
 
 ### SearchIgnoreWalls
 
