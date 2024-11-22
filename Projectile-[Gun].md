@@ -90,6 +90,12 @@ The time in seconds that the projectile's trail lasts. If less than 0, uses the 
 - Type: float
 - Default: -1
 
+### TrailCullOnDie
+
+Culls the trail immediately when the projectile ends.
+- Type: bool
+- Default: true
+
 ### GlowColor
 
 The color used for the projectile's glow (if applicable). If black (#000000XX), uses the projectile's original glow color.
