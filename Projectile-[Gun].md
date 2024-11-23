@@ -122,6 +122,13 @@ Enables direct hit damage to the user.
 - Type: bool
 - Default: false
 
+### HitFromOwnerPos
+
+Changes hit direction to use the owner's position relative to the target rather than projectile's movement direction. Useful to prevent homing projectiles from dealing back damage when curving behind enemies.
+- Alt. Names: HitFromOwnerPosition
+- Type: bool
+- Default: false
+
 ### HitCooldown
 
 Time in seconds before the projectile can hit the same enemy again. If less than 0, can never hit the same enemy twice.
