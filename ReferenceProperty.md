@@ -6,7 +6,7 @@ Reference Properties can be added without a full object block. Placing an ID ins
 
 ### ID
 
-The unique ID to reference. IDs can be specified on any other property with the field "ID". 0 is ignored.
+The unique ID to reference. IDs can be specified on any other property with the field "ID". 0 is ignored. Only searches for IDs on the weapon it is held by; cannot pull properties from other weapons.
 
 - Alt. Names: ReferenceID
 - Type: int | string
