@@ -1,4 +1,4 @@
-Refers directly to another property on the same weapon by its unique ID. IDs only need to be unique within the weapon's property list. This can preserve behavior through Temp Properties with override enabled. References cannot add a property more than once but will keep it active.
+Refers directly to another property on the same weapon by its unique ID. IDs only need to be unique within the weapon's property list. This can preserve behavior across Temp Properties. References cannot add a property more than once but will keep it active.
 
 Reference Properties can be added without a full object block. Placing an ID inside a property list will implicitly create a Reference Property using that ID.
 
