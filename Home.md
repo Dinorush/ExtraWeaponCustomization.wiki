@@ -12,8 +12,10 @@ If no custom files exist, EWC will generate a template file in your datablock pa
     - `Properties` [List[Object]]: A list of property objects.
       - [Object]
         - `Name` [string]: Name of the property to add.
-        - `ID` [int|string]: Optional unique identifier for use with Reference Property. 
+        - `ID` [int | string]: Optional unique identifier for use with Reference Property. 
         - Additional fields may be modified, depending on the property.
+      - OR [int | string]
+        - Implicitly creates a Reference Property with the given ID.
 
 Although the template and this wiki use the original names of properties and their fields, they are space- and case-insensitive.
 
