@@ -17,7 +17,7 @@ If no custom files exist, EWC will generate a template file in your datablock pa
       - OR [int | string]
         - Implicitly creates a Reference Property with the given ID.
 
-Although the template and this wiki use the original names of properties and their fields, they are space- and case-insensitive.
+Although the template and this wiki use the original names of properties and their fields, they are space- and case-insensitive (excluding IDs).
 
 You may create any number of JSON files within the ExtraWeaponCustomization folder with any name you want. Additionally, on-the-fly edits are supported - you do not need to reboot or even swap off/on the weapon.
 
