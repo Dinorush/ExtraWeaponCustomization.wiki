@@ -16,6 +16,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - Wield: Triggers when swapping to the weapon.
   - Bullet Landed | Melee Landed: Triggers when a bullet or melee hits anything.
 - Damage Type Triggers
+  - PreHit: Triggers before damage is dealt to an enemy.
   - Hit: Triggers after damage is dealt to an enemy.
   - Damage: Triggers after damage is dealt to an enemy, applying an activation for each damage dealt.
     - Has expanded fields.
@@ -53,6 +54,12 @@ Triggers that may be restricted to damage that contains all specified types. Typ
 - Lock
 
 Players and locks always use Body and Flesh types.
+
+### UniqueThreshold
+
+The number of activations the trigger must accrue on at least one unique target before it allows an activation to apply. *Does not apply to Kill.
+- Type: float
+- Default: 0
 
 ## Damage Trigger
 
