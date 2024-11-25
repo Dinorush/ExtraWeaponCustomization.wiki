@@ -149,7 +149,7 @@ The number of stored triggers that must be accrued before Cooldown applies.
 
 ### ActivateResetDelay
 
-Delay in seconds after the last activation before stored triggers are cleared. Ignored if 0.
+Delay in seconds after the last activation before stored triggers are cleared and triggers are reset. Ignored if 0.
 - Type: float
 - Default: 0
 
@@ -174,7 +174,19 @@ The number of Apply triggers that must occur before CooldownOnApply applies. Unl
 
 ### ApplyResetDelay
 
-Delay in seconds after the last Apply trigger before stored Apply occurrences are cleared (for the cooldown threshold). Ignored if 0.
+Delay in seconds after the last Apply trigger before stored Apply occurrences are cleared (for the cooldown threshold) and triggers are reset. Ignored if 0.
+- Type: float
+- Default: 0
+
+### ResetDelay
+
+Delay in seconds after a Reset trigger occurs before the reset applies. Incompatible with ResetPreviousOnly.
+- Type: float
+- Default: 0
+
+### ResetResetDelay
+
+Delay in seconds after the last Reset trigger before reset triggers are reset. Ignored if 0.
 - Type: float
 - Default: 0
 
