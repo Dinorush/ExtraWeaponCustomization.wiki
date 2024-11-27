@@ -23,6 +23,13 @@ The stagger multiplier of the effect.
 - Type: float
 - Default: 0
 
+### FriendlyDamageMulti
+
+Additional multiplier on friendly fire, multiplied with the PlayerDataBlock modifier.
+- Alt. Names: FriendlyMulti, FriendlyMult
+- Type: float
+- Default: 1
+
 ### Duration
 
 The length of time in seconds that the effect lasts. If Duration * TickRate is not a whole number, it is rounded down.
@@ -79,12 +86,12 @@ Ignores damage modifiers when calculating damage dealt.
 - Type: bool
 - Default: false
 
-### FriendlyDamageMulti
+### ApplyAttackCooldown
 
-Additional multiplier on friendly fire, multiplied with the PlayerDataBlock modifier.
-- Alt. Names: FriendlyMulti, FriendlyMult
-- Type: float
-- Default: 1
+Causes enemies to suffer damage taken cooldowns on their abilities. This prevents them from using non-tank tongues and cancels shooter barrages.
+- Alt. Names: ApplyAttackCooldowns
+- Type: bool
+- Default: false
 
 ### Trigger
 
