@@ -46,7 +46,7 @@ Applies a damage over time effect. [Hit, Damage, Charge]
 Causes explosions where bullets land.
 ### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod)
 Applies a fire rate modifier.
-### [Fire Shot](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireShot-%5BGun%5D)
+### [Fire Shot \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireShot-%5BGun%5D)
 Fires shots at offsets.
 ### [Health Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthMod)
 Modifies the user's health.
