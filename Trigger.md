@@ -74,28 +74,39 @@ The maximum amount of damage a single trigger will accept (activations are clamp
 
 ## Charge Trigger
 
-Triggers after damage is dealt to an enemy, applying an activation for the corresponding charge strength (multiplied with "Amount"). Charge amount is calculated after being cubed, like the normal charge-scaling melee multipliers.
+Triggers after damage is dealt to an enemy, applying an activation for the corresponding charge strength.
 
 ### Min
 
-The minimum amount of charge that will apply an activation. Ignored if 0 or less.
-
+The modifier applied to amount when at MinRequired charge.
 - Type: float
 - Default: 0
 
 ### Max
 
-The maximum amount of charge that will apply an activation.
-
+The modifier applied to amount when at MaxRequired charge.
 - Type: float
 - Default: 1
 
-### Scale
+### Exponent
 
-Modifies the trigger amount by the charge amount. If disabled, the trigger amount is always set to "Amount".
+The exponent used in calculations between MinRequired and MaxRequired charge.
+- Type: float
+- Default: 1
 
-- Type: bool
-- Default: true
+### MinRequired
+
+The minimum amount of charge that will apply an activation. Ignored if 0 or less.
+- Alt. Names: MinReq
+- Type: float
+- Default: 0
+
+### MaxRequired
+
+The maximum amount of charge that will apply an activation.
+- Alt. Names: MaxReq
+- Type: float
+- Default: 1
 
 # Trigger Coordinator
 
