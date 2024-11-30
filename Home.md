@@ -30,7 +30,7 @@ References another property on the same object by its unique ID.
 # Effects
 ### [Accelerate \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate-%5BGun%5D)
 Fire rate and/or damage changes with continuous fire.
-### [Ammo Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoMod-%5BGun%5D)
+### [Ammo Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoMod)
 Modifies the magazine/reserve ammo counts.
 ### [Ammo Regen \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoRegen-%5BGun%5D)
 Continually modifies magazine/reserve ammo counts.
