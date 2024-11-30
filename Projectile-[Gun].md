@@ -104,6 +104,12 @@ The color used for the projectile's glow (if applicable). If black (#000000XX), 
 
 ### GlowRange
 
+The intensity of the projectile's glow.
+- Type: float
+- Default: 1
+
+### GlowRange
+
 The radius of the projectile's glow. If less than 0, uses the projectile's original glow range.
 - Type: float
 - Default: -1
