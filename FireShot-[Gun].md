@@ -34,6 +34,19 @@ Only applies to shotguns. Fires a single bullet at offsets rather than a whole s
 - Type: bool
 - Default: false
 
+### FireFromHitPos
+
+Only usable with positional triggers. Fires the shots from the position that they landed on rather than the user.
+- Type: bool
+- Default: false
+- Positional Triggers: BulletLanded, Hit, Damage, Charge, Kill
+
+### HitTriggerTarget
+
+Only usable with FireFromHitPos. When spawned on a hit, shots can hit the target they were fired from.
+- Type: bool
+- Default: false
+
 ### Trigger
 
 The trigger for this effect.
