@@ -1,4 +1,4 @@
-When the trigger condition occurs, grants or takes away ammo from the clip and/or reserves. Compatible with ReserveClip, although ClipChange and ReserveChange can never grant more ammo than their respective caps.
+When the trigger condition occurs, grants or takes away ammo from the clip and/or reserves. Compatible with ReserveClip, although ClipChange and ReserveChange can never grant more ammo than their respective caps. If given to a melee weapon, ReceiverSlot must be specified.
 
 # Fields
 
