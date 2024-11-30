@@ -98,7 +98,7 @@ Culls the trail immediately when the projectile ends.
 
 ### GlowColor
 
-The color used for the projectile's glow (if applicable). If black (#000000XX), uses the projectile's original glow color.
+The color used for the projectile's glow. If black (#000000XX), uses the projectile's original glow color.
 - Type: Color
 - Default: #000000FF
 
