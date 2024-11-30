@@ -124,6 +124,13 @@ The color used for the explosion FX.
 - Type: Color
 - Default: #FF3300FF
 
+### GlowIntensity
+
+The intensity of the explosion FX.
+- Alt. Names: Intensity
+- Type: float
+- Default: 5
+
 ### GlowDuration
 
 The time in seconds that the explosion FX stays visible.
