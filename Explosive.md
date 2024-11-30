@@ -28,6 +28,12 @@ The maximum radius from the explosion within which damage is dealt.
 - Type: float
 - Default: 0
 
+### Exponent
+
+The exponent used in damage calculations. Higher exponents cause damage to drop off sooner.
+- Type: float
+- Default: 1
+
 ### PrecisionDamageMulti
 
 The precision multiplier when damaging a weakspot. Cannot deal less than non-weakspot damage.
