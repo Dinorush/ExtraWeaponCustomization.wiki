@@ -93,6 +93,24 @@ Causes enemies to suffer damage taken cooldowns on their abilities. This prevent
 - Type: bool
 - Default: false
 
+### GlowColor
+
+The color of the glow applied to enemies afflicted with a damage over time effect.
+- Type: Color
+- Default: #000000FF
+
+### GlowIntensity
+
+The intensity of the glow. Effect stacks increase this additively.
+- Type: float
+- Default: 1
+
+### GlowRange
+
+The radius of the glow.
+- Type: float
+- Default: 0
+
 ### Trigger
 
 The trigger condition for this effect. Cannot use DOT-type triggers.
