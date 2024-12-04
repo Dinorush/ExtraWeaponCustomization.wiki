@@ -142,7 +142,7 @@ The chance for Activate triggers to occur. Does not cause a Cooldown if the chan
 
 The maximum number of stored triggers. Any activations past the cap are ignored. Ignored if 0.
 
-- Type: int
+- Type: float
 - Default: 0
 
 ### Threshold
