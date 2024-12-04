@@ -16,11 +16,11 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - Wield: Triggers when swapping to the weapon.
   - Bullet Landed | Melee Landed: Triggers when a bullet or melee hits anything.
 - Damage Type Triggers
-  - PreHit: Triggers before damage is dealt to an enemy.
-  - Hit: Triggers after damage is dealt to an enemy.
-  - Damage: Triggers after damage is dealt to an enemy, applying an activation for each damage dealt.
+  - PreHit: Triggers before damage is dealt to a target.
+  - Hit: Triggers after damage is dealt to a target.
+  - Damage: Triggers after damage is dealt to a target, applying an activation for each damage dealt.
     - Has expanded fields.
-  - Charge: Triggers after damage is dealt to an enemy, applying an activation for the corresponding charge strength.
+  - Charge: Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
     - Has expanded fields.
   - Kill: Triggers after killing an enemy.
 
