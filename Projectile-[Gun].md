@@ -1,4 +1,4 @@
-Causes the weapon to fire projectiles instead of hitscan bullets. Damage modifiers are applied when the projectile lands rather than when the projectile is fired. Backstab damage is calculated using the projectile's movement direction.
+Causes the weapon to fire projectiles instead of hitscan bullets. Damage modifiers are applied when the projectile lands rather than when the projectile is fired. Backstab damage is calculated using the projectile's movement direction. If TempProperties exist on the weapon, the active properties are saved to the projectile upon firing.
 
 # Fields
 
