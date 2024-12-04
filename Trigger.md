@@ -187,7 +187,7 @@ After an Apply trigger occurs, the length of time in seconds before any activati
 ### CooldownOnApplyThreshold
 
 The number of Apply triggers that must occur before CooldownOnApply applies. Unlike other thresholds, is not dependent on total stored triggers and only increments by 1 with every application.
-- Type: float
+- Type: int
 - Default: 1
 
 ### ApplyResetDelay
