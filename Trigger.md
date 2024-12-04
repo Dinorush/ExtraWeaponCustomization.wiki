@@ -35,7 +35,7 @@ The amount of activations to apply when triggered.
 
 ## Basic Triggers
 
-Triggers with little customization.
+Triggers with no customization beyond Amount.
 
 ## Damage Type Triggers
 
