@@ -96,7 +96,7 @@ The exponent used in calculations between MinRequired and MaxRequired charge.
 
 ### MinRequired
 
-The minimum amount of charge that will apply an activation. Ignored if 0 or less.
+The minimum amount of charge that will apply an activation.
 - Alt. Names: MinReq
 - Type: float
 - Default: 0
@@ -117,7 +117,7 @@ The Trigger Coordinator object allows for greater customization beyond a single 
 ### Activate
 
 The trigger(s) that store an effect activation. Must have at least one trigger. If Apply is empty, the activations apply immediately.
-- Alt. Names: Name, Triggers, Trigger
+- Alt. Names: Triggers, Trigger
 - Type: List[Trigger] | Trigger
 
 ### Apply
