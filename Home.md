@@ -22,10 +22,6 @@ Although the template and this wiki use the original names of properties and the
 You may create any number of JSON files within the ExtraWeaponCustomization folder with any name you want. Additionally, on-the-fly edits are supported - you do not need to reboot or even swap off/on the weapon.
 
 The following is a list of the properties. For additional documentation on these and their fields, see their individual pages.
-# Misc
-
-### [Reference Property](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReferenceProperty)
-References another property on the same object by its unique ID.
 
 # Effects
 ### [Accelerate \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate-%5BGun%5D)
@@ -92,3 +88,8 @@ Gives bullets a bigger entity hitbox.
 Applies a multiplier to tumor damage.
 ### [Wall Pierce \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/WallPierce-%5BGun%5D)
 Bullets can damage enemies through walls.
+
+# Misc
+
+### [Reference Property](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReferenceProperty)
+References another property on the same object by its unique ID.
