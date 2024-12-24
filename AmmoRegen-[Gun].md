@@ -46,6 +46,12 @@ This effect remains active while the gun is not held.
 - Type: bool
 - Default: true
 
+### ResetWhileFull
+
+Empties accumulated buffers while ammo cannot be granted or taken.
+- Type: bool
+- Default: true
+
 ### DelayAfterTrigger
 
 The delay in seconds before ammo regen begins after the trigger occurs.
