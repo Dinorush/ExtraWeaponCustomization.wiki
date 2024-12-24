@@ -277,14 +277,14 @@ Determines how the first target is chosen.
 
 ### SearchStopMode
 
-Determines when the projectile stops homing.
+Determines when the projectile stops homing. Multiple values can be combined in any order, e.g. DeadPierce.
 - Alt. Names: StopMode
 - Default: None
 - Accepted Values:
   - None: Homing never stops.
   - Pierce: Stops homing upon hitting an enemy.
-  - Dead: Stops homing when the initial target dies (or if there was no initial target).
-  - PierceDead | DeadPierce: Stops homing when the initial target dies or upon hitting an enemy.
+  - Dead: Stops homing when the initial target dies.
+  - Invalid: Stops homing when if a target is not able to be acquired (either initially or after the current target is hit/dead).
 
 ### SearchStayOnTarget
 
