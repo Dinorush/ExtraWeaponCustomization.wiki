@@ -53,11 +53,13 @@ Triggers that may be restricted to damage that contains all specified types. Typ
 - Prec | Weakspot
 - Armor
 - Flesh (Unarmored)
+- Foamed (Target is foamed)
+- Unfoamed (Target is not foamed)
 - Enemy
 - Player | Friendly
 - Lock
 
-Players and locks always use Body and Flesh types.
+Players and locks always use Body, Flesh, and Unfoamed types.
 
 ### UniqueThreshold
 
