@@ -15,9 +15,32 @@ The precision multiplier when hitting a weakspot. Cannot apply less than non-wea
 - Type: float
 - Default: 0
 
+### FoamTime
+
+Specifies the time targets will be foamed for when foamed by this effect's direct hits. Ignored if 0 or less. Note: stable only for foam effects with the same values. Different foam effects (including bubbles) will override with their own logic!
+- Alt. Names: Time
+- Type: float
+- Default: 0
+
+### FoamTimeType
+
+Determines how FoamTime interacts with the target's normal foam time.
+- Alt. Names: TimeType
+- Default: Min
+- Accepted Types:
+  - Min: Uses the minimum between FoamTime and the target's foam time.
+  - Mult | Multiply: Multiplies the target's foam time by FoamTime.
+  - Override: Uses FoamTime, ignoring the target's foam time.
+
 ### IgnoreArmor
 
 Ignores armor when calculating direct hit foam applied.
+- Type: bool
+- Default: false
+
+### IgnoreBackstab
+
+Ignores backstab multipliers when calculating direct hit foam applied.
 - Type: bool
 - Default: false
 
