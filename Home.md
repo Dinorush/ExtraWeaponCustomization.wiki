@@ -44,6 +44,8 @@ Causes explosions where bullets land.
 Applies a fire rate modifier.
 ### [Fire Shot \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireShot-%5BGun%5D)
 Fires shots at offsets.
+### [Foam](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Foam)
+Applies foam where bullets land. [BulletLanded, Prehit, Hit, Damage, Charge]
 ### [Health Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthMod)
 Modifies the user's health.
 ### [Recoil Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/RecoilMod-%5BGun%5D)
