@@ -10,27 +10,10 @@ Amount of foam applied to enemies on direct hit triggers. Scales with weakspot a
 
 ### PrecisionAmountMulti
 
-The precision multiplier when hitting a weakspot. Cannot apply less than non-weakspot amount.
+The precision multiplier for direct foam when hitting a weakspot. Cannot apply less than non-weakspot amount.
 - Alt. Names: PrecisionMulti, PrecisionMult, Precision
 - Type: float
 - Default: 0
-
-### FoamTime
-
-Specifies the time targets will be foamed for when foamed by this effect's direct hits. Ignored if 0 or less. Note: stable only for foam effects with the same values. Different foam effects (including bubbles) will override with their own logic!
-- Alt. Names: Time
-- Type: float
-- Default: 0
-
-### FoamTimeType
-
-Determines how FoamTime interacts with the target's normal foam time.
-- Alt. Names: TimeType
-- Default: Min
-- Accepted Types:
-  - Min: Uses the minimum between FoamTime and the target's foam time.
-  - Mult | Multiply: Multiplies the target's foam time by FoamTime.
-  - Override: Uses FoamTime, ignoring the target's foam time.
 
 ### IgnoreArmor
 
@@ -65,11 +48,41 @@ Amount/volume that foam blobs expand by per second, up to BubbleAmount.
 - Type: float
 - Default: 0.3
 
+### BubbleOnDoors
+
+Allows bubbles to be applied to doors.
+- Alt. Names: OnDoors
+- Type: bool
+- Default: true
+
+### FoamTime
+
+Specifies the time targets will be foamed for when foamed by this effect. If 0 or less, uses the target's natural foam time instead. If multiple sources with different foam times foam a target, they add foam time proportional to the foam amount applied.
+- Alt. Names: Time
+- Type: float
+- Default: 0
+
+### FoamTimeType
+
+Determines how FoamTime interacts with the target's normal foam time.
+- Alt. Names: TimeType
+- Default: Min
+- Accepted Types:
+  - Min: Uses the minimum between FoamTime and the target's foam time.
+  - Mult | Multiply: Multiplies the target's foam time by FoamTime.
+  - Override: Uses FoamTime, ignoring the target's foam time.
+
 ### IgnoreFalloff
 
 Ignores damage falloff for foam amount and expansion speed.
 - Type: bool
 - Default: false
+
+### IgnoreBooster
+
+Ignores Glue Strength booster modifiers on foam strength.
+- Type: bool
+- Default: true
 
 ### Trigger
 
