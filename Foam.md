@@ -27,6 +27,13 @@ Ignores backstab multipliers when calculating direct hit foam applied.
 - Type: bool
 - Default: false
 
+### IgnoreDamageMods
+
+Ignores damage modifiers when calculating direct hit foam applied.
+- Alt. Names: IgnoreDamageMod
+- Type: bool
+- Default: false
+
 ### BubbleAmount
 
 The amount/volume of foam blob created where triggers occur. Still applies on direct hits to enemies (can stack with Amount). Obeys normal foam rules, i.e. unaffected by armor and weakspots. Default for most vanilla foam is 3.
@@ -52,6 +59,13 @@ Amount/volume that foam blobs expand by per second, up to BubbleAmount.
 
 Allows bubbles to be applied to doors.
 - Alt. Names: OnDoors
+- Type: bool
+- Default: true
+
+### BubbleIgnoreModifiers
+
+Bubbles ignore modifiers applied when hitting enemies (weakspot, armor, damage mods). When disabled, uses the same modifier settings as direct hit foam.
+- Alt. Names: BubbleIgnoreMods
 - Type: bool
 - Default: true
 
