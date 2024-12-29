@@ -15,7 +15,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - Reload Start: Triggers when a reload is started.
   - Wield: Triggers when swapping to the weapon.
   - Bullet Landed | Melee Landed: Triggers when a bullet or melee hits anything.
-  - HitTaken: Triggers after the user takes damage.
+  - Hit Taken: Triggers after the user takes damage.
 - Damage Type Triggers
   - PreHit: Triggers before damage is dealt to a target.
   - Hit: Triggers after damage is dealt to a target.
@@ -25,8 +25,10 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
     - Has expanded fields.
   - Kill: Triggers after killing an enemy.
 - Misc Triggers
-  - DamageTaken: Triggers after the user takes damage, applying an activation for each damage taken.
+  - Damage Taken: Triggers after the user takes damage, applying an activation for each damage taken.
     - Has expanded fields.
+
+*Note*: Hit Taken and Damage Taken triggers are incompatible with CConsole and will not run if it is present.
 
 All triggers have the "Amount" field:
 
