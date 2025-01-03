@@ -11,9 +11,16 @@ The base projectile type to use.
   - Values: TargetingTiny, TargetingSmall, TargetingMedium, TargetingLarge, SemiTargetingQuick, InfectionBomb, TargetingSmallFast, NotTargetingSmallFast, SemiTargetingBoss, SemiTargetingBossArtillery, RagingBoss, NotTargetingBigFast, NotTargetingSmallPellet, TargetSpread
 - Default: NotTargetingSmallFast
 
-### Speed
+### MinSpeed
 
-The speed of the projectile (in meters/s).
+The minimum speed of the projectile (in meters/s).
+- Alt. Names: Speed
+- Type: float
+- Default: 0
+
+### MaxSpeed
+
+The maximum speed of the projectile (in meters/s). If less than MinSpeed, only MinSpeed is used.
 - Type: float
 - Default: 0
 
