@@ -22,6 +22,20 @@ The length of time in seconds that the modifier lasts.
 - Type: float
 - Default: 0
 
+### RefreshPrevious
+
+Trigger applications refresh existing modifiers.
+- Alt. Names: Refresh
+- Type: bool
+- Default: false
+
+### DecayTime
+
+When RefreshPrevious is enabled, specifies the time for a single stack/modifier to decay. Note: if a triggers adds several modifiers at once (e.g. Damage), this specifies the time for only one of those to decay.
+- Alt. Names: Decay
+- Type: float
+- Default: 0
+
 ### StackType
 
 Determines how multiple damage modifiers stack.
