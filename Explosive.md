@@ -179,7 +179,7 @@ Radius within which screen shake applies at full strength. Uses InnerRadius inst
 - Type: float
 - Default: 0
 
-### ScreenShakeDuration
+### ScreenShakeRadius
 
 Maximum radius within which screen shake applies. Uses Radius instead if 0. Shake strength scales between radii by Exponent.
 - Alt. Names: ShakeRadius
