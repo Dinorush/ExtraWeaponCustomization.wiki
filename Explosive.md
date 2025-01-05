@@ -150,3 +150,38 @@ The time in seconds at the end of the explosion FX duration that it fades over. 
 - Alt. Names: FadeDuration
 - Type: float
 - Default: 0.1
+
+### ScreenShakeIntensity
+
+Intensity of screen shake applied by this explosion.
+- Alt. Names: ShakeIntensity
+- Type: float
+- Default: 0
+
+### ScreenShakeFrequency
+
+Frequency of the screen shake.
+- Alt. Names: ShakeFrequency
+- Type: float
+- Default: 30
+
+### ScreenShakeDuration
+
+Time in seconds that the screen shake lasts.
+- Alt. Names: ShakeDuration
+- Type: float
+- Default: 0
+
+### ScreenShakeInnerRadius
+
+Radius within which screen shake applies at full strength. Uses InnerRadius instead if 0. Shake strength scales between radii by Exponent.
+- Alt. Names: ShakeInnerRadius
+- Type: float
+- Default: 0
+
+### ScreenShakeDuration
+
+Maximum radius within which screen shake applies. Uses Radius instead if 0. Shake strength scales between radii by Exponent.
+- Alt. Names: ShakeRadius
+- Type: float
+- Default: 0
