@@ -20,17 +20,17 @@ The length of time in seconds that the modifier lasts.
 - Type: float
 - Default: 0
 
-### RefreshPrevious
+### CombineModifiers
 
-Trigger applications refresh existing modifiers.
-- Alt. Names: Refresh
+Combines triggers into a single accumulated amount (per target). It begins decaying Duration seconds after the last trigger (per target). 
+- Alt. Names: Combine
 - Type: bool
 - Default: false
 
-### DecayTime
+### CombineDecayTime
 
-When RefreshPrevious is enabled, specifies the time for a single stack/modifier to decay. Note: if a triggers adds several modifiers at once (e.g. Damage), this specifies the time for only one of those to decay.
-- Alt. Names: Decay
+When CombineModifiers is enabled, specifies the time it takes for a single trigger to decay away. If 0, all accumulated triggers decay immediately.
+- Alt. Names: CombineDecay, DecayTime, Decay
 - Type: float
 - Default: 0
 
