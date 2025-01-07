@@ -100,7 +100,7 @@ The modifier applied to amount when at MaxRequired charge.
 
 The exponent used in calculations between MinRequired and MaxRequired charge.
 - Type: float
-- Default: 1
+- Default: 3
 
 ### MinRequired
 
