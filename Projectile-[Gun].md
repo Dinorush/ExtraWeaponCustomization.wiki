@@ -154,12 +154,18 @@ Time in seconds after a hit during which the projectile ignores walls. Useful wh
 - Type: float
 - Default: -1
 
-### RunHitTriggers
+### RicochetCount
 
-Enables running hit triggers when the projectile hits a target.
-- Alt. Names: HitTriggers
+Number of times bullets can ricochet off walls before dying.
+- Alt. Names: Ricochet
+- Type: int
+- Default: 0
+
+### RicochetOnHit
+
+Allows ricocheting off targets hit. The projectile must have enough pierce and ricochet remaining to do so.
 - Type: bool
-- Default: true
+- Default: false
 
 ### VisualLerpDist
 
