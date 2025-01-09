@@ -52,7 +52,7 @@ Only usable with FireFromHitPos. When spawned on a hit, shots can hit the target
 
 ### RunHitTriggers
 
-Enables running hit triggers (e.g. Hit, BulletLanded) from this bullet.
+Enables running hit triggers (e.g. Hit, BulletLanded) from bullets fired by this.
 - Alt. Names: HitTriggers
 - Type: bool
 - Default: true
