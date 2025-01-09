@@ -34,18 +34,28 @@ Only applies to shotguns. Fires a single bullet at offsets rather than a whole s
 - Type: bool
 - Default: false
 
-### FireFromHitPos
+### FireFrom
 
-Only usable with positional triggers. Fires the shots from the position that they landed on rather than the user.
-- Type: bool
-- Default: false
-- Positional Triggers: BulletLanded, Hit, Damage, Charge, Kill
+Determines where the shot fires from.
+- Default: User
+- Accepted Types:
+  - User: Fires from the player.
+  - HitPos: Fires from where the bullet landed, in the direction of the original shot.
+  - HitNormal: Fires from where the bullet landed, in the direction of the surface's normal. Must be paired with a positional hit trigger (e.g. BulletLanded, Hit).
+  - HitReflect: Fires from where the bullet landed, in the direction of the original shot reflected across the surface's normal (like ricochet). Must be paired with a positional hit trigger (e.g. BulletLanded, Hit).
 
 ### HitTriggerTarget
 
 Only usable with FireFromHitPos. When spawned on a hit, shots can hit the target they were fired from.
 - Type: bool
 - Default: false
+
+### RunHitTriggers
+
+Enables running hit triggers (e.g. Hit, BulletLanded) from this bullet.
+- Alt. Names: HitTriggers
+- Type: bool
+- Default: true
 
 ### Trigger
 
