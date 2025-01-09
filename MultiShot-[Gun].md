@@ -56,3 +56,10 @@ Only applies to shotguns. Fires a single bullet at offsets rather than a whole s
 - Alt. Names: SingleBullet
 - Type: bool
 - Default: false
+
+### RunHitTriggers
+
+Enables running hit triggers (e.g. Hit, BulletLanded) from bullets fired by this.
+- Alt. Names: HitTriggers
+- Type: bool
+- Default: true
