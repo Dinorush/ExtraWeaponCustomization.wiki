@@ -38,9 +38,10 @@ Determines where the shot fires from.
 - Default: User
 - Accepted Types:
   - User: Fires from the player.
-  - HitPos: Fires from where the bullet landed, in the direction of the original shot.
-  - HitNormal: Fires from where the bullet landed, in the direction of the surface's normal. Must be paired with a positional hit trigger (e.g. BulletLanded, Hit).
-  - HitReflect: Fires from where the bullet landed, in the direction of the original shot reflected across the surface's normal (like ricochet). Must be paired with a positional hit trigger (e.g. BulletLanded, Hit).
+  - HitPos: Fires from where the bullet landed, in the direction of the original shot. Must be paired with a positional hit trigger.
+  - HitNormal: Fires from where the bullet landed, in the direction of the surface's normal. Must be paired with a positional hit trigger. 
+  - HitReflect: Fires from where the bullet landed, in the direction of the original shot reflected across the surface's normal (like ricochet). Must be paired with a positional hit trigger.
+    - Positional triggers: BulletLanded, Prehit, Hit, Damage, Kill
 
 ### HitTriggerTarget
 
