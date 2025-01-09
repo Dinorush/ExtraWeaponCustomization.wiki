@@ -15,7 +15,11 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - Reload Start: Triggers when a reload is started.
   - Wield: Triggers when swapping to the weapon.
   - Bullet Landed | Melee Landed: Triggers when a bullet or melee hits anything.
+  - Charge Landed: Triggers when a melee hits anything, applying an activation for the corresponding charge strength.
+    - Has expanded fields. (See Charge under Damage Type Triggers)
   - Hit Taken: Triggers after the user takes damage.
+  - Damage Taken: Triggers after the user takes damage, applying an activation for each damage taken.
+    - Has expanded fields. (See Damage under Damage Type Triggers)
 - Damage Type Triggers
   - PreHit: Triggers before damage is dealt to a target.
   - Hit: Triggers after damage is dealt to a target.
@@ -24,9 +28,6 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - Charge: Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
     - Has expanded fields.
   - Kill: Triggers after killing an enemy.
-- Misc Triggers
-  - Damage Taken: Triggers after the user takes damage, applying an activation for each damage taken.
-    - Has expanded fields.
 
 *Note*: Hit Taken and Damage Taken triggers are incompatible with CConsole and will not run if it is present.
 
@@ -41,7 +42,7 @@ The amount of activations to apply when triggered.
 
 ## Basic Triggers
 
-Triggers with no customization beyond Amount.
+Triggers with no customization beyond Amount unless otherwise stated.
 
 ## Damage Type Triggers
 
@@ -69,9 +70,7 @@ The number of activations the trigger must accrue on at least one unique target 
 - Type: float
 - Default: 0
 
-## Damage Trigger
-
-Triggers after damage is dealt to an enemy, applying an activation for each damage dealt (multiplied with "Amount").
+## Damage & Damage Taken Triggers
 
 ### Cap
 
@@ -80,9 +79,7 @@ The maximum amount of damage a single trigger will accept (activations are clamp
 - Type: float
 - Default: 0
 
-## Charge Trigger
-
-Triggers after damage is dealt to an enemy, applying an activation for the corresponding charge strength.
+## Charge & Charge Landed Triggers
 
 ### Min
 
@@ -115,21 +112,6 @@ The maximum amount of charge that will apply an activation.
 - Alt. Names: MaxReq
 - Type: float
 - Default: 1
-
-## Misc Triggers
-
-Triggers that do not fit under Basic or DamageType triggers.
-
-## Damage Taken Trigger
-
-Triggers after the user takes damage, applying an activation for each damage taken (multiplied with "Amount").
-
-### Cap
-
-The maximum amount of damage a single trigger will accept (activations are clamped to the Cap). Ignored if 0 or less.
-
-- Type: float
-- Default: 0
 
 # Trigger Coordinator
 
