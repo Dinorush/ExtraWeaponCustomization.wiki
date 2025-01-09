@@ -18,13 +18,11 @@ Number of times to repeat the offsets, increasing by a factor each time. For ins
 - Type: int
 - Default: 0
 
-### ApplySpreadPerShot
+### Spread
 
-Applies weapon spread to each individual bullet. Shotgun cone size is always applied.
-
-- Alt. Names: ApplySpread
-- Type: bool
-- Default: false
+Specifies the spread to apply to each bullet (in addition to shotgun cone size). If less than 0, uses the weapon's spread.
+- Type: float
+- Default: 0
 
 ### ForceSingleBullet
 
