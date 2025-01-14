@@ -1,4 +1,4 @@
-ExtraWeaponCustomization allows rundown developers to modify their guns with several options. Although there is no distinction in the the custom JSON files, the properties are broadly separated into two categories:
+ExtraWeaponCustomization allows rundown developers to modify their guns with several properties. Although there is no distinction in the the custom JSON files, the properties are broadly separated into two categories:
 
 - Effects: Trigger on a condition, can have multiple of the same type on the same weapon.
 - Traits: Modify the innate behavior of a weapon. Can only have one of each.
