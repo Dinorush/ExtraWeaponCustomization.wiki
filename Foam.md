@@ -69,6 +69,13 @@ Bubbles ignore modifiers applied when hitting enemies (weakspot, armor, damage m
 - Type: bool
 - Default: true
 
+### BubbleLifetime
+
+The length of time in seconds that bubbles last. If 0 or less, bubbles live forever.
+- Alt. Names: Lifetime
+- Type: float
+- Default: 0
+
 ### FoamTime
 
 Specifies the time targets will be foamed for when foamed by this effect. If 0 or less, uses the target's natural foam time instead. If multiple sources with different foam times foam a target, they add foam time proportional to the foam amount applied.
