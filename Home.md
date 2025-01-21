@@ -72,6 +72,8 @@ Applies a multiplier to backstab damage.
 Toggles archetype and audio on a trigger.
 ### [Enforce Fire Rate \[Auto\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BAuto%5D)
 Fires more bullets per frame to match the exact fire rate.
+### [Hitmarker Cooldown](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HitmarkerCooldown)
+Sets a cooldown on how frequently the weapon can generate hitmarkers.
 ### [Hold Burst \[Burst\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BBurst%5D)
 Releasing the trigger ends a burst early.
 ### [Multi Shot \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/MultiShot-%5BGun%5D)
