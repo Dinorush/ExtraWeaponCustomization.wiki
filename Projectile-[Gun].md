@@ -52,8 +52,15 @@ The gravity scale applied to the projectile.
 
 ### HitSize
 
-The hit detection radius in meters for entities (enemies/players/padlocks). 0 radius uses line hit detection.
+The hit detection radius in meters for enemies and padlocks. 0 radius uses line hit detection.
 - Alt. Names: Size
+- Type: float
+- Default: 0
+
+### HitSizeFriendly
+
+The hit detection radius in meters for players.
+- Alt. Names: SizeFriendly
 - Type: float
 - Default: 0
 
