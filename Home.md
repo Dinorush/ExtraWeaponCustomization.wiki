@@ -1,3 +1,9 @@
+# Quickstart Guide
+
+If you have not worked with datablocks, plugins that use the Custom folder, or simply want some examples, [click here!](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Quickstart-&-Examples)
+
+# Custom Files
+
 ExtraWeaponCustomization allows rundown developers to modify their guns with several properties. Although there is no distinction in the the custom JSON files, the properties are broadly separated into two categories:
 
 - Effects: Trigger on a condition, can have multiple of the same type on the same weapon.
