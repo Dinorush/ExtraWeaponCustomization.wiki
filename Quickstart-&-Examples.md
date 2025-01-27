@@ -124,6 +124,56 @@ The following sections will detail examples from things I've done.
 
 # Examples
 
+### Customizing Damage Type Triggers
+
+Triggers tied to hitting or damaging targets may often be restricted to certain types of hits. The different types can be seen on [the wiki page](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#damage-type-triggers). These types can be specified by adding them to the trigger name.
+```json
+"Properties": [
+  {
+    "Name": "DamageMod",
+    "Mod": 1.1,
+    "Cap": 2.0,
+    "StackType": "Add",
+    "Duration": 9999,
+    "Trigger": {
+      "Activate": "HitWeakspotEnemy",
+      "Reset": "HitBodyEnemy"
+    }
+  }
+]
+```
+This example grants +10% damage, up to +100%, for each consecutive weakspot hit. Landing a non-weakspot hit, however, resets the bonus.
+
+_Types are not ordered, so "Weakspot Hit Enemy" and "enemybodyhit" are also valid._
+
+### Using Trigger Objects (Charge Trigger)
+
+Some triggers have fields that can be customized. We can't modify these in the name, so we have to use full trigger objects. To do so, use brackets `{}` in place of a trigger name, then specify the name with `"Name": "SomeTriggerName"` like you would for a property. This example shows a customized ChargeLanded trigger, which triggers when hitting anything with melee and scales the effect by the melee charge.
+
+```json
+"Properties": [
+  {
+    "Name": "Explosive",
+    "MaxDamage": 10,
+    "MinDamage": 1,
+    "InnerRadius": 1.5,
+    "Radius": 3,
+    "PrecisionDamageMulti": 0.8,
+    "StaggerDamageMulti": 1,
+    "DamageOwner": false,
+    "DamageFriendly": false,
+    "SoundID": "FragGrenadeExplode",
+    "Trigger": {
+      "Name": "ChargeLanded",
+      "Min": 0.125,
+      "MinRequired": 0.5
+    }
+  }
+]
+```
+
+The MinRequired only allows the effect to trigger if the melee has at least 50% charge. The Min field, on the other hand, specifies how many times the trigger is activated at the MinRequired charge - i.e. 50% charge applies the explosion at 12.5% damage. The unspecified defaults scale the damage up to 100% at 100% charge, applying an exponent of 3 to the curve.
+
 ### Diminishing Return Shotguns
 
 One of the biggest problems with balancing shotguns is balancing them for both smaller and larger enemies. Against smaller enemies, more pellets end up missing, so increasing their efficiency against them causes them to be overtuned for large targets. This example uses DamageModPerTarget to reduce the damage dealt with each pellet hit, thereby giving diminishing returns for hitting every pellet on target. If you also increase the base damage of the shotgun to match, your shotgun will be more efficient on partial hits - such as when hitting small targets - without being stronger against large targets!
