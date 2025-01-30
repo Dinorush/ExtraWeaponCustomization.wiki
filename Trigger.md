@@ -201,6 +201,13 @@ Delay in seconds after the last Apply trigger before stored Apply occurrences ar
 - Type: float
 - Default: 0
 
+### ApplyOverrideAmount
+
+Forces the total applied amount to match this value. Ignored if 0 or less. Uses most recently stored activations until the override amount is reached; underflow or overflow are fixed by modifying the oldest trigger.
+- Alt. Names: ApplyAmount
+- Type: float
+- Default: 0
+
 ### ResetDelay
 
 Delay in seconds after a Reset trigger occurs before the reset applies. Incompatible with ResetPreviousOnly.
