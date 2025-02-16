@@ -47,20 +47,20 @@ Triggers with no customization beyond Amount unless otherwise stated.
 
 ## Damage Type Triggers
 
-Triggers that may be restricted to damage that contains all specified types. Types are specified in the name (anywhere). Set to Any by default. Accepted types:
+Triggers that may be restricted to damage containing certain types. Types are specified in the name (anywhere). Type restrictions combine with AND conditions. Use the pipe character '|' to specify OR conditions between different type combinations. Set to Any by default. Accepted types:
 
 - Any
-- Bullet | Melee
+- Bullet = Melee
 - Explo (Explosive)
 - DOT (Damage Over Time)
 - Body
-- Prec | Weakspot
+- Prec = Weakspot
 - Armor
 - Flesh (Unarmored)
 - Foamed (Target is foamed)
 - Unfoamed (Target is not foamed)
 - Enemy
-- Player | Friendly
+- Player = Friendly
 - Lock
 
 Players and locks always use Body, Flesh, and Unfoamed types.
