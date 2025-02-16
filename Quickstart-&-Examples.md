@@ -126,7 +126,7 @@ The following sections will detail examples from things I've done.
 
 ### Customizing Damage Type Triggers
 
-Triggers tied to hitting or damaging targets may often be restricted to certain types of hits. The different types can be seen on [the wiki page](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#damage-type-triggers). These types can be specified by adding them to the trigger name.
+Triggers tied to hitting or damaging targets may often be restricted to certain types of hits. The different types can be seen on [the wiki page](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#damage-type-triggers). These types can be specified by adding them to the trigger name. The pipe character '|' can also be used to specify alternative types as well.
 ```json
 "Properties": [
   {
@@ -137,12 +137,12 @@ Triggers tied to hitting or damaging targets may often be restricted to certain 
     "Duration": 9999,
     "Trigger": {
       "Activate": "HitWeakspotEnemy",
-      "Reset": "HitBodyEnemy"
+      "Reset": "HitBodyEnemy|Player"
     }
   }
 ]
 ```
-This example grants +10% damage, up to +100%, for each consecutive weakspot hit. Landing a non-weakspot hit, however, resets the bonus.
+This example grants +10% damage, up to +100%, for each consecutive weakspot hit. Landing a non-weakspot hit OR a player hit, however, resets the bonus.
 
 _Types are not ordered, so "Weakspot Hit Enemy" and "enemybodyhit" are also valid._
 
@@ -292,7 +292,10 @@ Pulled from a yet unreleased weapon, but a solid example of expanded triggers. T
     "AudioID": 1422,
     "Duration": 0.01,
     "Trigger": {
-      "Activate": "Hit",
+      "Activate": {
+        "Name": "Hit",
+        "MaxPerShot": 1
+      },
       "Cooldown": 0.5,
       "CooldownThreshold": 2,
       "ActivateResetDelay": 0.5 
@@ -304,7 +307,10 @@ Pulled from a yet unreleased weapon, but a solid example of expanded triggers. T
     "Duration": 0.01,
     "StackType": "None",
     "Trigger": {
-      "Activate": "Hit",
+      "Activate": {
+        "Name": "Hit",
+        "MaxPerShot": 1
+      },
       "Cooldown": 0.5,
       "CooldownThreshold": 2,
       "ActivateResetDelay": 0.5 
@@ -316,7 +322,10 @@ Pulled from a yet unreleased weapon, but a solid example of expanded triggers. T
     "Duration": 0.01,
     "StackType": "None",
     "Trigger": {
-      "Activate": "Hit",
+      "Activate": {
+        "Name": "Hit",
+        "MaxPerShot": 1
+      },
       "Cooldown": 0.5,
       "CooldownThreshold": 2,
       "ActivateResetDelay": 0.5 
@@ -342,11 +351,11 @@ Pulled from a yet unreleased weapon, but a solid example of expanded triggers. T
 ```
 
 Most of the properties use the same trigger object:
-1. Activate & Apply on Hit
+1. Activate & Apply on Hit, once per shot fired
 2. Activate twice before incurring a 0.5s cooldown
 3. Reset the counter if not triggered for 0.5s
 
-This causes those effects to apply on the first two shots that hit, but not the third, meaning that missing or firing a third shot essentially have the same properties. It is absolutely crucial that the 0.5s does NOT bleed into the next burst. That is, it must be longer than the shot delay from when the cooldown is incurred + the shot delay on the following shot. In this case, the weapon has 0.45 shot delay, so 0.45/7 + 0.45 = 0.51 is the maximum these timers can have.
+This causes those effects to apply on the first two shots that hit, but not the third, meaning that missing or firing a third shot essentially have the same properties. The "once per shot fired" prevents a single shot from counting twice towards the cooldown, since the weapon has pierce. It is absolutely crucial that the 0.5s does NOT bleed into the next burst. That is, it must be longer than the shot delay from when the cooldown is incurred + the shot delay on the following shot. In this case, the weapon has 0.45 shot delay, so 0.45/7 + 0.45 = 0.51 is the maximum these timers can have.
 
 The last property handles the "miss during this burst consumes no ammo." Since the Prefire trigger happens before Hit but the Fire trigger happens afterwards, this effectively does:
 1. After landing 1 hit,
