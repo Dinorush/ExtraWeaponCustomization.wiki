@@ -15,6 +15,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - Reload Start: Triggers when a reload is started.
   - Wield: Triggers when swapping to the weapon.
   - Bullet Landed | Melee Landed: Triggers when a bullet or melee hits anything.
+    - Has field "MaxPerShot" from Damage Type Triggers.
   - Charge Landed: Triggers when a melee hits anything, applying an activation for the corresponding charge strength.
     - Has expanded fields. (See Charge under Damage Type Triggers)
   - Hit Taken: Triggers after the user takes damage.
@@ -68,6 +69,12 @@ Players and locks always use Body, Flesh, and Unfoamed types.
 
 The number of activations the trigger must accrue on at least one unique target before it allows an activation to apply. *Does not apply to Kill.
 - Type: float
+- Default: 0
+
+### MaxPerShot
+
+The maximum number of hits from a single bullet/melee/explosion/DOT that will activate the trigger. UniqueThreshold will stop counting once this limit is reached. Ignored if 0.
+- Type: int
 - Default: 0
 
 ## Damage & Damage Taken Triggers
