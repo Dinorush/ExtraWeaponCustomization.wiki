@@ -176,7 +176,7 @@ The MinRequired only allows the effect to trigger if the melee has at least 50% 
 
 ### Diminishing Return Shotguns
 
-One of the biggest problems with balancing shotguns is balancing them for both smaller and larger enemies. Against smaller enemies, more pellets end up missing, so increasing their efficiency against them causes them to be overtuned for large targets. This example uses DamageModPerTarget to reduce the damage dealt with each pellet hit, thereby giving diminishing returns for hitting every pellet on target. If you also increase the base damage of the shotgun to match, your shotgun will be more efficient on partial hits - such as when hitting small targets - without being stronger against large targets!
+One of the biggest problems with balancing shotguns is balancing them for both smaller and larger enemies. Against smaller enemies, more pellets end up missing, so increasing their efficiency against smalls causes them to be overtuned for large targets. This example uses DamageModPerTarget to reduce the damage dealt with each pellet hit, thereby giving diminishing returns for hitting every pellet on target. If you also increase the base damage of the shotgun to match, your shotgun will be more efficient on partial hits - such as when hitting small targets - without being stronger against large targets!
 ```json
 "Properties": [
   {
