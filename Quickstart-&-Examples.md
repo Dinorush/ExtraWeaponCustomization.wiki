@@ -35,7 +35,7 @@ Now that you have the `ExtraWeaponCustomization` folder set up, you need to crea
 ```
 
 Let's step through what this is doing:
-1. The file begins with a list `[]`. Each file can contain multiple different custom weapon blocks. This example just has one.
+1. The file begins with a list `[]`. Each file can contain multiple different custom weapon blocks. This example only has one.
 2. Inside the custom weapon block, the ArchetypeID tells EWC which weapon archetype to apply the properties to. Note that you may not have duplicate ArchetypeIDs across blocks! The Name is just for organization and doesn't actually do anything.
 3. The Properties list defines all the custom properties you want to put on the weapon. In this example, there is only a single one: the trait "AutoTrigger". This removes the semi-automatic trigger pull behavior from the weapon. Note that all property names and fields are case- and space-insensitive, so `"name": "auto trigger"` would work fine too.
 
