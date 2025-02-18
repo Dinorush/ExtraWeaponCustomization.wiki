@@ -21,6 +21,12 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - Hit Taken: Triggers after the user takes damage.
   - Damage Taken: Triggers after the user takes damage, applying an activation for each damage taken.
     - Has expanded fields. (See Damage under Damage Type Triggers)
+  - Crouch: Triggers when entering crouch.
+  - CrouchEnd | Stand: Triggers when standing/leaving crouch.
+  - Sprint | Run: Triggers when sprinting starts.
+  - SprintEnd | RunEnd: Triggers when sprinting ends, including by jumps.
+  - Jump: Triggers when jumping or falling.
+  - JumpEnd: Triggers when landing.
 - Damage Type Triggers
   - PreHit: Triggers before damage is dealt to a target.
   - Hit: Triggers after damage is dealt to a target.
