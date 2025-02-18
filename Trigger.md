@@ -7,34 +7,34 @@ The object used to determine what causes an effect to occur. The base trigger at
 Triggers may be expressed as a string with the name of a trigger OR as an object with the field "Name" matching the corresponding trigger. The object format may be used if the trigger contains fields you wish to modify.
 
 - Basic Triggers
-  - Aim | Zoom In: Triggers when entering aim down sights.
-  - Aim End | Zoom Out: Triggers when exiting aim down sights.
-  - Pre Fire | Pre Shot | Pre Swing: Triggers before a shot is fired or at the start of a melee swing.
-  - Fire | Shot | Swing: Triggers after a shot is fired or at the end of a melee swing.
-  - Reload: Triggers when a reload updates the bullets in the magazine.
-  - Reload Start: Triggers when a reload is started.
-  - Wield: Triggers when swapping to the weapon.
-  - Bullet Landed | Melee Landed: Triggers when a bullet or melee hits anything.
+  - **Aim | Zoom In**: Triggers when entering aim down sights.
+  - **Aim End | Zoom Out**: Triggers when exiting aim down sights.
+  - **Pre Fire | Pre Shot | Pre Swing**: Triggers before a shot is fired or at the start of a melee swing.
+  - **Fire | Shot | Swing**: Triggers after a shot is fired or at the end of a melee swing.
+  - **Reload**: Triggers when a reload updates the bullets in the magazine.
+  - **Reload Start**: Triggers when a reload is started.
+  - **Wield**: Triggers when swapping to the weapon.
+  - **Bullet Landed | Melee Landed**: Triggers when a bullet or melee hits anything.
     - Has field "MaxPerShot" from Damage Type Triggers.
-  - Charge Landed: Triggers when a melee hits anything, applying an activation for the corresponding charge strength.
+  - **Charge Landed**: Triggers when a melee hits anything, applying an activation for the corresponding charge strength.
     - Has expanded fields. (See Charge under Damage Type Triggers)
-  - Hit Taken: Triggers after the user takes damage.
-  - Damage Taken: Triggers after the user takes damage, applying an activation for each damage taken.
+  - **Hit Taken**: Triggers after the user takes damage.
+  - **Damage Taken**: Triggers after the user takes damage, applying an activation for each damage taken.
     - Has expanded fields. (See Damage under Damage Type Triggers)
-  - Crouch: Triggers when entering crouch.
-  - CrouchEnd | Stand: Triggers when standing/leaving crouch.
-  - Sprint | Run: Triggers when sprinting starts.
-  - SprintEnd | RunEnd: Triggers when sprinting ends, including by jumps.
-  - Jump: Triggers when jumping or falling.
-  - JumpEnd: Triggers when landing.
+  - **Crouch**: Triggers when entering crouch.
+  - **Crouch End | Stand**: Triggers when standing/leaving crouch.
+  - **Sprint | Run**: Triggers when sprinting starts.
+  - **Sprint End | Run End**: Triggers when sprinting ends, including by jumps.
+  - **Jump**: Triggers when jumping or falling.
+  - **Jump End**: Triggers when landing.
 - Damage Type Triggers
-  - PreHit: Triggers before damage is dealt to a target.
-  - Hit: Triggers after damage is dealt to a target.
-  - Damage: Triggers after damage is dealt to a target, applying an activation for each damage dealt.
+  - **PreHit**: Triggers before damage is dealt to a target.
+  - **Hit**: Triggers after damage is dealt to a target.
+  - **Damage**: Triggers after damage is dealt to a target, applying an activation for each damage dealt.
     - Has expanded fields.
-  - Charge: Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
+  - **Charge**: Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
     - Has expanded fields.
-  - Kill: Triggers after killing an enemy.
+  - **Kill**: Triggers after killing an enemy.
 
 *Note*: Hit Taken and Damage Taken triggers are incompatible with CConsole and will not run if it is present.
 
