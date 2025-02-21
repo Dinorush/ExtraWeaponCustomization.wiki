@@ -22,7 +22,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Damage Taken**: Triggers after the user takes damage, applying an activation for each damage taken.
     - Has expanded fields. (See Damage under Damage Type Triggers)
   - **Crouch**: Triggers when entering crouch.
-  - **Crouch End | Stand**: Triggers when standing/leaving crouch.
+  - **Crouch End | Uncrouch**: Triggers when standing/leaving crouch.
   - **Sprint | Run**: Triggers when sprinting starts.
   - **Sprint End | Run End**: Triggers when sprinting ends, including by jumps.
   - **Jump**: Triggers when jumping or falling.
