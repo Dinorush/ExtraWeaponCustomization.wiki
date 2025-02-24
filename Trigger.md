@@ -77,6 +77,19 @@ The number of activations the trigger must accrue on at least one unique target 
 - Type: float
 - Default: 0
 
+### UniqueCap
+
+The maximum number of activations the trigger can accrue on a unique target before it no longer allows an activation to apply. Ignored if 0 or less. *Does not apply to Kill.
+- Type: float
+- Default: 0
+
+### UniqueConsumeOnTrigger
+
+When a trigger occurs, decrease the accrued activations per target by UniqueThreshold.
+- Alt. Names: UniqueDecreaseOnTrigger
+- Type: bool
+- Default: true
+
 ### MaxPerShot
 
 The maximum number of hits from a single bullet/melee/explosion/DOT that will activate the trigger. UniqueThreshold will stop counting once this limit is reached. Ignored if 0.
