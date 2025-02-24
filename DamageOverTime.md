@@ -9,6 +9,19 @@ The total damage to deal over the duration.
 - Type: float
 - Default: 0
 
+### EndDamageFrac
+
+The portion of damage to deal at the end of the duration. Specifically, the damage portion per tick is interpolated from 1 to this value.
+- Alt. Names: DamageEndFrac
+- Type: float
+- Default: 1
+
+### Exponent
+
+The exponent used to interpolate damage dealt. Higher exponents interpolate more quickly at the beginning.
+- Type: float
+- Default: 1
+
 ### PrecisionDamageMulti
 
 The precision multiplier of the effect when applied to a weakspot. Cannot deal less than non-weakspot damage.
