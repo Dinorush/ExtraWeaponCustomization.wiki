@@ -7,6 +7,7 @@ The object used to determine what causes an effect to occur. The base trigger at
 Triggers may be expressed as a string with the name of a trigger OR as an object with the field "Name" matching the corresponding trigger. The object format may be used if the trigger contains fields you wish to modify.
 
 - Basic Triggers
+  - **Setup | Init | Drop**: Triggers when dropping into the level.
   - **Aim | Zoom In**: Triggers when entering aim down sights.
   - **Aim End | Zoom Out**: Triggers when exiting aim down sights.
   - **Pre Fire | Pre Shot | Pre Swing**: Triggers before a shot is fired or at the start of a melee swing.
