@@ -168,6 +168,18 @@ Number of times bullets can ricochet off walls before dying.
 - Type: int
 - Default: 0
 
+### RicochetSpeedMod
+
+Modifier on projectile speed upon ricocheting.
+- Type: float
+- Default: 1
+
+### RicochetSpeedAngleFactor
+
+Fraction of RicochetSpeedMod that is affected by the bounce angle. If perpendicular to the surface, this portion of RicochetSpeedMod fully applies. If parallel, it doesn't apply at all.
+- Type: float
+- Default: 0
+
 ### RicochetOnHit
 
 Allows ricocheting off targets hit. The projectile must have enough pierce and ricochet remaining to do so.
