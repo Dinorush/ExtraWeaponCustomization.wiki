@@ -33,9 +33,12 @@ Range in meters within which enemies are instantly woken up like normal guns.
 - Type: float
 - Default: 0
 
-### CrossDoors
+### CrossDoorMode
 
-Allows sounds to pass through open doors/room dividers. Unlike normal gun behavior, sound distance is not penalized for each door it passes.
-
-- Type: bool
-- Default: false
+Determines how sound passes through open doors/room dividers.
+- Alt. Names: CrossDoors, CrossDoor
+- Default: Normal
+- Accepted Values:
+  - Normal: Uses vanilla logic. Reduces detection distance for each door the sound passes through.
+  - None: Sound does not pass through doors.
+  - NoPenalty: Sound passes through doors with no penalty.
