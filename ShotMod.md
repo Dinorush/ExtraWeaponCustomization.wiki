@@ -1,0 +1,86 @@
+When the trigger condition occurs, grants a shot modifier for a duration. If triggered by a shot hit, applies to the shot that did so.
+
+# Fields
+
+### Mod
+
+The shot modifier to apply. The exact calculation depends on StackType.
+- Type: float
+- Default: 1
+
+### StatType
+
+Specifies the stat of the shot to modify.
+- Alt. Names: ModStatType, ModStat, Stat
+- Default: Damage
+- Accepted Values: Damage, Precision | Prec, Stagger
+
+### DamageType
+
+Specifies which damage type this effect modifies.
+- Alt. Names: ModDamageType
+- Default: Any
+- Accepted Values: [Damage Types](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#damage-type-triggers)
+
+### Cap
+
+The maximum or minimum total modifier if above or below 1 respectively.
+- Type: float
+- Default: 0
+
+### Duration
+
+The length of time in seconds that the modifier lasts.
+- Type: float
+- Default: 0
+
+### CombineModifiers
+
+Combines triggers into a single accumulated amount. It begins decaying Duration seconds after the last trigger. 
+- Alt. Names: Combine
+- Type: bool
+- Default: false
+
+### CombineDecayTime
+
+When CombineModifiers is enabled, specifies the time it takes for a single trigger to decay away. If 0, all accumulated triggers decay immediately.
+- Alt. Names: CombineDecay, DecayTime, Decay
+- Type: float
+- Default: 0
+
+### StackType
+
+Determines how multiple damage modifiers stack.
+
+- Alt. Names: Stack
+- Type: StackType
+- Default: Add
+
+### StackLayer
+
+Determines how this effect stacks with other damage modifier effects.
+
+- Alt. Names: Layer
+- Type: StackType
+- Default: Multiply
+
+### StoreOnGroup
+
+Stores the modifier on the shot group, applying to all bullets fired by the current trigger pull (including shotgun pellets, Multi Shot, Fire Shot).
+- Alt. Names: StoreModOnGroup
+- Type: bool
+- Default: true
+
+### CalcWhenHit
+
+(Pre-v3 Legacy System) Calculates the modifier when damage is dealt rather than storing it on the shot.
+- Type: bool
+- Default: false
+
+### Trigger
+
+The trigger for this effect. Hit triggers store the modifier on the triggering shot.
+
+- Alt. Names: TriggerType
+- Type: Trigger
+- Default: Invalid
