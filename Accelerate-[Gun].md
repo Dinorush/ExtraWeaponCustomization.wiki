@@ -31,20 +31,41 @@ Determines how this effect stacks with other fire rate modifier effects.
 - Type: StackType
 - Default: Multiply
 
-### EndDamageMod
+### EndShotMod
 
-The damage modifier to reach when acceleration is finished. It is a direct multiplier to damage.
-- Alt. Names: AccelDamageMod
+The shot modifier to reach when acceleration is finished.
+- Alt. Names: AccelShotMod, ShotMod
 - Type: float
 - Default: 1
 
-### DamageStackLayer
+### ModStatType
 
-Determines how this effect stacks with other damage modifier effects.
+Specifies the stat of the shot to modify.
+- Alt. Names: StatType, ModStat, Stat
+- Default: Damage
+- Accepted Values: Damage, Precision | Prec, Stagger
 
-- Alt. Names: DamageLayer
+### ModDamageType
+
+Specifies which damage type the shot modifier applies to.
+- Alt. Names: DamageType
+- Default: Any
+- Accepted Values: [Damage Types](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#damage-type-triggers)
+
+### ModStackLayer
+
+Determines how the shot modifier stacks with other shot modifier effects.
+
+- Alt. Names: ModLayer 
 - Type: StackType
 - Default: Multiply
+
+### StoreModOnGroup
+
+Stores the modifier on the shot group, applying to all bullets fired by the current trigger pull (including shotgun pellets, Multi Shot, Fire Shot).
+- Alt. Names: StoreOnGroup
+- Type: bool
+- Default: true
 
 ### AccelTime
 
