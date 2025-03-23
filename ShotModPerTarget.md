@@ -1,12 +1,26 @@
-Upon hitting a target, grants a damage modifier specific to that target for a duration.
+Upon hitting a target, grants a shot modifier specific to that target for a duration. Applies to the shot that landed the hit.
 
 # Fields
 
 ### Mod
 
-The damage multiplier to apply. The exact calculation depends on StackType.
+The shot modifier to apply. The exact calculation depends on StackType.
 - Type: float
 - Default: 1
+
+### StatType
+
+Specifies the stat of the shot to modify.
+- Alt. Names: ModStatType, ModStat, Stat
+- Default: Damage
+- Accepted Values: Damage, Precision | Prec, Stagger
+
+### DamageType
+
+Specifies which damage type this effect modifies.
+- Alt. Names: ModDamageType
+- Default: Any
+- Accepted Values: [Damage Types](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#damage-type-triggers)
 
 ### Cap
 
@@ -49,6 +63,19 @@ Determines how this effect stacks with other damage modifier effects.
 - Alt. Names: Layer
 - Type: StackType
 - Default: Multiply
+
+### StoreOnGroup
+
+Stores the modifier on the shot group, applying to all bullets fired by the current trigger pull (including shotgun pellets, Multi Shot, Fire Shot).
+- Alt. Names: StoreModOnGroup
+- Type: bool
+- Default: true
+
+### CalcWhenHit
+
+(Pre-v3 Legacy System) Calculates the modifier when damage is dealt rather than storing it on the shot.
+- Type: bool
+- Default: false
 
 ### Trigger
 
