@@ -159,6 +159,12 @@ Requires the parent weapon to have your last hit on the target.
 - Type: bool
 - Default: true
 
+### MaxPerShot
+
+The maximum number of kills from a single bullet/melee/explosion/DOT that will activate the trigger. Ignored if 0.
+- Type: int
+- Default: 0
+
 # Trigger Coordinator
 
 The Trigger Coordinator object allows for greater customization beyond a single trigger. You may specify multiple different triggers for an effect, specify triggers to reset the effect, and more.
