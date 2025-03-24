@@ -1,0 +1,16 @@
+Sends Applies and Resets from this property's trigger to ReferenceProperties with triggers.
+
+## Fields
+
+### Properties
+
+The Reference Properties to send Applies and Resets to. These properties must have triggers themselves.
+- Type: List[Property]
+- Default: []
+
+### Trigger
+
+The trigger for this effect. Applications and Resets are sent to held Properties. Unlike other properties, this trigger does not need an Activate trigger.
+- Alt. Names: TriggerType
+- Type: Trigger
+- Default: Invalid
