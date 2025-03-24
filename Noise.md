@@ -1,4 +1,4 @@
-Generates a noise where the trigger occurs (on the user if not using a hit trigger). Due to limitations in the stealth system, enemies cannot wake using the Alert system if they are more than one room away. If long range cases are needed, consider enabling UseNoiseSystem.
+Generates a noise where the trigger occurs (on the user if not using a hit trigger). Uses the enemies' weapon detection distance as a base for audible range. Due to limitations in the stealth system, enemies cannot wake using the Alert system if they are more than one room away. If long range cases are needed, consider enabling UseNoiseSystem.
 
 # Fields
 
@@ -52,7 +52,7 @@ Determines how sound passes through open doors/room dividers. *Normal is not sup
 
 ### UseNoiseSystem
 
-Uses the vanilla noise system (e.g. breaking padlocks). Incompatible with Alert fields.
+Uses the vanilla noise system (e.g. breaking padlocks). Incompatible with Alert fields and ignores enemy weapon detection distance.
 - Alt. Names: NoiseSystem
 - Type: bool
 - Default: false
