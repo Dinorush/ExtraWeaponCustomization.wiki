@@ -1,4 +1,4 @@
-Upon hitting a target, grants a shot modifier specific to that target for a duration. Applies to the shot/melee that landed the hit.
+Upon hitting a target, grants a modifier to shot/melees specific to that target for a duration. Applies to the shot/melee that landed the hit.
 
 # Fields
 
