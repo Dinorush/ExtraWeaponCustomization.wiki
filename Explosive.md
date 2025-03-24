@@ -73,10 +73,10 @@ Ignores backstab bonus when calculating damage dealt.
 - Type: bool
 - Default: false
 
-### IgnoreStatMods
+### IgnoreShotMods
 
-Ignores stat modifiers when calculating damage dealt.
-- Alt. Names: IgnoreStatMod
+Ignores shot modifiers when calculating damage dealt.
+- Alt. Names: IgnoreShotMod
 - Type: bool
 - Default: false
 
