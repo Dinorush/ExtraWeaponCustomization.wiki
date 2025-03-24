@@ -16,9 +16,11 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Reload Start**: Triggers when a reload is started.
   - **Wield**: Triggers when swapping to the weapon.
   - **Bullet Landed | Melee Landed**: Triggers when a bullet or melee hits anything.
-    - Has field "MaxPerShot" from Damage Type Triggers.
+    - Inherits MaxPerShot from Damage Type Triggers.
+    - Can restrict to terrain only by using **Bullet Landed Terrain**.
   - **Charge Landed**: Triggers when a melee hits anything, applying an activation for the corresponding charge strength.
-    - Has expanded fields. (See Charge under Damage Type Triggers)
+    - Inherits Charge fields. (see under Damage Type Triggers)
+    - Can restrict to terrain only by using **Charge Landed Terrain**.
   - **Hit Taken**: Triggers after the user takes damage.
   - **Damage Taken**: Triggers after the user takes damage, applying an activation for each damage taken.
     - Has expanded fields. (See Damage under Damage Type Triggers)
@@ -36,6 +38,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Charge**: Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
     - Has expanded fields.
   - **Kill**: Triggers after killing an enemy.
+    - Has Expanded fields.
 
 *Note*: Hit Taken and Damage Taken triggers are incompatible with CConsole and will not run if it is present.
 
@@ -144,7 +147,9 @@ The maximum amount of charge that will apply an activation.
 
 The Trigger Coordinator object allows for greater customization beyond a single trigger. You may specify multiple different triggers for an effect, specify triggers to reset the effect, and more.
 
-## Trigger Coordinator Fields
+## Trigger Coordinator Trigger Holders
+
+The separate categories triggers can be used in. Each inherits the common Trigger Holder fields (see below).
 
 ### Activate
 
@@ -159,13 +164,21 @@ The trigger(s) that apply stored effect activations. If empty, the activations a
 
 ### Reset
 
-The trigger(s) that reset the effect. Also clears stored activations.
-- Alt. Names: Triggers, Trigger
+The trigger(s) that reset the effect and clears stored activations.
 - Type: List[Trigger] | Trigger
+
+### Cancel
+
+The trigger(s) that reset all triggers and clears stored activations. Unlike Reset, does not trigger a reset on the parent property. Used for cases where you want to Activate and Apply on separate triggers only if another trigger doesn't Cancel it.
+- Type: List[Trigger] | Trigger
+
+## Trigger Holder Fields
+
+The fields for any given Holder category (Activate, Apply, Reset, Cancel). Specify a category by prefixing the category, e.g. ApplyChance. Fields without a prefix default to Activate.
 
 ### Chance
 
-The chance for Activate triggers to occur. Does not cause a Cooldown if the chance failed.
+The chance for triggers to occur. Does not cause a Cooldown if the chance failed.
 
 - Type: float
 - Default: 1
@@ -179,7 +192,7 @@ The maximum number of stored triggers. Any activations past the cap are ignored.
 
 ### Threshold
 
-The minimum number of stored triggers that must be accrued before they can be applied.
+The minimum number of stored triggers that must be accrued before they can be applied. Cleared on Reset/Cancel activations or after ResetDelay. Activate and Apply also clear this on successful Apply activations.
 
 - Type: float
 - Default: 0
@@ -197,11 +210,22 @@ The number of stored triggers that must be accrued before Cooldown applies.
 - Type: float
 - Default: 0
 
-### ActivateResetDelay
+### ResetDelay
 
-Delay in seconds after the last activation before stored triggers are cleared and triggers are reset. Ignored if 0.
+Delay in seconds after the last activation before stored triggers are cleared and triggers are reset. Ignored if 0. *Activate must specify ActivateResetDelay for this field.
 - Type: float
 - Default: 0
+
+## Trigger Coordinator Fields
+
+Additional fields offered by the Trigger Coordinator Object.
+
+### ConsumeThresholdOnActivate
+
+When Activate occurs, decrease the tracked activations by Threshold. Stored activations are not cleared.
+- Alt. Names: ActivateConsumeThreshold, ConsumeThreshold
+- Type: bool
+- Default: false
 
 ### ApplyDelay
 
@@ -211,8 +235,7 @@ Delay in seconds after an Apply trigger occurs before the stored activations are
 
 ### CooldownOnApply
 
-After an Apply trigger occurs, the length of time in seconds before any activations can occur again.
-
+After an Apply trigger occurs, the Cooldown applied to Activate.
 - Type: float
 - Default: 0
 
@@ -222,11 +245,11 @@ The number of Apply triggers that must occur before CooldownOnApply applies. Unl
 - Type: int
 - Default: 1
 
-### ApplyResetDelay
+### ApplyAboveThreshold
 
-Delay in seconds after the last Apply trigger before stored Apply occurrences are cleared (for the cooldown threshold) and triggers are reset. Ignored if 0.
-- Type: float
-- Default: 0
+Only applies the stored activations that applied when or after Threshold was reached. The most recent triggers are prioritized.
+- Type: bool
+- Default: false
 
 ### ApplyOverrideAmount
 
@@ -241,12 +264,6 @@ Delay in seconds after a Reset trigger occurs before the reset applies. Incompat
 - Type: float
 - Default: 0
 
-### ResetResetDelay
-
-Delay in seconds after the last Reset trigger before reset triggers are reset. Ignored if 0.
-- Type: float
-- Default: 0
-
 ### ResetPreviousOnly
 
 Reset triggers only reset previous activations, allowing newly accumulated triggers to apply. Accumulated triggers are cleared if they fail to apply.
@@ -254,3 +271,9 @@ Reset triggers only reset previous activations, allowing newly accumulated trigg
 - Alt. Names: ResetPrevious
 - Type: bool
 - Default: false
+
+### CancelDelay
+
+Delay in seconds after a Cancel trigger occurs before the cancel applies.
+- Type: float
+- Default: 0
