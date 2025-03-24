@@ -1,4 +1,4 @@
-Sends Applies and Resets from this property's trigger to ReferenceProperties with triggers.
+Sends Applies and Resets from this property's trigger to Reference Properties with triggers.
 
 ## Fields
 
