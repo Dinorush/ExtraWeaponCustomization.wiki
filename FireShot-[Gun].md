@@ -24,6 +24,12 @@ Specifies the spread to apply to each bullet (in addition to shotgun cone size).
 - Type: float
 - Default: 0
 
+### IgnoreSpreadMod
+
+Ignores spread modifiers applied to Offset, Spread, and shotgun cone size.
+- Type: bool
+- Default: false
+
 ### ForceSingleBullet
 
 Only applies to shotguns. Fires a single bullet at offsets rather than a whole shotgun blast.
@@ -42,6 +48,20 @@ Determines where the shot fires from.
   - HitNormal: Fires from where the bullet landed, in the direction of the surface's normal. Must be paired with a positional hit trigger. 
   - HitReflect: Fires from where the bullet landed, in the direction of the original shot reflected across the surface's normal (like ricochet). Must be paired with a positional hit trigger.
     - Positional triggers: BulletLanded, Prehit, Hit, Damage, Kill
+
+### DamageFriendly
+
+Allows bullets fired to damage teammates. Does not apply if Projectile also exists.
+- Alt. Names: FriendlyFire
+- Type: bool
+- Default: true
+
+### DamageOwner
+
+Allows bullets fired to damage the user. Does not apply if Projectile also exists.
+- Alt. Names: DamageUser
+- Type: bool
+- Default: true
 
 ### HitTriggerTarget
 
