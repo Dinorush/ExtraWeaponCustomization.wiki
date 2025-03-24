@@ -247,7 +247,7 @@ The number of Apply triggers that must occur before CooldownOnApply applies. Unl
 
 ### ApplyAboveThreshold
 
-Only applies the stored activations that applied when or after Threshold was reached. The most recent triggers are prioritized.
+Only applies the stored activations that were stored when or after Threshold was reached. The most recent triggers are prioritized.
 - Type: bool
 - Default: false
 
