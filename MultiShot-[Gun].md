@@ -39,6 +39,12 @@ Specifies the spread to apply to each bullet (in addition to shotgun cone size).
 - Type: float
 - Default: 0
 
+### IgnoreSpreadMod
+
+Ignores spread modifiers applied to Offset, Spread, and shotgun cone size.
+- Type: bool
+- Default: false
+
 ### CancelShot
 
 Cancels the shot that the gun would normally fire.
