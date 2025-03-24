@@ -1,4 +1,4 @@
-When the trigger condition occurs, grants a shot modifier for a duration. If triggered by a shot hit, applies to the shot that did so.
+When the trigger condition occurs, grants a shot modifier for a duration. If triggered by a shot/melee hit, applies to the shot/melee that did so.
 
 # Fields
 
