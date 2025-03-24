@@ -12,7 +12,7 @@ Range in meters within which fake pulses are triggered on enemies (purely visual
 
 ### AlertRadius
 
-Range in meters within which standard stealth interactions are triggered on enemies. Enemies that are asleep transition to alert and alert enemies will accrue buildup/pulsing based on AlertAmount. Note: this exists separately from other stealth mechanics and will not contribute to movement/flashlight mechanics.
+Range in meters within which standard stealth interactions are triggered on enemies. Enemies that are asleep transition to alert and alert enemies will accrue buildup/pulsing based on AlertAmount. Note: this exists separately from other stealth mechanics and will not contribute to movement/flashlight mechanics. Each Noise has its own buildup.
 
 - Alt. Names: Alert
 - Type: float
