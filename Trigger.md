@@ -174,7 +174,7 @@ The trigger(s) that reset all triggers and clears stored activations. Unlike Res
 
 ## Trigger Holder Fields
 
-The fields for any given Holder category (Activate, Apply, Reset, Cancel). Specify a category by prefixing the category, e.g. ApplyChance. Fields without a prefix default to Activate.
+The fields for any given Holder category (Activate, Apply, Reset, Cancel). Specify a category by prefixing it on the field name, e.g. ApplyChance. Fields without a prefix default to Activate.
 
 ### Chance
 
