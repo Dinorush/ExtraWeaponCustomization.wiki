@@ -38,7 +38,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Charge**: Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
     - Has expanded fields.
   - **Kill**: Triggers after killing an enemy.
-    - Has Expanded fields.
+    - Has expanded fields.
 
 *Note*: Hit Taken and Damage Taken triggers are incompatible with CConsole and will not run if it is present.
 
@@ -142,6 +142,22 @@ The maximum amount of charge that will apply an activation.
 - Alt. Names: MaxReq
 - Type: float
 - Default: 1
+
+## Kill Triggers
+
+### MaxDelay
+
+The maximum allowed delay in seconds between hitting the enemy and it dying.
+- Alt. Names: Delay
+- Type: float
+- Default: 0.5
+
+### RequireDidKill
+
+Requires the parent weapon to have your last hit on the target.
+- Alt. Names: RequireKill
+- Type: bool
+- Default: true
 
 # Trigger Coordinator
 
