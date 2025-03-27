@@ -23,7 +23,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
     - Can restrict to terrain only by using **Charge Landed Terrain**.
   - **Hit Taken**: Triggers after the user takes damage.
   - **Damage Taken**: Triggers after the user takes damage, applying an activation for each damage taken.
-    - Has expanded fields. (See Damage under Damage Type Triggers)
+    - Includes Cap field. (See Damage under Damage Type Triggers)
   - **Crouch**: Triggers when entering crouch.
   - **Crouch End | Uncrouch**: Triggers when standing/leaving crouch.
   - **Sprint | Run**: Triggers when sprinting starts.
@@ -108,6 +108,13 @@ The maximum amount of damage a single trigger will accept (activations are clamp
 
 - Type: float
 - Default: 0
+
+### ClampToHealth
+
+Clamps damage to the max health of the target.
+- Alt. Names: Clamp
+- Type: bool
+- Default: true
 
 ## Charge & Charge Landed Triggers
 
