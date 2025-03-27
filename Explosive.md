@@ -109,7 +109,7 @@ Allows explosions to damage locks.
 
 ### Trigger
 
-The trigger condition for this effect. Cannot use Explosive-type triggers. If the trigger does not occur on a specific position/entity, the explosion is created on the user.
+The trigger condition for this effect. If the trigger does not occur on a specific position/entity, the explosion is created on the user. Cannot use Explosive-type triggers unless explicitly specified - it is the developer's responsibility to avoid infinite loops!
 - Alt. Names: TriggerType
 - Type: Trigger
   - Positional Activate Triggers: BulletLanded, ChargeLanded, Prehit, Hit, Damage, Charge, Kill
