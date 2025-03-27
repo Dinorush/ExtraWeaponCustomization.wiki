@@ -99,6 +99,13 @@ Ignores shot modifiers when calculating damage dealt.
 - Type: bool
 - Default: false
 
+### CalcShotModsPerTick
+
+Applies shot modifiers to each tick individually rather than at the time of firing.
+- Alt. Names: CalcShotModPerTick
+- Type: bool
+- Default: false
+
 ### ApplyAttackCooldown
 
 Causes enemies to suffer damage taken cooldowns on their abilities. This prevents them from using non-tank tongues and cancels shooter barrages.
