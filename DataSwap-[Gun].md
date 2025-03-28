@@ -39,6 +39,12 @@ If triggered during a charge, ends the previous charge and incurs its cooldown d
 - Type: bool
 - Default: false
 
+### EndFiring
+
+Forces the weapon to stop firing, regardless of whether the fire mode remains the same.
+- Type: bool
+- Default: false
+
 ### KeepMagCost
 
 Preserves the total bullet cost in the magazine when triggered. Otherwise, preserves the relative fraction of the magazine.
