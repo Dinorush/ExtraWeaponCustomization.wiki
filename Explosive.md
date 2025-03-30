@@ -80,6 +80,13 @@ Ignores shot modifiers when calculating damage dealt.
 - Type: bool
 - Default: false
 
+### UseParentShotMod
+
+Uses the parent shot's modifiers and group modifiers. Otherwise, copies them into new objects instead.
+- Alt. Names: ParentShotMod
+- Type: bool
+- Default: true
+
 ### FriendlyDamageMulti
 
 Additional multiplier on friendly fire, multiplied with the PlayerDataBlock modifier.
