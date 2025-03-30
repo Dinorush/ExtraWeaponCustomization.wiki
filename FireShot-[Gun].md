@@ -30,6 +30,13 @@ Ignores spread modifiers applied to Offset, Spread, and shotgun cone size.
 - Type: bool
 - Default: false
 
+### UseParentShotMod
+
+Uses the parent shot's modifiers and group modifiers. Otherwise, copies them into new objects instead.
+- Alt. Names: ParentShotMod
+- Type: bool
+- Default: true
+
 ### ForceSingleBullet
 
 Only applies to shotguns. Fires a single bullet at offsets rather than a whole shotgun blast.
