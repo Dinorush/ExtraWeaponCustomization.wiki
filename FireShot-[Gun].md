@@ -56,6 +56,13 @@ Determines where the shot fires from.
   - HitReflect: Fires from where the bullet landed, in the direction of the original shot reflected across the surface's normal (like ricochet). Must be paired with a positional hit trigger.
     - Positional triggers: BulletLanded, Prehit, Hit, Damage, Kill
 
+### UserUseAimDir
+
+When FireFrom is set to User, fires from the center of view rather than the original shot. This has undefined behavior when not paired with Hit or Fire triggers that have no delay.
+- Alt. Names: UseAimDir
+- Type: bool
+- Default: true
+
 ### DamageFriendly
 
 Allows bullets fired to damage teammates. Does not apply if Projectile also exists.
