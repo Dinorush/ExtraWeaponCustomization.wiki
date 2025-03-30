@@ -99,6 +99,13 @@ Ignores shot modifiers when calculating damage dealt.
 - Type: bool
 - Default: false
 
+### UseParentShotMod
+
+Uses the parent shot's modifiers and group modifiers. Otherwise, copies them into new objects instead.
+- Alt. Names: ParentShotMod
+- Type: bool
+- Default: true
+
 ### CalcShotModsPerTick
 
 Applies shot modifiers to each tick individually rather than at the time of firing.
