@@ -1,4 +1,4 @@
-When the trigger condition occurs, fires additional bullets at offsets. When fired from a hit trigger, uses the shot modifiers from the original shot.
+When the trigger condition occurs, fires additional bullets at offsets. When fired from a hit trigger and using a Hit FireFrom setting, uses the shot modifiers from the original shot.
 
 # Fields
 
