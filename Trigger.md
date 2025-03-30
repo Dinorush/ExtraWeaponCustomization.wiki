@@ -63,7 +63,7 @@ Triggers that may be restricted to damage containing certain types. Types are sp
 - Bullet = Melee
 - Explo (Explosive)
 - DOT (Damage Over Time)
-- Foam
+- Glue (Foam)
 - Body
 - Prec = Weakspot
 - Armor
