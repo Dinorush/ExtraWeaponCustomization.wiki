@@ -109,3 +109,21 @@ Prioritizes the user's aim if they are looking directly at the locked enemy.
 Disables automatic aim. Should be used in tandem with the ["AutoAim" SearchInitialMode](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Projectile-%5BGun%5D#searchinitialmode) property on Projectile's homing settings.
 - Type: bool
 - Default: false
+
+### LockedColor
+
+Color of the reticle when a target is fully locked and automatic aim should be used.
+- Type: Color
+- Default: #FF4C1AFF
+
+### LockingColor
+
+Color that the reticle fades into when locking and remains at for locked targets when automatic aim should not be used.
+- Type: Color
+- Default: #CC4C33FF
+
+### LockScale
+
+Scalar applied to the reticle graphic size.
+- Type: float
+- Default: 1
