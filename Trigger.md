@@ -14,10 +14,10 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Fire | Shot | Swing**: Triggers after a shot is fired or at the end of a melee swing.
   - **Start Firing**: Triggers when the user starts firing, before the first shot fires. [Gun]
     - On burst guns, triggers at the start of a burst.
-    - On semi-auto guns: Triggers before each shot.
+    - On semi-auto guns, triggers before each shot.
   - **End Firing | Stop Firing**: Triggers when the user stops firing, after the last shot fires. [Gun]
     - On burst guns, triggers at the end of a burst.
-    - On semi-auto guns: Triggers after each shot.
+    - On semi-auto guns, triggers after each shot.
   - **Reload**: Triggers when a reload updates the bullets in the magazine.
   - **Reload Start**: Triggers when a reload is started.
   - **Wield**: Triggers when swapping to the weapon.
