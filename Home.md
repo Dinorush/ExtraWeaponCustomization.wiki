@@ -82,7 +82,7 @@ Hold the trigger to fire.
 Applies a multiplier to backstab damage.
 ### [Data Swap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DataSwap-%5BGun%5D)
 Toggles archetype and audio on a trigger.
-### [Enforce Fire Rate \[Auto\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BAuto%5D)
+### [Enforce Fire Rate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate)
 Fires more bullets per frame to match the exact fire rate.
 ### [Hitmarker Cooldown](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HitmarkerCooldown)
 Sets a cooldown on how frequently the weapon can generate hitmarkers.
