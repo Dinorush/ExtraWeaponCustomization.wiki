@@ -1,4 +1,4 @@
-Applies a damage multiplier with each target pierced. Does not apply to Explosive, DamageOverTime, or Foam.
+Applies a damage multiplier with each target pierced.
 
 # Fields
 
