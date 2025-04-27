@@ -111,11 +111,11 @@ The maximum number of hits from a single bullet/melee/explosion/DOT that will ac
 
 ## Miss Triggers
 
-Triggers after failing to land hits. Damage types specify the type of hit that avoids counting as a miss. If a Bullet or Explosive damage type is used, it only includes attacks from that source. Projectiles check for a miss when they disappear.
+Triggers after failing to land hits. Damage types specify the type of hit needed to avoid a miss. If a Bullet or Explosive damage type is used, it only checks attacks from that source. Projectiles check for a miss when they disappear.
 
 ### RequiredHits
 
-The minimum number of hits required to avoid counting an attack as a miss.
+The minimum number of hits required to avoid a miss.
 - Type: int
 - Default: 1
 
