@@ -63,7 +63,7 @@ Only applies to shotguns. Fires a single bullet at offsets rather than a whole s
 
 ### RunHitTriggers
 
-Enables running hit triggers (e.g. Hit, BulletLanded) from bullets fired by this.
+Enables running hit triggers (e.g. Hit, BulletLanded) and miss triggers from bullets fired by this.
 - Alt. Names: HitTriggers
 - Type: bool
 - Default: true
