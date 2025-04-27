@@ -39,6 +39,8 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
 - Damage Type Triggers
   - **PreHit**: Triggers before damage is dealt to a target.
   - **Hit**: Triggers after damage is dealt to a target.
+  - **Miss**: Triggers after failing to hit any target.
+    - Has different fields than other Damage Type Triggers.
   - **Damage**: Triggers after damage is dealt to a target, applying an activation for each damage dealt.
     - Has expanded fields.
   - **Charge**: Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
@@ -106,6 +108,16 @@ When a trigger occurs, decrease the accrued activations per target by UniqueThre
 The maximum number of hits from a single bullet/melee/explosion/DOT that will activate the trigger. UniqueThreshold will stop counting once this limit is reached. Ignored if 0.
 - Type: int
 - Default: 0
+
+## Miss Triggers
+
+Triggers after failing to land hits. Damage types specify the type of hit that avoids counting as a miss. If a Bullet or Explosive damage type is used, it only includes attacks from that source. Projectiles check for a miss when they disappear.
+
+### RequiredHits
+
+The minimum number of hits required to avoid counting an attack as a miss.
+- Type: int
+- Default: 1
 
 ## Damage & Damage Taken Triggers
 
