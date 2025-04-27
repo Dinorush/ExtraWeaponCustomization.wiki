@@ -39,7 +39,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
 - Damage Type Triggers
   - **PreHit**: Triggers before damage is dealt to a target.
   - **Hit**: Triggers after damage is dealt to a target.
-  - **Miss**: Triggers after failing to hit any target.
+  - **Miss**: Triggers after failing to land hits.
     - Has different fields than other Damage Type Triggers.
   - **Damage**: Triggers after damage is dealt to a target, applying an activation for each damage dealt.
     - Has expanded fields.
