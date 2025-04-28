@@ -54,13 +54,13 @@ Modifies the user's health.
 Creates detectable noise where triggers occur.
 ### [Recoil Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/RecoilMod-%5BGun%5D)
 Applies a recoil modifier.
-### [Reference Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Reference-Trigger)
+### [Reference Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReferenceTrigger)
 Sends Apply and Reset triggers to other properties.
 ### [Shot Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotMod)
 Applies a stat modifier to shots/melees.
 ### [Shot Mod Per Target](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotModPerTarget)
 Applies a stat modifier to shots/melees unique to each target. [Prehit, Hit, Damage, Charge]
-### [Spread Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Spread-Mod-%5BGun%5D)
+### [Spread Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpreadMod-%5BGun%5D)
 Applies a spread modifier.
 ### [Temp Properties](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TempProperties)
 Temporarily adds another set of properties.
