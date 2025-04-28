@@ -8,6 +8,12 @@ The Reference Properties to send Applies and Resets to. These properties must ha
 - Type: List[Property]
 - Default: []
 
+### ResetOnTrigger
+
+Causes Activate triggers to apply as Reset triggers to Properties.
+- Type: bool
+- Default: false
+
 ### Trigger
 
 The trigger for this effect. Applications and Resets are sent to held Properties. Unlike other properties, this trigger does not need an Activate trigger.
