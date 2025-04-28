@@ -201,13 +201,8 @@ The separate categories triggers can be used in. Each inherits the common Trigge
 
 ### Activate
 
-The trigger(s) that store an effect activation. Must have at least one trigger. If Apply is empty, the activations apply immediately.
+The trigger(s) that store and apply effect activations. Must have at least one trigger.
 - Alt. Names: Triggers, Trigger
-- Type: List[Trigger] | Trigger
-
-### Apply
-
-The trigger(s) that apply stored effect activations. If empty, the activations apply immediately.
 - Type: List[Trigger] | Trigger
 
 ### Reset
@@ -215,14 +210,19 @@ The trigger(s) that apply stored effect activations. If empty, the activations a
 The trigger(s) that reset the effect and clears stored activations.
 - Type: List[Trigger] | Trigger
 
-### Cancel
-
-The trigger(s) that reset all triggers and clears stored activations. Unlike Reset, does not trigger a reset on the parent property. Used for cases where you want to Activate and Apply on separate triggers only if another trigger doesn't Cancel it.
-- Type: List[Trigger] | Trigger
-
 ## Trigger Holder Fields
 
-The fields for any given Holder category (Activate, Apply, Reset, Cancel). Specify a category by prefixing it on the field name, e.g. ApplyChance. Fields without a prefix default to Activate.
+The fields for any given Holder category (Activate, Reset). Specify a category by prefixing it on the field name, e.g. ResetChance. Fields without a prefix default to Activate.
+
+### Apply
+
+The trigger(s) that apply stored effect activations. If empty, the activations apply immediately.
+- Type: List[Trigger] | Trigger
+
+### Cancel
+
+The trigger(s) that reset stored effect activations.
+- Type: List[Trigger] | Trigger
 
 ### Chance
 
@@ -240,7 +240,7 @@ The maximum number of stored triggers. Any activations past the cap are ignored.
 
 ### Threshold
 
-The minimum number of stored triggers that must be accrued before they can be applied. Cleared on Reset/Cancel activations or after ResetDelay. Activate and Apply also clear this on successful Apply activations.
+The minimum number of stored triggers that must be accrued before they can be applied.
 
 - Type: float
 - Default: 0
@@ -264,22 +264,28 @@ Delay in seconds after the last activation before stored triggers are cleared an
 - Type: float
 - Default: 0
 
-## Trigger Coordinator Fields
+### ConsumeThreshold
 
-Additional fields offered by the Trigger Coordinator Object.
-
-### ConsumeThresholdOnActivate
-
-When Activate occurs, decrease the tracked activations by Threshold. Stored activations are not cleared.
-- Alt. Names: ActivateConsumeThreshold, ConsumeThreshold
+When Threshold is reached, decrease the tracked activations by Threshold. Stored activations are not affected.
 - Type: bool
 - Default: false
 
 ### ApplyDelay
 
-Delay in seconds after an Apply trigger occurs before the stored activations are applied. Resets will clear any applications still in the delay.
+Delay in seconds after Apply triggers occur before the stored activations are applied. Resets will clear any applications still in the delay.
+- Alt. Names: Delay
 - Type: float
 - Default: 0
+
+### CancelReduceAmount
+
+When a Cancel occurs, reduces stored and tracked activations by the specified amount, removing the most recent first. If 0, clears all activations.
+- Type: float
+- Default: 0
+
+## Trigger Coordinator Fields
+
+Additional fields stored exclusively on the Trigger Coordinator.
 
 ### CooldownOnApply
 
@@ -306,12 +312,6 @@ Forces the total applied amount to match this value. Ignored if 0 or less. Uses 
 - Type: float
 - Default: 0
 
-### ResetDelay
-
-Delay in seconds after a Reset trigger occurs before the reset applies. Incompatible with ResetPreviousOnly.
-- Type: float
-- Default: 0
-
 ### ResetPreviousOnly
 
 Reset triggers only reset previous activations, allowing newly accumulated triggers to apply. Accumulated triggers are cleared if they fail to apply.
@@ -319,9 +319,3 @@ Reset triggers only reset previous activations, allowing newly accumulated trigg
 - Alt. Names: ResetPrevious
 - Type: bool
 - Default: false
-
-### CancelDelay
-
-Delay in seconds after a Cancel trigger occurs before the cancel applies.
-- Type: float
-- Default: 0
