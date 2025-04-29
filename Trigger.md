@@ -135,6 +135,13 @@ Clamps damage to the max health of the target.
 - Type: bool
 - Default: true
 
+### IgnoreXpMod
+
+Ignores modifiers applied to damage by GtfXP. (Damage triggers only)
+- Alt. Names: IgnoreXpMods
+- Type: bool
+- Default: false
+
 ## Charge & Charge Landed Triggers
 
 ### Min
