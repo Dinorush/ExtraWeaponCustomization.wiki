@@ -52,6 +52,12 @@ Determines how this effect stacks with other fire rate modifier effects.
 - Type: StackType
 - Default: Multiply
 
+### ForceUpdate
+
+Forces the weapon to update its current shot cooldown when this effect triggers. Useful for syncing FireRateMods with low durations to other clients.
+- Type: bool
+- Default: false
+
 ### Trigger
 
 The trigger for this effect.
