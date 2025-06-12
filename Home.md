@@ -6,8 +6,8 @@ If you have not worked with datablocks, plugins that use the Custom folder, or s
 
 ExtraWeaponCustomization allows rundown developers to modify their guns with several properties. Although there is no distinction in the the custom JSON files, the properties are broadly separated into two categories:
 
-- Effects: Trigger on a condition, can have multiple of the same type on the same weapon.
-- Traits: Modify the innate behavior of a weapon. Can only have one of each.
+- Effects: Usually activated by a trigger, can have multiple of the same type on the same weapon.
+- Traits: Modify the innate behavior of a weapon. Only one of each type can be active at a time.
 
 If no custom files exist, EWC will generate a template file in your datablock path that contains one of every possibly property with all fields listed. The structure is:
 
