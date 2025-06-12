@@ -4,7 +4,7 @@ Sends Applies and Resets from this property's trigger to Reference Properties wi
 
 ### Properties
 
-The Reference Properties to send Applies and Resets to. These properties must have triggers themselves.
+The Reference Properties to send Applies and Resets to. These properties must have a Trigger field themselves.
 - Type: List[Property]
 - Default: []
 
