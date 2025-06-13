@@ -24,6 +24,9 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Bullet Landed | Melee Landed**: Triggers when a bullet or melee hits anything.
     - Inherits MaxPerShot from Damage Type Triggers.
     - Can restrict to terrain only by using **Bullet Landed Terrain**.
+  - **Shrapnel Landed**: Triggers when a shrapnel hits anything.
+    - Inherits MaxPerShot from Damage Type Triggers.
+    - Can restrict to terrain only by using **Shrapnel Landed Terrain**.
   - **Charge Landed**: Triggers when a melee hits anything, applying an activation for the corresponding charge strength.
     - Inherits Charge fields. (see under Damage Type Triggers)
     - Can restrict to terrain only by using **Charge Landed Terrain**.
@@ -71,6 +74,7 @@ Triggers that may be restricted to damage containing certain types. Types are sp
 - Bullet = Melee
 - Explo (Explosive)
 - DOT (Damage Over Time)
+- Shrapnel
 - Glue (Foam)
 - Body
 - Prec = Weakspot
