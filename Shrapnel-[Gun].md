@@ -1,4 +1,4 @@
-Causes bullets to fire additional bullets from where they land. These bullets fire in a dome from the surface they landed on or a sphere if they hit an enemy. Active bullet modifiers do not apply (Projectile, Thick Bullet, Wall Pierce) and they use the Shrapnel damage type. Backstab bonus is dependent on the user's position relative to hit locations. The damage falloff of the original hit is also applied.
+Causes bullets to fire additional bullets from where they land. These bullets fire in a dome from the surface they landed on or a sphere if they hit an enemy/player/lock. Active bullet modifiers do not apply (Projectile, Thick Bullet, Wall Pierce) and they use the Shrapnel damage type. Backstab bonus is dependent on the user's position relative to hit locations. The damage falloff of the original hit is also applied.
 
 # Fields
 
