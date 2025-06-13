@@ -50,6 +50,8 @@ Fires shots at offsets.
 Applies foam where bullets land. [BulletLanded, Prehit, Hit, Damage, Charge]
 ### [Health Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthMod)
 Modifies the user's health.
+### [Health Shot Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthShotMod)
+Applies a modifier to shots/melees depending on the user's current health.
 ### [Noise](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Noise)
 Creates detectable noise where triggers occur.
 ### [Recoil Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/RecoilMod-%5BGun%5D)
@@ -60,6 +62,8 @@ Sends Apply and Reset triggers to other properties.
 Applies a stat modifier to shots/melees.
 ### [Shot Mod Per Target](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotModPerTarget)
 Applies a stat modifier to shots/melees unique to each target. [Prehit, Hit, Damage, Charge]
+### [Shrapnel \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Shrapnel-%5BGun%5D)
+Causes bullets to fire out from where bullets land.
 ### [Spread Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpreadMod-%5BGun%5D)
 Applies a spread modifier.
 ### [Temp Properties](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TempProperties)
@@ -80,6 +84,8 @@ Automatically fire toward targets.
 Hold the trigger to fire.
 ### [Backstab Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BackstabMulti)
 Applies a multiplier to backstab damage.
+### [Charge Exponent \[Melee\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ChargeExponent-%5BMelee%5D)
+Modifies the exponent applied to melee charge attacks.
 ### [Data Swap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DataSwap-%5BGun%5D)
 Toggles archetype and audio on a trigger.
 ### [Enforce Fire Rate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate)
