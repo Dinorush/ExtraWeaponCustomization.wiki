@@ -46,7 +46,14 @@ The precision multiplier when damaging a weakspot. Cannot deal less than non-wea
 The stagger multiplier. If set to 0, will not flinch enemies.
 - Alt. Names: StaggerMulti, StaggerMult, Stagger
 - Type: float
-- Default: 0
+- Default: 1
+
+### FriendlyDamageMulti
+
+Additional multiplier on friendly fire, multiplied with the PlayerDataBlock modifier.
+- Alt. Names: FriendlyMulti, FriendlyMult
+- Type: float
+- Default: 1
 
 ### IgnoreFalloff
 
@@ -86,13 +93,6 @@ Uses the parent shot's modifiers and group modifiers. Otherwise, copies them int
 - Alt. Names: ParentShotMod
 - Type: bool
 - Default: true
-
-### FriendlyDamageMulti
-
-Additional multiplier on friendly fire, multiplied with the PlayerDataBlock modifier.
-- Alt. Names: FriendlyMulti, FriendlyMult
-- Type: float
-- Default: 1
 
 ### DamageFriendly
 
