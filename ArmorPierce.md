@@ -1,4 +1,4 @@
-Causes bullets to bypass a portion of armor or deal bonus damage to armor, depending on specified behavior. Does not apply to Explosive or DamageOverTime.
+Causes bullets to bypass a portion of armor or deal bonus damage to armor, depending on specified behavior. Does not apply to Explosive, DamageOverTime, or Shrapnel.
 
 # Fields
 
