@@ -34,6 +34,13 @@ Applies ammo changes as raw ammo values rather than bullets. Does not apply unti
 - Type: bool
 - Default: false
 
+### BypassReserveCap
+
+Ammo can be added to reserves past 100% capacity.
+- Alt. Names: BypassCap
+- Type: bool
+- Default: false
+
 ### AllowReload
 
 Allows the gun to reload.
