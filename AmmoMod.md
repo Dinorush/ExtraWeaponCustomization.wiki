@@ -34,6 +34,13 @@ Applies ammo changes as raw ammo values rather than bullets. Does not apply unti
 - Type: bool
 - Default: false
 
+### BypassReserveCap
+
+Ammo can be added to reserves past 100% capacity.
+- Alt. Names: BypassCap
+- Type: bool
+- Default: false
+
 ### ReceiverSlot
 
 The slot to grant ammo to. Applies to the weapon with this effect if set to None.
