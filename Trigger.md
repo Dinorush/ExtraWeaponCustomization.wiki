@@ -20,6 +20,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
     - On semi-auto guns, triggers after each shot.
   - **Reload**: Triggers when a reload updates the bullets in the magazine.
   - **Reload Start**: Triggers when a reload is started.
+  - **Unwield**: Triggers when swapping off the weapon.
   - **Wield**: Triggers when swapping to the weapon.
   - **Bullet Landed | Melee Landed**: Triggers when a bullet or melee hits anything.
     - Inherits MaxPerShot from Damage Type Triggers.
