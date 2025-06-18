@@ -64,6 +64,8 @@ Applies a stat modifier to shots/melees.
 Applies a stat modifier to shots/melees unique to each target. [Prehit, Hit, Damage, Charge]
 ### [Shrapnel \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Shrapnel-%5BGun%5D)
 Causes bullets to fire out from where bullets land.
+### [Speed Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpeedMod)
+Applies a modifier to the user's movement speed.
 ### [Spread Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpreadMod-%5BGun%5D)
 Applies a spread modifier.
 ### [Temp Properties](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TempProperties)
