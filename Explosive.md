@@ -130,6 +130,13 @@ The ID or name of the sound to play.
 - Type: uint | string
 - Default: 704948356 (Mine explosion)
 
+### EnableMineFX
+
+Creates the tripmine explosion visual effect.
+- Alt. Names: MineFX
+- Type: bool
+- Default: false
+
 ### GlowColor
 
 The color used for the explosion FX.
