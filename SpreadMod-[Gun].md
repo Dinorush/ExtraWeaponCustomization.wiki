@@ -36,7 +36,7 @@ When CombineModifiers is enabled, specifies the time it takes for a single trigg
 
 ### StackType
 
-Determines how multiple damage modifiers stack.
+Determines how multiple activations stack.
 
 - Alt. Names: Stack
 - Type: StackType
@@ -44,7 +44,7 @@ Determines how multiple damage modifiers stack.
 
 ### StackLayer
 
-Determines how this effect stacks with other fire rate modifier effects.
+Determines how this effect stacks with other spread modifier effects.
 
 - Alt. Names: Layer
 - Type: StackType
