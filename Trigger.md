@@ -35,7 +35,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Damage Taken**: Triggers after the user takes damage, applying an activation for each damage taken.
     - Includes Cap field. (See Damage under Damage Type Triggers)
   - **Crouch**: Triggers when entering crouch.
-  - **Crouch End | Uncrouch**: Triggers when standing/leaving crouch.
+  - **Crouch End | Uncrouch | Stand**: Triggers when standing/leaving crouch.
   - **Sprint | Run**: Triggers when sprinting starts.
   - **Sprint End | Run End**: Triggers when sprinting ends, including by jumps.
   - **Jump**: Triggers when jumping or falling.
@@ -51,8 +51,6 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
     - Has expanded fields.
   - **Kill**: Triggers after killing an enemy.
     - Has expanded fields.
-
-*Note*: Hit Taken and Damage Taken triggers are incompatible with CConsole and will not run if it is present.
 
 All triggers have the "Amount" field:
 
