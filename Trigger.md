@@ -41,7 +41,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Jump**: Triggers when jumping or falling.
   - **Jump End**: Triggers when landing.
 - Damage Type Triggers
-  - **PreHit**: Triggers before damage is dealt to a target.
+  - **Pre Hit**: Triggers before damage is dealt to a target.
   - **Hit**: Triggers after damage is dealt to a target.
   - **Miss**: Triggers after failing to land hits.
     - Has different fields than other Damage Type Triggers.
@@ -50,6 +50,9 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Charge**: Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
     - Has expanded fields.
   - **Kill**: Triggers after killing an enemy.
+    - Has expanded fields.
+  - **Per Target**: Stores and applies triggers per target. Operates differently from other Damage Type Triggers.
+    - Can use the format "Per[Activate]On[Apply]" to specify its triggers in its name (e.g. "PerHitOnKill").
     - Has expanded fields.
 
 All triggers have the "Amount" field:
@@ -201,6 +204,30 @@ The maximum number of kills from a single bullet/melee/explosion/DOT that will a
 - Type: int
 - Default: 0
 
+## Per Target Triggers
+
+Unlike other triggers, holds two triggers - one to store activations per target and another to determine when to apply to that target. Stored activations are applied as a single batch: `Amount * stored activations`. To define triggers in the object format, use the name "Per Target". To define triggers in the name format, use "Per [Activate] On [Apply]", such as "Per Hit On Kill".
+
+### Activate
+
+The trigger that stores effect activations.
+- Alt. Names: Store
+- Type: Trigger
+- Valid Triggers: PreHit, Hit, Damage, Charge
+
+### Apply
+
+The trigger that applies stored effect activations.
+- Type: Trigger
+- Valid Triggers: PreHit, Hit, Damage, Charge, Kill
+
+### Cap
+
+The maximum Amount that can be applied at once. Ignored if 0.
+- Type: float
+- Default: 0
+
+
 # Trigger Coordinator
 
 The Trigger Coordinator object allows for greater customization beyond a single trigger. You may specify multiple different triggers for an effect, specify triggers to reset the effect, and more.
@@ -282,9 +309,9 @@ When Threshold is reached, decrease the tracked activations by Threshold. Stored
 
 ### ApplyDelay
 
-Delay in seconds after Apply triggers occur before the stored activations are applied. Resets will clear any applications still in the delay.
+Delay in seconds after Apply triggers occur before the stored activations are applied. Resets will clear any applications still in the delay. If a list is provided, the stored activations are applied at every delay. *Reset cannot use the list format.
 - Alt. Names: Delay
-- Type: float
+- Type: float | List[float]
 - Default: 0
 
 ### CancelReduceAmount
