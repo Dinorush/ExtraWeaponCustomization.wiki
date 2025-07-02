@@ -114,6 +114,13 @@ Allows explosions to damage locks.
 - Type: bool
 - Default: true
 
+### HitClosestFirst
+
+Hits enemies in order of ascending distance. Useful if the order of hits matters for other properties.
+- Alt. Names: ClosestFirst
+- Type: bool
+- Default: false
+
 ### Trigger
 
 The trigger condition for this effect. If the trigger does not occur on a specific position/entity, the explosion is created on the user. Cannot use Explosive-type triggers unless explicitly specified - it is the developer's responsibility to avoid infinite loops!
