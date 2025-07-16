@@ -14,7 +14,7 @@ If no custom files exist, EWC will generate a template file in your datablock pa
 - [List[Object]]: A list of custom weapon data objects.
   - [Object]
     - `ArchetypeID` [int]: ID of the Archetype datablock to modify.
-    - `DebuffIDs` [int|string|List]: Debuff IDs that apply to this weapon. Always includes 0 (the default).
+    - `DebuffIDs` [int | string | List]: Debuff IDs that apply to this weapon. Always includes 0 (the default).
     - `Name` [string]: Solely exists to help organize the file. Has no other use.
     - `Properties` [List[Object]]: A list of property objects.
       - [Object]
