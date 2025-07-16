@@ -1,4 +1,4 @@
-Upon hitting a target, grants a modifier to shot/melees specific to that target for a duration. Applies to the shot/melee that landed the hit.
+Upon hitting a target, grants a modifier to shot/melees specific to that target for a duration.
 
 # Fields
 
@@ -83,5 +83,5 @@ The trigger for this effect.
 
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: Hit, Damage, Charge
+  - Valid Activate Triggers: Prehit, Hit, Damage, Charge
 - Default: Hit
