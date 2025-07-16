@@ -36,6 +36,8 @@ Fire rate and/or damage changes with continuous fire.
 Modifies the magazine/reserve ammo counts.
 ### [Ammo Regen \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoRegen-%5BGun%5D)
 Continually modifies magazine/reserve ammo counts.
+### [Armor Shred](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ArmorShred)
+Applies a global armor reduction to shots/melees unique to each target. [Prehit, Hit, Damage, Charge]
 ### [Bio Ping](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BioPing)
 Damaging an enemy applies a Bio Tracker ping.
 ### [Damage Over Time](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageOverTime)
@@ -60,6 +62,8 @@ Applies a recoil modifier.
 Sends Apply and Reset triggers to other properties.
 ### [Shot Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotMod)
 Applies a stat modifier to shots/melees.
+### [Shot Mod Debuff](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotModDebuff)
+Applies a global stat modifier to shots/melees unique to each target. [Prehit, Hit, Damage, Charge]
 ### [Shot Mod Per Target](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotModPerTarget)
 Applies a stat modifier to shots/melees unique to each target. [Prehit, Hit, Damage, Charge]
 ### [Shrapnel \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Shrapnel-%5BGun%5D)
