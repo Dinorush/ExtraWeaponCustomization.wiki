@@ -200,10 +200,51 @@ The lifetime of the projectile in seconds.
 - Type: float
 - Default: 20
 
+### StatChanges
+
+List of StatChange objects that change the stats of the projectile over time.
+- Type: List[StatChange]
+- Default: []
+
 ### HomingSettings
 
 Object that defines homing properties for the projectile. Homing projectiles search for targets continuously until one is found, after which they home towards the target until it is no longer valid (hit/died).
 - Alt. Names: Homing
+
+# StatChange Fields
+
+### EndFrac
+
+The ending modifier to apply to the stat. Multiplies with other stat modifications.
+- Alt. Names: Frac, Mod
+- Type: float
+- Default: 1
+
+### Exponent
+
+The exponent used when interpolating the modifier.
+- Type: float
+- Default: 1
+
+### StatType
+
+Specifies the stat to modify.
+- Alt. Names: Stat
+- Default: Damage
+- Accepted Values: Damage, Precision | Prec, Stagger
+
+### Delay
+
+The delay before the modification occurs.
+- Type: float
+- Default: 0
+
+### ChangeTime
+
+The time in seconds that the modifier interpolates over (starting at 1).
+- Alt. Names: Time, Duration
+- Type: float
+- Default: 0
 
 # HomingSettings Fields
 
