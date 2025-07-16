@@ -11,10 +11,15 @@ As a layer, overrides the final modifier to be `[Modifier]` when active.
 
 ### Max
 
-Chooses the `Max(Modifiers)` if Modifier > 1 or `Min(Modifiers)` otherwise.
+Chooses the highest modifier. Total modifier is `Max(Modifiers)`.
 
-As a layer, chooses `Max(Modifier, LayerModifier)` if Modifier > 1 or `Min(Modifier, LayerModifier)` otherwise. Multiplied with other layers.
-- Alt. Names: Min
+As a layer, chooses `Max(Modifier, LayerModifier)` Multiplied with other layers.
+
+### Min
+
+Chooses the minimum modifier. Total modifier is `Min(Modifiers)`.
+
+As a layer, chooses `Min(Modifier, LayerModifier)` Multiplied with other layers.
 
 ### Add
 
