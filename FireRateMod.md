@@ -38,11 +38,19 @@ When CombineModifiers is enabled, specifies the time it takes for a single trigg
 
 ### StackType
 
-Determines how multiple damage modifiers stack.
+Determines how multiple modifiers stack.
 
 - Alt. Names: Stack
 - Type: StackType
 - Default: Add
+
+### OverrideStackType
+
+When using Override, determines how modifiers stack for a single trigger's amount.
+
+- Alt. Names: Stack
+- Type: StackType
+- Default: Override
 
 ### StackLayer
 
