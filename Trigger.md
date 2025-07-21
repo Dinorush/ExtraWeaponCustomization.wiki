@@ -28,30 +28,32 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Shrapnel Landed**: Triggers when a shrapnel hits anything.
     - Inherits MaxPerShot from Damage Type Triggers.
     - Can restrict to terrain only by using **Shrapnel Landed Terrain**.
-  - **Charge Landed**: Triggers when a melee hits anything, applying an activation for the corresponding charge strength.
+  - [Charge Landed](#charge--charge-landed-triggers): Triggers when a melee hits anything, applying an activation for the corresponding charge strength.
     - Inherits Charge fields. (see under Damage Type Triggers)
     - Can restrict to terrain only by using **Charge Landed Terrain**.
   - **Hit Taken**: Triggers after the user takes damage.
-  - **Damage Taken**: Triggers after the user takes damage, applying an activation for each damage taken.
+  - [Damage Taken](#damage--damage-taken-triggers): Triggers after the user takes damage, applying an activation for each damage taken.
     - Includes Cap field. (See Damage under Damage Type Triggers)
+  - [Health](#health-triggers): Triggers whenever the user's health changes, applying activations depending on the current health.
+    - Has expanded fields.
   - **Crouch**: Triggers when entering crouch.
   - **Crouch End | Uncrouch | Stand**: Triggers when standing/leaving crouch.
   - **Sprint | Run**: Triggers when sprinting starts.
   - **Sprint End | Run End**: Triggers when sprinting ends, including by jumps.
   - **Jump**: Triggers when jumping or falling.
   - **Jump End**: Triggers when landing.
-- Damage Type Triggers
+- [Damage Type Triggers](#damage-type-triggers)
   - **Pre Hit**: Triggers before damage is dealt to a target.
   - **Hit**: Triggers after damage is dealt to a target.
-  - **Miss**: Triggers after failing to land hits.
+  - [Miss](#miss-triggers): Triggers after failing to land hits.
     - Has different fields than other Damage Type Triggers.
-  - **Damage**: Triggers after damage is dealt to a target, applying an activation for each damage dealt.
+  - [Damage](#damage--damage-taken-triggers): Triggers after damage is dealt to a target, applying an activation for each damage dealt.
     - Has expanded fields.
-  - **Charge**: Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
+  - [Charge](#charge--charge-landed-triggers): Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
     - Has expanded fields.
-  - **Kill**: Triggers after killing an enemy.
+  - [Kill](#kill-triggers): Triggers after killing an enemy.
     - Has expanded fields.
-  - **Per Target**: Stores and applies triggers per target. Operates differently from other Damage Type Triggers.
+  - [Per Target](#per-target-triggers): Stores and applies triggers per target. Operates differently from other Damage Type Triggers.
     - Can use the format "Per[Activate]On[Apply]" to specify its triggers in its name (e.g. "PerHitOnKill").
     - Has expanded fields.
 
@@ -67,6 +69,49 @@ The amount of activations to apply when triggered.
 ## Basic Triggers
 
 Triggers with no customization beyond Amount unless otherwise stated.
+
+## Health Triggers
+
+### AmountAtMin
+
+The activation amount when at HealthMinRel. Multiplies with Amount.
+- Alt. Names: TriggerAmountAtMin
+- Type: float
+- Default: 1
+
+### AmountAtMax
+
+The activation amount when at HealthMaxRel. Multiplies with Amount.
+- Alt. Names: TriggerAmountAtMax
+- Type: float
+- Default: 1
+
+### HealthMinRel
+
+The fraction of health at or below which AmountAtMin applies.
+- Alt. Names: HealthMin
+- Type: float
+- Default: 0
+
+### HealthMaxRel
+
+The fraction of health at or above which ModAtMax applies.
+- Alt. Names: HealthMax
+- Type: float
+- Default: 1
+
+### Exponent
+
+The exponent used when interpolating the amount from AmountAtMin to AmountAtMax.
+- Type: float
+- Default: 1
+
+### FlipExponent
+
+Flips the exponent curve applied to interpolation. Useful if AmountAtMin is greater than AmountAtMax. Specifically, this changes the value used in interpolation from `(Health - HealthMin)^Exponent` to `(HealthMax - Health)^Exponent`.
+- Alt. Names: Flip
+- Type: bool
+- Default: false
 
 ## Damage Type Triggers
 
