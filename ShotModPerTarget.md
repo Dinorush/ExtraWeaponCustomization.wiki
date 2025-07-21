@@ -56,6 +56,14 @@ Determines how multiple damage modifiers stack.
 - Type: StackType
 - Default: Add
 
+### OverrideStackType
+
+When using Override, determines how modifiers stack for a single trigger's amount.
+
+- Alt. Names: Stack
+- Type: StackType
+- Default: Override
+
 ### StackLayer
 
 Determines how this effect stacks with other damage modifier effects.
