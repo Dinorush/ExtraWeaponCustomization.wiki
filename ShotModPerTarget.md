@@ -48,6 +48,12 @@ When CombineModifiers is enabled, specifies the time it takes for a single trigg
 - Type: float
 - Default: 0
 
+### CombineCap
+
+When CombineModifiers is enabled, specifies the maximum amount of trigger activations that can be stored. Ignored if 0.
+- Type: float
+- Default: 0
+
 ### StackType
 
 Determines how multiple damage modifiers stack.
