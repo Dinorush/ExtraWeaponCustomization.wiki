@@ -178,7 +178,7 @@ Flips the exponent curve applied to interpolation. Useful if AmountAtMin is grea
 
 ## Reference Triggers
 
-Not to be confused with the property. Triggers when the referenced property invokes a callback event. Check a particular property's wiki page to see if it has any. The property's ID can be used in place of the name or set using the field.
+Not to be confused with the property. Triggers when the referenced property invokes a callback event. Check a particular property's wiki page to see if it has any. The property's ID can be used in place of the name or set using the ID field.
 
 ### ID
 
