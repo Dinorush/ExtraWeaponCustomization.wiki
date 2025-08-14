@@ -322,12 +322,6 @@ Requires the parent weapon to have your last hit on the target.
 - Type: bool
 - Default: true
 
-### MaxPerShot
-
-The maximum number of staggers from a single bullet/melee/explosion/DOT that will activate the trigger. Ignored if 0.
-- Type: int
-- Default: 0
-
 ### IncludeLimbBreak
 
 Includes limb breaks as a stagger.
@@ -350,12 +344,6 @@ Requires the parent weapon to have your last hit on the target.
 - Alt. Names: LastHit
 - Type: bool
 - Default: true
-
-### MaxPerShot
-
-The maximum number of kills from a single bullet/melee/explosion/DOT that will activate the trigger. Ignored if 0.
-- Type: int
-- Default: 0
 
 ## Per Target Triggers
 
