@@ -471,3 +471,109 @@ This weapon fires 100 times per second and needs EnforceFireRate to maintain tha
 The second effect is much simpler, providing a global 2.5x multiplier (matching Cap on the previous effect) after a kill. It cannot stack thanks to the Override StackType and merely refreshes duration on kill.
 
 Both effects use the Max StackLayer, which means that whichever is greater gets used instead. Since the second effect's mod is the same as the first effect's cap, this means that the second effect is essentially always preferred over the former when active. Hence, the second effect could be set to Override StackLayer instead and still achieve the same behavior (Max layer is partially a remnant from an older design where the second effect's mod was less than the first effect's cap).
+
+### Preserve Properties in Override Temp Properties
+
+In some cases, you may want to use TempProperties to "swap" the properties of a weapon for another set without removing all of them. This weapon is fully automatic and fires projectiles, gaining double damage temporarily on crit. When aiming down sights, its projectiles move faster:
+
+```json
+"Properties": [
+  {
+    "ID": 1,
+    "Name": "AutoTrigger"
+  },
+  {
+    "ID": "CritBuff",
+    "Name": "ShotMod"
+    "Mod": 2,
+    "Duration": 2,
+    "StackType": "Override",
+    "Trigger": "PrecHit"
+  }
+  {
+    "Name": "Projectile",
+    "Type": "TargetingSmallFast",
+    "Speed": 20,
+    "Gravity": 0,
+    "HitSize": 0.05
+  },
+  {
+    "Name": "TempProperties",
+    "Duration": 9999,
+    "Override": true,
+    "Properties": [
+      1,
+      "ArmorDamageBuff",
+      {
+        "Name": "DataSwap",
+        "ArchetypeID": 1631,
+        "Duration": 9999
+      },
+      {
+        "Name": "Projectile",
+        "Type": "TargetingSmallFast",
+        "Speed": 60,
+        "Gravity": 0,
+        "Hitsize": 0.05,
+      }
+    ],
+    "Trigger": {
+      "Activate": "Aim",
+      "Reset": "AimEnd"
+    }
+  }
+]
+```
+
+Since Projectile is a Trait, there cannot be more than one, so the "Override" field on TempProperties is used. The AutoTrigger and ShotMod should still be preserved, however, so ReferenceProperties are used to do so. Properties can only be referenced if they have an ID defined as either an integer or a string. Here, the AutoTrigger is given ID 1 and the ShotMod is given ID "CritBuff". Their references are then added to the TempProperties by placing their ID as a property. Now, they will no longer be disabled when the TempProperties activates.
+
+_A Reference Property can be declared as an object like other properties if desired. To do so, use "ReferenceProperty" as the name and specify the ID with the "ID" field._
+
+### Trigger Inactive Properties
+
+In some cases, you may want a property to be inactive but still receive triggers. This weapon buffs aimed shot damage from hipfire shot hits and buffs hipfire shot damage from aimed shot hits:
+
+```json
+"Properties": [
+  {
+    "ID": "HipBuff",
+    "Name": "ShotMod"
+    "Mod": 1.1,
+    "Cap": 2,
+    "Duration": 5,
+    "StackType": "Add"
+  },
+  {
+    "Name": "ReferenceTrigger",
+    "Properties": ["AimBuff"],
+    "Trigger": "Hit"
+  },
+  {
+    "Name": "TempProperties",
+    "Duration": 9999,
+    "Override": true,
+    "Properties": [
+      {
+        "ID": "AimBuff",
+        "Name": "ShotMod"
+        "Mod": 1.1,
+        "Cap": 2,
+        "Duration": 5,
+        "StackType": "Add",
+        "Trigger": "Empty"
+      },
+      {
+        "Name": "ReferenceTrigger",
+        "Properties": ["HipBuff"],
+        "Trigger": "Hit"
+      },
+    ],
+    "Trigger": {
+      "Activate": "Aim",
+      "Reset": "AimEnd"
+    }
+  }
+]
+```
+
+This example uses Reference Triggers to apply triggers to the inactive properties. While hipfiring, the HipBuff damage buff is active but it cannot trigger itself since it has no trigger. However, the reference trigger causes hits to add stacks to the AimBuff. When the player aims, it flips: AimBuff becomes active, but now the other reference trigger causes hits to add stacks to the HipBuff. When the player returns to hipfire, the behavior flips again. Note that TempProperties will attempt to trigger any property without a trigger, so AimBuff is given an explicit Empty trigger to prevent it from doing so.
