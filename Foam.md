@@ -111,5 +111,5 @@ The trigger for this effect. Cannot apply when hitting players or locks.
 
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: BulletLanded, Prehit, Hit, Damage, Charge
+  - Valid Activate Triggers: Empty, BulletLanded, PreHit, Hit, Damage, Charge, Stagger
 - Default: BulletLanded
