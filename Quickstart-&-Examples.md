@@ -505,11 +505,6 @@ In some cases, you may want to use TempProperties to "swap" the properties of a 
       1,
       "ArmorDamageBuff",
       {
-        "Name": "DataSwap",
-        "ArchetypeID": 1631,
-        "Duration": 9999
-      },
-      {
         "Name": "Projectile",
         "Type": "TargetingSmallFast",
         "Speed": 60,
