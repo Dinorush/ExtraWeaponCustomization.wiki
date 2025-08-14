@@ -6,7 +6,7 @@ The object used to determine what causes an effect to occur. The base trigger at
 
 Triggers may be expressed as a string with the name of a trigger OR as an object with the field "Name" matching the corresponding trigger. The object format may be used if the trigger contains fields you wish to modify.
 
-- Basic Triggers
+- [Basic Triggers](#basic-triggers)
   - **Empty**: Signifies an empty trigger.
     - Useful to prevent an effect with no trigger from being automatically triggered by TempProperties.
     - "Invalid" (no trigger) is preferred otherwise.
