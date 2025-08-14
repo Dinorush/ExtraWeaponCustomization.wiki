@@ -354,13 +354,13 @@ Unlike other triggers, holds two triggers - one to store activations per target 
 The trigger that stores effect activations.
 - Alt. Names: Store
 - Type: Trigger
-- Valid Triggers: PreHit, Hit, Damage, Charge
+- Valid Triggers: PreHit, Hit, Damage, Charge, Stagger
 
 ### Apply
 
 The trigger that applies stored effect activations.
 - Type: Trigger
-- Valid Triggers: PreHit, Hit, Damage, Charge, Kill
+- Valid Triggers: PreHit, Hit, Damage, Charge, Stagger, Kill
 
 ### Cap
 
