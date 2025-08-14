@@ -47,7 +47,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Sprint End | Run End**: Triggers when sprinting ends, including by jumps.
   - **Jump**: Triggers when jumping or falling.
   - **Jump End**: Triggers when landing.
-  - **Reference**: Triggers when the referenced property invokes a callback event.
+  - [Reference](#reference-triggers): Triggers when the referenced property invokes a callback event.
     - Can use the ID of the property as the name instead (if it doesn't conflict with other trigger names).
     - Has expanded fields.
 - [Damage Type Triggers](#damage-type-triggers)
