@@ -41,6 +41,13 @@ The ID or name of the sound to play.
 - Type: uint | string
 - Default: 0
 
+### LocalSoundOnly
+
+Only plays the sound to the local player. Disables enemy interactions.
+- Alt. Names: LocalSound
+- Type: bool
+- Default: false
+
 ### CrossDoorMode
 
 Determines how sound passes through open doors/room dividers. *Normal is not supported, unlike Silence.
