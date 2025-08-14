@@ -7,9 +7,14 @@ The object used to determine what causes an effect to occur. The base trigger at
 Triggers may be expressed as a string with the name of a trigger OR as an object with the field "Name" matching the corresponding trigger. The object format may be used if the trigger contains fields you wish to modify.
 
 - Basic Triggers
+  - **Empty**: Signifies an empty trigger.
+    - Useful to prevent an effect with no trigger from being automatically triggered by TempProperties.
+    - "Invalid" is preferred otherwise.
   - **Setup | Init | Drop**: Triggers when dropping into the level.
   - **Aim | Zoom In**: Triggers when entering aim down sights.
   - **Aim End | Zoom Out**: Triggers when exiting aim down sights.
+  - [Clip | Mag](#health-triggers): Triggers whenever the weapon's magazine changes, applying activations depending on the current amount of shots in the mag.
+    - Has expanded fields.
   - **Pre Fire | Pre Shot | Pre Swing**: Triggers before a shot is fired or at the start of a melee swing.
   - **Fire | Shot | Swing**: Triggers after a shot is fired or at the end of a melee swing.
   - **Start Firing**: Triggers when the user starts firing, before the first shot fires. [Gun]
@@ -42,6 +47,9 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Sprint End | Run End**: Triggers when sprinting ends, including by jumps.
   - **Jump**: Triggers when jumping or falling.
   - **Jump End**: Triggers when landing.
+  - **Reference**: Triggers when the referenced property invokes a callback event.
+    - Can use the ID of the property as the name instead (if it doesn't conflict with other trigger names).
+    - Has expanded fields.
 - [Damage Type Triggers](#damage-type-triggers)
   - **Pre Hit**: Triggers before damage is dealt to a target.
   - **Hit**: Triggers after damage is dealt to a target.
@@ -50,6 +58,8 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - [Damage](#damage--damage-taken-triggers): Triggers after damage is dealt to a target, applying an activation for each damage dealt.
     - Has expanded fields.
   - [Charge](#charge--charge-landed-triggers): Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
+    - Has expanded fields.
+  - [Stagger](#stagger-triggers): Triggers after staggering an enemy.
     - Has expanded fields.
   - [Kill](#kill-triggers): Triggers after killing an enemy.
     - Has expanded fields.
@@ -69,6 +79,59 @@ The amount of activations to apply when triggered.
 ## Basic Triggers
 
 Triggers with no customization beyond Amount unless otherwise stated.
+
+## Clip Triggers
+
+### AmountAtMin
+
+The activation amount when at ClipMin. Multiplies with Amount.
+- Alt. Names: TriggerAmountAtMin
+- Type: float
+- Default: 1
+
+### AmountAtMax
+
+The activation amount when at ClipMax. Multiplies with Amount.
+- Alt. Names: TriggerAmountAtMax
+- Type: float
+- Default: 1
+
+### ClipMin
+
+The number of shots in the magazine at which AmountAtMin applies.
+- Type: int
+- Default: 0
+
+### ClipMax
+
+The number of shots in the magazine at which AmountAtMax applies.
+- Type: int
+- Default: 1
+
+### ClipMinRel
+
+Overrides ClipMin if at least 0. The fraction of ammo in the magazine at which AmountAtMin applies. 
+- Type: float
+- Default: -1
+
+### ClipMaxRel
+
+Overrides ClipMax if at least 0. The fraction of ammo in the magazine at which AmountAtMax applies. 
+- Type: float
+- Default: -1
+
+### Exponent
+
+The exponent used when interpolating the amount from AmountAtMin to AmountAtMax.
+- Type: float
+- Default: 1
+
+### FlipExponent
+
+Flips the exponent curve applied to interpolation. Useful if AmountAtMin is greater than AmountAtMax. Specifically, this changes the value used in interpolation from `(Clip - ClipMin)^Exponent` to `(ClipMax - Clip)^Exponent`.
+- Alt. Names: Flip
+- Type: bool
+- Default: false
 
 ## Health Triggers
 
@@ -95,7 +158,7 @@ The fraction of health at or below which AmountAtMin applies.
 
 ### HealthMaxRel
 
-The fraction of health at or above which ModAtMax applies.
+The fraction of health at or above which AmountAtMax applies.
 - Alt. Names: HealthMax
 - Type: float
 - Default: 1
@@ -112,6 +175,22 @@ Flips the exponent curve applied to interpolation. Useful if AmountAtMin is grea
 - Alt. Names: Flip
 - Type: bool
 - Default: false
+
+## Reference Triggers
+
+Not to be confused with the property. Triggers when the referenced property invokes a callback event. Check a particular property's wiki page to see if it has any. The property's ID can be used in place of the name or set using the field.
+
+### ID
+
+The unique ID to reference.
+- Type: int | string
+- Default: 0
+
+### Callback
+
+The callback event to trigger from. Uses the property's default callback if unspecified.
+- Type: string
+- Default: ""
 
 ## Damage Type Triggers
 
@@ -227,6 +306,35 @@ The maximum amount of charge that will apply an activation.
 - Type: float
 - Default: 1
 
+## Stagger Triggers
+
+### MaxDelay
+
+The maximum allowed delay in seconds between hitting the enemy and it staggering.
+- Alt. Names: Delay
+- Type: float
+- Default: 0.5
+
+### RequireLastHit
+
+Requires the parent weapon to have your last hit on the target.
+- Alt. Names: LastHit
+- Type: bool
+- Default: true
+
+### MaxPerShot
+
+The maximum number of staggers from a single bullet/melee/explosion/DOT that will activate the trigger. Ignored if 0.
+- Type: int
+- Default: 0
+
+### IncludeLimbBreak
+
+Includes limb breaks as a stagger.
+- Alt. Names: LimbBreak
+- Type: bool
+- Default: true
+
 ## Kill Triggers
 
 ### MaxDelay
@@ -236,10 +344,10 @@ The maximum allowed delay in seconds between hitting the enemy and it dying.
 - Type: float
 - Default: 0.5
 
-### RequireDidKill
+### RequireLastHit
 
 Requires the parent weapon to have your last hit on the target.
-- Alt. Names: RequireKill
+- Alt. Names: LastHit
 - Type: bool
 - Default: true
 
