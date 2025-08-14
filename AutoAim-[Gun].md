@@ -127,3 +127,18 @@ Color that the reticle fades into when locking and remains at for locked targets
 Scalar applied to the reticle graphic size.
 - Type: float
 - Default: 1
+
+### UseTrigger
+
+Changes the locking to only search enemies that have been triggered upon.
+- Alt. Names: TriggerType
+- Type: bool
+- Default: false
+
+### Trigger
+
+Inactive unless UseTrigger is enabled. Adds enemies triggered upon to the possible lock targets.
+- Alt. Names: TriggerType
+- Type: Trigger
+  - Valid Activate Triggers: Empty, Prehit, Hit, Damage, Charge, Stagger
+- Default: Invalid
