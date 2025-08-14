@@ -142,3 +142,10 @@ Inactive unless UseTrigger is enabled. Adds enemies triggered upon to the possib
 - Type: Trigger
   - Valid Activate Triggers: Empty, Prehit, Hit, Damage, Charge, Stagger
 - Default: Invalid
+
+# Callback Events
+
+Callback events used by [reference-type](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#reference-triggers) triggers.
+- Locked (Default): Invoked whenever auto aim is fully locked.
+- Unlocked: Invoked whenever auto aim is no longer fully locked.
+- New Lock: Invoked whenever auto aim fully locks onto a new target.
