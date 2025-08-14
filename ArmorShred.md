@@ -60,5 +60,5 @@ The trigger for this effect.
 
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: Prehit, Hit, Damage, Charge
+  - Valid Activate Triggers: Empty, Prehit, Hit, Damage, Charge, Stagger
 - Default: Hit
