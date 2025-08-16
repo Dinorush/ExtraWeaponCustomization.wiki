@@ -54,6 +54,12 @@ The debuff ID to apply this debuff to. 0 applies to all weapons.
 - Type: uint | string
 - Default: 0
 
+### GlobalID
+
+The global ID to store the modifier on. Ignored if 0. Debuffs with the same GlobalID will use the same modifier rather than managing their own modifiers independently, regardless of which player it came from. GlobalID should only be shared with debuffs that have the same exact fields; behavior is undefined otherwise.
+- Type: uint | string
+- Default: 0
+
 ### Trigger
 
 The trigger for this effect.
