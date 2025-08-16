@@ -7,9 +7,12 @@ The object used to determine what causes an effect to occur. The base trigger at
 Triggers may be expressed as a string with the name of a trigger OR as an object with the field "Name" matching the corresponding trigger. The object format may be used if the trigger contains fields you wish to modify.
 
 - [Basic Triggers](#basic-triggers)
+  - **null** | **Invalid**: No trigger.
+    - Effects with no trigger are automatically triggered by TempProperties.
+    - null can be used instead of "null" (the raw null value rather than a string)
   - **Empty**: Signifies an empty trigger.
     - Useful to prevent an effect with no trigger from being automatically triggered by TempProperties.
-    - null | "Null" | "Invalid" (no trigger) is preferred otherwise.
+    - Null is preferred otherwise.
   - **Setup | Init | Drop**: Triggers when dropping into the level.
   - **Aim | Zoom In**: Triggers when entering aim down sights.
   - **Aim End | Zoom Out**: Triggers when exiting aim down sights.
