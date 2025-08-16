@@ -9,7 +9,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
 - [Basic Triggers](#basic-triggers)
   - **Empty**: Signifies an empty trigger.
     - Useful to prevent an effect with no trigger from being automatically triggered by TempProperties.
-    - "Invalid" (no trigger) is preferred otherwise.
+    - null | "Null" | "Invalid" (no trigger) is preferred otherwise.
   - **Setup | Init | Drop**: Triggers when dropping into the level.
   - **Aim | Zoom In**: Triggers when entering aim down sights.
   - **Aim End | Zoom Out**: Triggers when exiting aim down sights.
