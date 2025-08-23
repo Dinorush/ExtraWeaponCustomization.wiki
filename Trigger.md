@@ -107,7 +107,7 @@ The number of shots in the magazine at which AmountAtMin applies.
 
 ### ClipMax
 
-The number of shots in the magazine at which AmountAtMax applies.
+The number of shots in the magazine at which AmountAtMax applies. Prioritized over ClipMin.
 - Type: int
 - Default: 1
 
@@ -119,7 +119,7 @@ Overrides ClipMin if at least 0. The fraction of ammo in the magazine at which A
 
 ### ClipMaxRel
 
-Overrides ClipMax if at least 0. The fraction of ammo in the magazine at which AmountAtMax applies. 
+Overrides ClipMax if at least 0. The fraction of ammo in the magazine at which AmountAtMax applies. Prioritized over ClipMinRel.
 - Type: float
 - Default: -1
 
@@ -161,7 +161,7 @@ The fraction of health at or below which AmountAtMin applies.
 
 ### HealthMaxRel
 
-The fraction of health at or above which AmountAtMax applies.
+The fraction of health at or above which AmountAtMax applies. Prioritized over HealthMinRel.
 - Alt. Names: HealthMax
 - Type: float
 - Default: 1
