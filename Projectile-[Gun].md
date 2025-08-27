@@ -186,6 +186,13 @@ Allows ricocheting off targets hit. The projectile must have enough pierce and r
 - Type: bool
 - Default: false
 
+### EnableTerrainHitFX
+
+Shows graphics when hitting terrain (bullet holes, dust, and sound).
+- Alt. Names: EnableTerrainFX
+- Type: bool
+- Default: true
+
 ### VisualLerpDist
 
 Distance in meters at which the projectile aligns with its true position. Projectiles fire from the player's viewpoint but visually fire from the weapon, moving toward their true position as they travel. Consider adjusting for fast/slow projectiles or large projectile models that may blind the user.
