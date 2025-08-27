@@ -85,6 +85,8 @@ Triggers with no customization beyond Amount unless otherwise stated.
 
 ## Clip Triggers
 
+0 amount triggers are included if the effect with this trigger has a StackType of Override/None.
+
 ### AmountAtMin
 
 The activation amount when at ClipMin. Multiplies with Amount.
@@ -137,6 +139,8 @@ Flips the exponent curve applied to interpolation. Useful if AmountAtMin is grea
 - Default: false
 
 ## Health Triggers
+
+0 amount triggers are included if the effect with this trigger has a StackType of Override/None.
 
 ### AmountAtMin
 
