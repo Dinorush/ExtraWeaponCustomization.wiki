@@ -17,7 +17,7 @@ The amount of bullets to add to reserves. Decimal values accrue in the backgroun
 
 ### OverflowToBounds
 
-Excess ammo changes in the clip overflow or underflow to reserve ammo. Excess negative ammo changes in the reserves underflows to the clip. Does nothing if PullFromReserve is enabled.
+Excess ammo changes in the clip overflow or underflow to reserve ammo. Excess negative ammo changes in the reserves underflow to the clip. Does nothing if PullFromReserve is enabled.
 - Alt. Names: OverflowToReserve, Overflow
 - Type: bool
 - Default: true
