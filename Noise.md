@@ -48,6 +48,13 @@ Only plays the sound to the local player. Disables enemy interactions.
 - Type: bool
 - Default: false
 
+### FollowUser
+
+Played sound follows the player rather than staying at its creation position. Overrides the position if the effect has a positional trigger.
+- Alt. Names: Follow
+- Type: bool
+- Default: false
+
 ### CrossDoorMode
 
 Determines how sound passes through open doors/room dividers. *Normal is not supported, unlike Silence.
