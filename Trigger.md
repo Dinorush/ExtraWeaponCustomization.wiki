@@ -468,6 +468,13 @@ When a Cancel occurs, reduces stored and tracked activations by the specified am
 - Type: float
 - Default: 0
 
+### CancelApplyDelay
+
+When a Cancel occurs, clears any delayed applications.
+- Alt. Names: CancelDelay
+- Type: bool
+- Default: false
+
 ## Trigger Coordinator Fields
 
 Additional fields stored exclusively on the Trigger Coordinator.
