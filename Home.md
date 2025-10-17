@@ -4,7 +4,7 @@ If you have not worked with datablocks, plugins that use the Custom folder, or s
 
 # Custom Files
 
-ExtraWeaponCustomization allows rundown developers to modify their guns with several properties. Although there is no distinction in the the custom JSON files, the properties are broadly separated into two categories:
+ExtraWeaponCustomization allows rundown developers to modify their guns, sentries, and melees with several properties. Although there is no distinction in the the custom JSON files, the properties are broadly separated into two categories:
 
 - Effects: Usually activated by a trigger, can have multiple of the same type on the same weapon.
 - Traits: Modify the innate behavior of a weapon. Only one of each type can be active at a time.
@@ -13,9 +13,11 @@ If no custom files exist, EWC will generate a template file in your datablock pa
 
 - [List[Object]]: A list of custom weapon data objects.
   - [Object]
+    - `MeleeArchetypeID` [int]: ID of the Melee Archetype datablock to modify.
     - `ArchetypeID` [int]: ID of the Archetype datablock to modify.
-    - `DebuffIDs` [int | string | List]: Debuff IDs that apply to this weapon. Always includes 0 (the default).
     - `Name` [string]: Solely exists to help organize the file. Has no other use.
+    - `DebuffIDs` [int | string | List]: Debuff IDs that apply to this weapon. Always includes 0 (the default).
+    - `IgnoreHeldSentry` [bool]: Does not apply properties to the sentry while it is on the player.
     - `Properties` [List[Object]]: A list of property objects.
       - [Object]
         - `Name` [string]: Name of the property to add.
