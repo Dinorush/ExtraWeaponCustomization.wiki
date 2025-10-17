@@ -97,7 +97,7 @@ Modifies the exponent applied to melee charge attacks.
 Toggles archetype and audio on a trigger.
 ### [Enforce Fire Rate \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BPlayer%5D)
 Fires more bullets per frame to match the exact fire rate.
-### [Hitmarker Cooldown](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HitmarkerCooldown)
+### [Hitmarker Cooldown \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HitmarkerCooldown-%5BPlayer%5D)
 Sets a cooldown on how frequently the weapon can generate hitmarkers.
 ### [Hold Burst \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BPlayer%5D)
 Releasing the trigger ends a burst early.
