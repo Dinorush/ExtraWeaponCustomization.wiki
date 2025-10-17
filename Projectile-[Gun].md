@@ -207,6 +207,18 @@ The lifetime of the projectile in seconds.
 - Type: float
 - Default: 20
 
+### AliveTriggerDelay
+
+Delay in seconds before the Alive trigger begins occurring.
+- Type: float
+- Default: 0
+
+### AliveTriggerInterval
+
+Time in seconds between Alive triggers.
+- Type: float
+- Default: 1
+
 ### StatChanges
 
 List of StatChange objects that change the stats of the projectile over time.
@@ -393,3 +405,10 @@ Restricts homing to tagged enemies.
 - Alt. Names: TagOnly
 - Type: bool
 - Default: false
+
+# Callback Events
+
+Callback events used by [reference-type](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#reference-triggers) triggers.
+- Alive (Default): Invoked while the projectile is alive (flying).
+- Destroyed: Invoked whenever the projectile dies (despawns).
+  - These are positional triggers.
