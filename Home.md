@@ -57,7 +57,7 @@ Modifies the user's health.
 Applies a modifier to shots/melees depending on the user's current health.
 ### [Noise](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Noise)
 Creates detectable noise where triggers occur.
-### [Recoil Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/RecoilMod-%5BGun%5D)
+### [Recoil Mod \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/RecoilMod-%5BPlayer%5D)
 Applies a recoil modifier.
 ### [Reference Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReferenceTrigger)
 Sends Apply and Reset triggers to other properties.
@@ -69,7 +69,7 @@ Applies a global stat modifier to shots/melees unique to each target. [Prehit, H
 Applies a stat modifier to shots/melees unique to each target. [Prehit, Hit, Damage, Charge, Stagger]
 ### [Shrapnel \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Shrapnel-%5BGun%5D)
 Causes bullets to fire out from where bullets land.
-### [Speed Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpeedMod)
+### [Speed Mod \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpeedMod-%5BPlayer%5D)
 Applies a modifier to the user's movement speed.
 ### [Spread Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpreadMod-%5BGun%5D)
 Applies a spread modifier.
@@ -85,9 +85,9 @@ Enum for determining effect stacking behavior on modifiers.
 Adjust the value used to calculate ammopack refills and starting ammo.
 ### [Armor Pierce](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ArmorPierce)
 Pierces armor or modifies direct damage dealt to armor.
-### [Auto Aim \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoAim-%5BGun%5D)
+### [Auto Aim \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoAim-%5BPlayer%5D)
 Automatically fire toward targets.
-### [Auto Trigger \[Semi, Burst\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoTrigger-%5BSemi,-Burst%5D)
+### [Auto Trigger \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoTrigger-%5BPlayer%5D)
 Hold the trigger to fire.
 ### [Backstab Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BackstabMulti)
 Applies a multiplier to backstab damage.
@@ -95,11 +95,11 @@ Applies a multiplier to backstab damage.
 Modifies the exponent applied to melee charge attacks.
 ### [Data Swap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DataSwap-%5BGun%5D)
 Toggles archetype and audio on a trigger.
-### [Enforce Fire Rate](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate)
+### [Enforce Fire Rate \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BPlayer%5D)
 Fires more bullets per frame to match the exact fire rate.
 ### [Hitmarker Cooldown](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HitmarkerCooldown)
 Sets a cooldown on how frequently the weapon can generate hitmarkers.
-### [Hold Burst \[Burst\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BBurst%5D)
+### [Hold Burst \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HoldBurst-%5BPlayer%5D)
 Releasing the trigger ends a burst early.
 ### [Multi Shot \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/MultiShot-%5BGun%5D)
 Fires additional bullets per shot at given offsets.
