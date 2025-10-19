@@ -62,6 +62,13 @@ The amount of enemies each bullet can hit.
 - Type: int
 - Default: 1
 
+### FireFrom
+
+How the shrapnel is fired if occurring from a wall.
+- Accepted Types:
+  - HitNormal (Default): Bullets fire perpendicular to the surface.
+  - HitReflect: Bullets fire using a "bounce" trajectory off the surface.
+
 ### WallHandling
 
 How the shrapnel interacts with nearby walls. Accepts the following values
@@ -153,6 +160,12 @@ Enables running hit triggers (e.g. Hit, ShrapnelLanded) and miss triggers from b
 - Alt. Names: HitTriggers
 - Type: bool
 - Default: true
+
+### ApplyOnUser
+
+Forces positional triggers to occur at the user, rather than the trigger position.
+- Type: bool
+- Default: false
 
 ### Trigger
 
