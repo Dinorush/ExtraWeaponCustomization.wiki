@@ -1,10 +1,10 @@
-Upon hitting a target, applies a global armor modifier to the target for a duration. All armor shred debuffs are combined multiplicatively.
+Upon hitting a target, applies a global armor shred/pierce to the target for a duration.
 
 # Fields
 
 ### Mod
 
-The armor effectiveness to apply, where 0 = no armor and 1 = full armor. The exact calculation depends on StackType.
+The armor shred to apply, where 1 = none and 2 = full shred. If the total armor shred is > 2, damage is increased linearly. (E.g. 2.5 shred = 1.5x damage)
 - Type: float
 - Default: 1
 
@@ -48,6 +48,18 @@ Determines how multiple modifiers stack.
 - Type: StackType
 - Default: Add
 
+### OverrideStackType
+When using Override, determines how modifiers stack for a single trigger's amount.
+- Alt. Names: OverrideStack
+- Type: StackType
+- Default: Override
+
+### StackLayer
+Determines how this effect stacks with other modifier effects.
+- Alt. Names: Layer
+- Type: StackType
+- Default: Multiply
+
 ### DebuffID
 
 The debuff ID to apply this debuff to. 0 applies to all weapons.
@@ -66,5 +78,5 @@ The trigger for this effect.
 
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: Empty, Prehit, Hit, Damage, Charge, Stagger
+  - Valid Activate Triggers: Empty, Prehit, Hit, Damage, Charge, Backstab, Stagger
 - Default: Hit
