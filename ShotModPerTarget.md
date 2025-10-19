@@ -97,5 +97,5 @@ The trigger for this effect.
 
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: Empty, Prehit, Hit, Damage, Charge, Stagger
+  - Valid Activate Triggers: Empty, Prehit, Hit, Damage, Charge, Backstab, Stagger
 - Default: Hit
