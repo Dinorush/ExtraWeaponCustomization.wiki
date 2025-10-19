@@ -121,6 +121,18 @@ Hits enemies in order of ascending distance. Useful if the order of hits matters
 - Type: bool
 - Default: false
 
+### ApplyAttackCooldown
+Causes enemies to suffer damage taken cooldowns on their abilities. This prevents them from using non-tank tongues and cancels shooter barrages.
+- Alt. Names: ApplyAttackCooldowns
+- Type: bool
+- Default: true
+
+### ApplyOnUser
+
+Forces positional triggers to occur at the user, rather than the trigger position.
+- Type: bool
+- Default: false
+
 ### Trigger
 
 The trigger condition for this effect. If the trigger does not occur on a specific position/entity, the explosion is created on the user. Cannot use Explosive-type triggers unless explicitly specified - it is the developer's responsibility to avoid infinite loops!
