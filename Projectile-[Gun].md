@@ -267,6 +267,12 @@ The time in seconds that the modifier interpolates over (starting at 1).
 
 # HomingSettings Fields
 
+### UseSteadyStrength
+Changes homing strength logic to maintain constant turn rate. If disabled, homing strength grows weaker the less it needs to turn (vanilla shooter logic).
+- Alt. Names: SteadyStrength
+- Type: bool
+- Default: false
+
 ### InitialHomingStrength
 
 Homing strength applied for the first InitialHomingDuration seconds after HomingDelay passes. Ignores distance modifiers.
