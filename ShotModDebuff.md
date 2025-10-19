@@ -66,7 +66,7 @@ Determines how multiple modifiers stack.
 
 When using Override, determines how modifiers stack for a single trigger's amount.
 
-- Alt. Names: Stack
+- Alt. Names: OverrideStack
 - Type: StackType
 - Default: Override
 
