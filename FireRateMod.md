@@ -68,7 +68,7 @@ Determines how this effect stacks with other fire rate modifier effects.
 
 ### ForceUpdate
 
-Forces the weapon to update its current shot cooldown when this effect triggers. Useful for syncing FireRateMods with low durations to other clients.
+Forces the weapon to update its current shot cooldown when this effect triggers or resets. Useful for syncing FireRateMods with low durations to other clients.
 - Type: bool
 - Default: false
 
