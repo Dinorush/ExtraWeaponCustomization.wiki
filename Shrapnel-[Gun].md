@@ -161,6 +161,12 @@ Enables running hit triggers (e.g. Hit, ShrapnelLanded) and miss triggers from b
 - Type: bool
 - Default: true
 
+### ApplyAttackCooldown
+Causes enemies to suffer damage taken cooldowns on their abilities. This prevents them from using non-tank tongues and cancels shooter barrages.
+- Alt. Names: ApplyAttackCooldowns
+- Type: bool
+- Default: true
+
 ### ApplyOnUser
 
 Forces positional triggers to occur at the user, rather than the trigger position.
