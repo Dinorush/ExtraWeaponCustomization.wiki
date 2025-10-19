@@ -62,6 +62,8 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
     - Has expanded fields.
   - [Charge](#charge--charge-landed-triggers): Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
     - Has expanded fields.
+  - [Backstab](#charge--charge-landed-triggers): Triggers after damage is dealt to a target, applying an activation for the corresponding backstab bonus.
+    - Has expanded fields. (Same as Charge, but using backstab bonus instead)
   - [Stagger](#stagger-triggers): Triggers after staggering an enemy.
     - Has expanded fields.
   - [Kill](#kill-triggers): Triggers after killing an enemy.
@@ -220,6 +222,20 @@ Triggers that may be restricted to damage containing certain types. Types are sp
 - Lock
 
 Players and locks always use Body, Flesh, and Unfoamed types.
+
+### MinBackstabRequired
+
+The minimum backstab bonus needed for the trigger to register a hit.
+- Alt. Names: MinBackstab
+- Type: float
+- Default: 0
+
+### MaxBackstabRequired
+
+The maximum backstab bonus allowed for the trigger to register a hit.
+- Alt. Names: MaxBackstab
+- Type: float
+- Default: 1
 
 ### UniqueThreshold
 
