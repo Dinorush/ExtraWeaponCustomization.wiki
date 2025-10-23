@@ -16,9 +16,15 @@ Allows utilizing Auto Aim locks while aiming. If disabled, can still acquire loc
 - Type: bool
 - Default: true
 
+### RequireLOS
+
+Requires line of sight to obtain a lock.
+- Type: bool
+- Default: true
+
 ### Angle
 
-The angle within which targets are detected. This represents the angle from the reticle, not the entire angle (e.g. a value of 90 covers 180 degrees).
+The angle within which targets are detected. This represents the angle from the reticle, not the entire angle (e.g. a value of 90 covers 180 degrees). If 0, targets are acquired by directly looking at them.
 - Type: float
 - Default: 0
 
@@ -45,6 +51,24 @@ The time in seconds it takes to lose all lock progress when no target exists.
 Forces the lock to stay on its current target until they are no longer valid.
 - Type: bool
 - Default: false
+
+### StayRequireLOS
+
+Requires line of sight to maintain a lock when StayOnTarget is enabled.
+- Type: bool
+- Default: true
+
+### StayAngle
+
+The angle within which a lock is maintained when StayOnTarget is enabled. If < 0, Angle is used instead.
+- Type: float
+- Default: -1
+
+### StayRange
+
+The range in meters within which a lock is maintained when StayOnTarget is enabled. If < 0, Range is used instead.
+- Type: float
+- Default: -1
 
 ### ResetOnNewTarget
 
