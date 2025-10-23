@@ -219,6 +219,12 @@ Time in seconds between Alive triggers.
 - Type: float
 - Default: 1
 
+### DirChanges
+
+List of DirChange objects that change the direction of the projectile over time.
+- Type: List[DirChange]
+- Default: []
+
 ### StatChanges
 
 List of StatChange objects that change the stats of the projectile over time.
@@ -229,6 +235,35 @@ List of StatChange objects that change the stats of the projectile over time.
 
 Object that defines homing properties for the projectile. Homing projectiles search for targets continuously until one is found, after which they home towards the target until it is no longer valid (hit/died).
 - Alt. Names: Homing
+
+# DirChange Fields
+
+### Offsets
+
+(x, y) offsets in degrees to change the direction by. Shots use the offsets in sequence. Generally, multiple offsets should only be used with Multi Shot.
+- Type: List[float] | List[List[float]]
+  - Accepts [x1, y1, x2, y2, ...] | [[x1, y1], [x2, y2], ...]
+- Default: []
+
+### Exponent
+
+The exponent used when interpolating the direction change.
+- Type: float
+- Default: 1
+
+### Delay
+
+The delay before the change starts.
+- Type: float
+- Default: 0
+
+### ChangeTime
+
+The time in seconds that the direction change interpolates over.
+- Alt. Names: Time, Duration
+- Type: float
+- Default: 0
+
 
 # StatChange Fields
 
@@ -344,7 +379,7 @@ Adjusts the enemy prioritization behavior.
 
 ### SearchAngle
 
-The angle within which targets are detected.
+The angle within which targets are detected. If 0, targets are acquired when directly in the search path.
 - Alt. Names: Angle
 - Type: float
 - Default: 0
