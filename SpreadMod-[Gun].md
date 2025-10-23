@@ -64,6 +64,12 @@ Determines how this effect stacks with other spread modifier effects.
 - Type: StackType
 - Default: Multiply
 
+### UpdateCrosshair
+
+Updates the crosshair reticle size (when AccurateCrosshair is installed).
+- Type: bool
+- Default: true
+
 ### Trigger
 
 The trigger for this effect.
