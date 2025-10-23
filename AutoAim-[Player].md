@@ -24,7 +24,7 @@ Requires line of sight to obtain a lock.
 
 ### Angle
 
-The angle within which targets are detected. This represents the angle from the reticle, not the entire angle (e.g. a value of 90 covers 180 degrees). If 0, targets are acquired by directly looking at them.
+The angle within which targets are detected. This represents the angle from the reticle, not the entire angle (e.g. a value of 90 covers 180 degrees). If 0, targets are acquired when directly looked at.
 - Type: float
 - Default: 0
 
