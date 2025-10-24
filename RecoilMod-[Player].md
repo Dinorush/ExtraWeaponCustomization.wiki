@@ -48,11 +48,10 @@ Determines how multiple recoil modifiers stack.
 - Type: StackType
 - Default: Add
 
-### OverrideStackType
+### InnerStackType
 
-When using Override, determines how modifiers stack for a single trigger's amount.
-
-- Alt. Names: Stack
+When not using Add or Multiply StackType, determines how modifiers stack for a single trigger's amount.
+- Alt. Names: InnerStack
 - Type: StackType
 - Default: Override
 
