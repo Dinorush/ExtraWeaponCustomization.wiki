@@ -63,6 +63,8 @@ Creates detectable noise where triggers occur.
 Applies a recoil modifier.
 ### [Reference Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReferenceTrigger)
 Sends Apply and Reset triggers to other properties.
+### [Reload Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReloadMod-%5BGun%5D)
+Applies a reload speed modifier.
 ### [Shot Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotMod)
 Applies a stat modifier to shots/melees.
 ### [Shot Mod Debuff](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotModDebuff)
