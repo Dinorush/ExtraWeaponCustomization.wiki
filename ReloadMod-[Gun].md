@@ -51,7 +51,6 @@ Determines how multiple modifiers stack.
 ### InnerStackType
 
 When not using Add or Multiply StackType, determines how modifiers stack for a single trigger's amount.
-
 - Alt. Names: InnerStack
 - Type: StackType
 - Default: Override
