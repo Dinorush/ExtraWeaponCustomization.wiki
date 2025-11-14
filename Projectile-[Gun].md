@@ -207,6 +207,29 @@ The lifetime of the projectile in seconds.
 - Type: float
 - Default: 20
 
+### FlyingSoundID
+
+The ID or name of the sound to play when the projectile is spawned. Follows the projectile in flight.
+
+- Alt. Names: FlyingSound
+- Type: uint | string
+- Default: 0
+
+### DestroyedSoundID
+
+The ID or name of the sound to play when the projectile is destroyed.
+
+- Alt. Names: DestroyedSound
+- Type: uint | string
+- Default: 0
+
+### StopFlyingSoundOnDestroy
+
+Stops the FlyingSound when the projectile is destroyed.
+
+- Type: bool
+- Default: false
+
 ### AliveTriggerDelay
 
 Delay in seconds before the Alive trigger begins occurring.
