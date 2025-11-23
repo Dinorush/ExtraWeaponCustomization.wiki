@@ -40,11 +40,11 @@ Modifies the magazine/reserve ammo counts.
 ### [Ammo Regen \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoRegen-%5BGun%5D)
 Continually modifies magazine/reserve ammo counts.
 ### [Armor Shred](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ArmorShred)
-Applies a global armor reduction to shots/melees unique to each target. [Prehit, Hit, Damage, Charge, Stagger]
+Applies a global armor reduction to shots/melees unique to each target. [Hit Triggers]
 ### [Bio Ping](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BioPing)
 Damaging an enemy applies a Bio Tracker ping.
 ### [Damage Over Time](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageOverTime)
-Applies a damage over time effect. [Prehit, Hit, Damage, Charge, Stagger]
+Applies a damage over time effect. [Hit Triggers]
 ### [Explosive](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Explosive)
 Causes explosions where bullets land.
 ### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod)
@@ -52,7 +52,7 @@ Applies a fire rate modifier.
 ### [Fire Shot \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireShot-%5BGun%5D)
 Fires shots at offsets.
 ### [Foam](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Foam)
-Applies foam where bullets land. [Landed, Prehit, Hit, Damage, Charge, Stagger]
+Applies foam where bullets land. [Landed, Hit Triggers]
 ### [Health Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthMod)
 Modifies the user's health.
 ### [Health Shot Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthShotMod)
@@ -68,15 +68,17 @@ Applies a reload speed modifier.
 ### [Shot Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotMod)
 Applies a stat modifier to shots/melees.
 ### [Shot Mod Debuff](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotModDebuff)
-Applies a global stat modifier to shots/melees unique to each target. [Prehit, Hit, Damage, Charge, Stagger]
+Applies a global stat modifier to shots/melees unique to each target. [Hit Triggers]
 ### [Shot Mod Per Target](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotModPerTarget)
-Applies a stat modifier to shots/melees unique to each target. [Prehit, Hit, Damage, Charge, Stagger]
+Applies a stat modifier to shots/melees unique to each target. [Hit Triggers]
 ### [Shrapnel \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Shrapnel-%5BGun%5D)
 Causes bullets to fire out from where bullets land.
 ### [Speed Mod \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpeedMod-%5BPlayer%5D)
 Applies a modifier to the user's movement speed.
 ### [Spread Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpreadMod-%5BGun%5D)
 Applies a spread modifier.
+### [Stamina Mod \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/StaminaMod-%5BPlayer%5D)
+Modifies the user's stamina.
 ### [Temp Properties](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TempProperties)
 Temporarily adds another set of properties.
 ### [Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger)
