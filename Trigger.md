@@ -385,9 +385,22 @@ The trigger that applies stored effect activations.
 - Type: Trigger
 - Valid Triggers: PreHit, Hit, Damage, Charge, Stagger, Kill
 
+### Cancel
+
+The trigger that resets stored effect activations.
+- Alt. Names: Reset
+- Type: Trigger
+- Valid Triggers: PreHit, Hit, Damage, Charge, Stagger
+
 ### Cap
 
 The maximum Amount that can be applied at once. Ignored if 0.
+- Type: float
+- Default: 0
+
+### Threshold
+
+The minimum Amount that must be accrued before it can be applied.
 - Type: float
 - Default: 0
 
