@@ -81,6 +81,18 @@ The amount of activations to apply when triggered.
 - Type: float
 - Default: 1
 
+## Hit Triggers
+
+List of triggers that are applicable for Effects that require hitting a living target.
+- Empty
+- Prehit
+- Hit
+- Damage
+- Charge
+- Backstab
+- Stagger
+- Per Target
+
 ## Basic Triggers
 
 Triggers with no customization beyond Amount unless otherwise stated.
