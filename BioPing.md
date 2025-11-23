@@ -15,5 +15,5 @@ The trigger for this effect. Only applies to enemies. Resets will not clear ping
 
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: Empty, PreHit, Hit, Damage, Charge, Stagger
+  - Requires [Hit Triggers](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#hit-triggers)
 - Default: Hit
