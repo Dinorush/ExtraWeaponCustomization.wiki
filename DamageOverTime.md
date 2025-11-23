@@ -143,7 +143,7 @@ The radius of the glow.
 The trigger condition for this effect.  Cannot use DOT-type triggers unless explicitly specified - it is the developer's responsibility to avoid infinite loops!
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: Empty, PreHit, Hit, Damage, Charge, Backstab, Stagger
+  - Requires [Hit Triggers](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#hit-triggers)
 - Default: Hit
 
 ### BatchStacks
