@@ -96,5 +96,5 @@ The trigger for this effect.
 
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: Empty, Prehit, Hit, Damage, Charge, Backstab, Stagger
+  - Requires [Hit Triggers](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#hit-triggers)
 - Default: Hit
