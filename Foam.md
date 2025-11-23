@@ -111,5 +111,5 @@ The trigger for this effect. Cannot apply when hitting players or locks.
 
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Valid Activate Triggers: Empty, BulletLanded, ChargeLanded, PreHit, Hit, Damage, Charge, Backstab, Stagger
+  - Requires [Hit Triggers](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#hit-triggers), BulletLanded, ChargeLanded
 - Default: BulletLanded
