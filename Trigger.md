@@ -229,11 +229,13 @@ Triggers that may be restricted to damage containing certain types. Types are sp
 - Flesh (Unarmored)
 - Foamed (Target is foamed)
 - Unfoamed (Target is not foamed)
+- Staggered
+- Unstaggered
 - Enemy
 - Player = Friendly
 - Lock
 
-Players and locks always use Body, Flesh, and Unfoamed types.
+Players and locks always use Body, Flesh, Unfoamed, and Unstaggered types.
 
 ### MinBackstabRequired
 
