@@ -140,7 +140,7 @@ Determines where the effect occurs when using positional triggers. Otherwise, it
 The trigger condition for this effect. If the trigger does not occur on a specific position/entity, the explosion is created on the user. Cannot use Explosive-type triggers unless explicitly specified - it is the developer's responsibility to avoid infinite loops!
 - Alt. Names: TriggerType
 - Type: Trigger
-  - Positional Activate Triggers: BulletLanded, ChargeLanded, Prehit, Hit, Damage, Charge, Kill
+  - Positional Triggers: BulletLanded, ChargeLanded, [Hit Triggers](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#hit-triggers)
 - Default: BulletLanded
 
 ### SoundID
