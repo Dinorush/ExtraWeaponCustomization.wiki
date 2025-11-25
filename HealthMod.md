@@ -27,6 +27,12 @@ If triggered by hitting another player, applies the health change to the player 
 - Type: bool
 - Default: false 
 
+### EnableDamageFX
+
+If heal is negative, applies flinching and screen flash.
+- Type: bool
+- Default: false
+
 ### Trigger
 
 The trigger for this effect.
