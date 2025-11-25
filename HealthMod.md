@@ -31,7 +31,7 @@ If triggered by hitting another player, applies the health change to the player 
 
 If heal is negative, applies flinching and screen flash.
 - Type: bool
-- Default: false
+- Default: true
 
 ### Trigger
 
