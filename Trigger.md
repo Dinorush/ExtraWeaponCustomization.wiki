@@ -391,20 +391,20 @@ Unlike other triggers, holds two triggers - one to store activations per target 
 The trigger that stores effect activations.
 - Alt. Names: Store
 - Type: Trigger
-- Valid Triggers: PreHit, Hit, Damage, Charge, Stagger
+- Valid Triggers: [Hit Triggers](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#hit-triggers)
 
 ### Apply
 
 The trigger that applies stored effect activations.
 - Type: Trigger
-- Valid Triggers: PreHit, Hit, Damage, Charge, Stagger, Kill
+- Valid Triggers: [Hit Triggers](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#hit-triggers), Kill
 
 ### Cancel
 
 The trigger that resets stored effect activations.
 - Alt. Names: Reset
 - Type: Trigger
-- Valid Triggers: PreHit, Hit, Damage, Charge, Stagger
+- Valid Triggers: [Hit Triggers](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#hit-triggers)
 
 ### Cap
 
