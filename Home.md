@@ -57,6 +57,8 @@ Applies foam where bullets land. [Landed, Hit Triggers]
 Modifies the user's health.
 ### [Health Shot Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthShotMod)
 Applies a modifier to shots/melees depending on the user's current health.
+### [Infection Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/InfectionMod)
+Modifies the user's infection.
 ### [Noise](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Noise)
 Creates detectable noise where triggers occur.
 ### [Recoil Mod \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/RecoilMod-%5BPlayer%5D)
