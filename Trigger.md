@@ -437,6 +437,7 @@ Forces the total applied amount to be Amount.
 - Type: bool
 - Default: false
 
+
 # Trigger Coordinator
 
 The Trigger Coordinator object allows for greater customization beyond a single trigger. You may specify multiple different triggers for an effect, specify triggers to reset the effect, and more.
