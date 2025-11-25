@@ -127,11 +127,14 @@ Causes enemies to suffer damage taken cooldowns on their abilities. This prevent
 - Type: bool
 - Default: true
 
-### ApplyOnUser
+### ApplyPositionMode
 
-Forces positional triggers to occur at the user, rather than the trigger position.
-- Type: bool
-- Default: false
+Determines where the effect occurs when using positional triggers. Otherwise, it occurs at the user's position.
+- Accepted Values:
+  - Relative: Trigger location remains relative to the object or enemy that was hit.
+  - Absolute: Trigger location remains exactly where the hit occurred.
+  - User: Trigger location occurs at the user's position.
+- Default: Relative
 
 ### Trigger
 
