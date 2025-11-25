@@ -418,6 +418,24 @@ The minimum Amount that must be accrued before it can be applied.
 - Type: float
 - Default: 0
 
+### ActivateScaleWithFalloff
+
+Scales stored activation amounts by the falloff of the hit.
+- Type: bool
+- Default: false
+
+### ApplyAboveThreshold
+
+Reduces stored amount by Threshold when applied.
+- Type: bool
+- Default: false
+
+### OverrideAmount
+
+Forces the total applied amount to be Amount.
+- Alt. Names: ApplyOverrideAmount, ApplyAmount
+- Type: bool
+- Default: false
 
 # Trigger Coordinator
 
