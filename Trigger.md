@@ -228,9 +228,10 @@ The inner trigger that causes this trigger to occur. If the synced Mod requires 
 
 ### ID
 
-The unique ID to reference.
+The unique ID to reference. Must reference a valid Mod.
 - Alt. Names: ReferenceID
 - Type: int | string
+  - Valid Mods: Armor Shred, Fire Rate Mod, Recoil Mod, Reload Mod, Shot Mod, Shot Mod Debuff, Shot Mod Per Target, Speed Mod, Spread Mod
 - Default: 0
 
 ### Cap
