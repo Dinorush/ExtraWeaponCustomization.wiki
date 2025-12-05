@@ -53,6 +53,9 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - [Reference](#reference-triggers): Triggers when the referenced property invokes a callback event.
     - Can use the ID of the property as the name instead (if it doesn't conflict with other trigger names).
     - Has expanded fields.
+  - [Mod Sync](#mod-sync-triggers): Triggers when the inner trigger occurs, applying amount equal to a referenced Mod effect.
+    - Can use the format "[ID]Sync[Activate]" to specify the trigger and referenced ID in its name (e.g. "GrowthSyncKill").
+    - Has expanded fields.
 - [Damage Type Triggers](#damage-type-triggers)
   - **Pre Hit**: Triggers before damage is dealt to a target.
   - **Hit**: Triggers after damage is dealt to a target.
@@ -212,6 +215,48 @@ The unique ID to reference.
 The callback event to trigger from. Uses the property's default callback if unspecified.
 - Type: string
 - Default: ""
+
+## Mod Sync Triggers
+
+Triggers when the inner trigger occurs, applying an amount equal to the stored stacks on the referenced Mod. To define triggers in the object format, use the name "Mod Sync". To define triggers in the name format, use "[ID] Sync [Apply]", such as "Growth Sync Kill".
+
+### Activate
+
+The inner trigger that causes this trigger to occur. If the synced Mod requires a target, e.g. "ShotModPerTarget", this trigger must be a [Hit Trigger](#hit-triggers) or Kill.
+- Alt. Names: Trigger
+- Type: Trigger
+
+### ID
+
+The unique ID to reference.
+- Alt. Names: ReferenceID
+- Type: int | string
+- Default: 0
+
+### Cap
+
+The maximum amount of activations to apply. Ignored if 0 or less.
+- Type: float
+- Default: 0
+
+### Threshold
+
+The minimum amount of activations required to apply them.
+- Type: float
+- Default: 0
+
+### ApplyAboveThreshold
+
+Reduces the applied amount by Threshold.
+- Type: bool
+- Default: false
+
+### OverrideAmount
+
+Forces the total applied amount to be Amount.
+- Alt. Names: ApplyOverrideAmount, ApplyAmount
+- Type: bool
+- Default: false
 
 ## Damage Type Triggers
 
