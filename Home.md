@@ -49,7 +49,7 @@ Applies a damage over time effect. [Hit Triggers]
 Causes explosions where bullets land.
 ### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod)
 Applies a fire rate modifier.
-### [Fire Shot \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireShot-%5BGun%5D)
+### [Fire Shot](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireShot)
 Fires shots at offsets.
 ### [Foam](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Foam)
 Applies foam where bullets land. [Landed, Hit Triggers]
@@ -73,11 +73,11 @@ Applies a stat modifier to shots/melees.
 Applies a global stat modifier to shots/melees unique to each target. [Hit Triggers]
 ### [Shot Mod Per Target](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ShotModPerTarget)
 Applies a stat modifier to shots/melees unique to each target. [Hit Triggers]
-### [Shrapnel \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Shrapnel-%5BGun%5D)
+### [Shrapnel](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Shrapnel)
 Causes bullets to fire out from where bullets land.
 ### [Speed Mod \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpeedMod-%5BPlayer%5D)
 Applies a modifier to the user's movement speed.
-### [Spread Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpreadMod-%5BGun%5D)
+### [Spread Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpreadMod)
 Applies a spread modifier.
 ### [Stamina Mod \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/StaminaMod-%5BPlayer%5D)
 Modifies the user's stamina.
@@ -111,19 +111,19 @@ Sets a cooldown on how frequently the weapon can generate hitmarkers.
 Releasing the trigger ends a burst early.
 ### [Multi Shot \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/MultiShot-%5BGun%5D)
 Fires additional bullets per shot at given offsets.
-### [Pierce Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/PierceMulti-%5BGun%5D)
+### [Pierce Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/PierceMulti)
 Applies a damage multiplier with each enemy pierced.
-### [Projectile \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Projectile-%5BGun%5D)
+### [Projectile](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Projectile)
 Fires a projectile instead of a hitscan bullet.
 ### [Reserve Clip \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReserveClip-%5BGun%5D)
 Combines reserve ammo with the magazine.
 ### [Silence \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Silence-%5BGun%5D)
 Modifies the stealth properties for firing.
-### [Thick Bullet \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ThickBullet-%5BGun%5D)
+### [Thick Bullet](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ThickBullet)
 Gives bullets a bigger entity hitbox.
 ### [Tumor Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TumorMulti)
 Applies a multiplier to tumor damage.
-### [Wall Pierce \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/WallPierce-%5BGun%5D)
+### [Wall Pierce](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/WallPierce)
 Bullets can damage enemies through walls.
 
 # Misc
