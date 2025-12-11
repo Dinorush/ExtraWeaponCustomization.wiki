@@ -10,6 +10,13 @@ When the trigger condition occurs, fires additional bullets at offsets. When usi
   - Accepts [x1, y1, x2, y2, ...] | [[x1, y1], [x2, y2], ...]
 - Default: []
 
+### ArchetypeID
+
+The archetype to pull damage-related stats from. If 0, pulls from the weapon's archetype instead.
+- Alt. Names: Archetype, ArchID, Arch
+- Type: int
+- Default: 0
+
 ### Repeat
 
 Number of times to repeat the offsets, increasing by a factor each time. For instance, offset (2,1) repeats to (4,2), (6,3), ...
