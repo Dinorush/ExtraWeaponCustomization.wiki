@@ -193,6 +193,12 @@ Shows graphics when hitting terrain (bullet holes, dust, and sound).
 - Type: bool
 - Default: true
 
+### HitCheckCooldown
+
+Interval in seconds between hit detection checks. Consider raising for performance-intensive projectile weapons.
+- Type: float
+- Default: 0.05
+
 ### VisualLerpDist
 
 Distance in meters at which the projectile aligns with its true position. Projectiles fire from the player's viewpoint but visually fire from the weapon, moving toward their true position as they travel. Consider adjusting for fast/slow projectiles or large projectile models that may blind the user.
