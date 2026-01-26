@@ -11,6 +11,13 @@ The base projectile type to use.
   - Values: TargetingTiny, TargetingSmall, TargetingMedium, TargetingLarge, SemiTargetingQuick, InfectionBomb, TargetingSmallFast, NotTargetingSmallFast, SemiTargetingBoss, SemiTargetingBossArtillery, RagingBoss, NotTargetingBigFast, NotTargetingSmallPellet, TargetSpread
 - Default: NotTargetingSmallFast
 
+### ItemID
+
+Specifies an item to fire, rather than a projectile. Affected by MinSpeed and MaxSpeed, but otherwise uses the item's behavior. Ignored if 0.
+
+- Alt. Names: Item
+- Default: 0
+
 ### MinSpeed
 
 The minimum speed of the projectile (in meters/s).
