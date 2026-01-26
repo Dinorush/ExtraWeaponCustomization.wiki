@@ -88,7 +88,7 @@ Normalizes push force to always use Force amount, regardless of VerticalScale's 
 
 ### ApplyToTarget
 
-Applies the push to the player hit rather than the user. Does nothing if no player was hit.
+If triggered by hitting another player, applies the push to the player hit rather than the user.
 
 - Type: bool
 - Default: false 
