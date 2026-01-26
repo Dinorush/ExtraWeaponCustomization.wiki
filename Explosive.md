@@ -114,6 +114,13 @@ Allows explosions to damage locks.
 - Type: bool
 - Default: true
 
+### HitFromExplosionPos
+
+Changes hit direction to use the target's position relative to the explosion, rather than the original firing direction.
+- Alt. Names: HitFromExplosionPosition
+- Type: bool
+- Default: false
+
 ### HitClosestFirst
 
 Hits enemies in order of ascending distance. Useful if the order of hits matters for other properties.
