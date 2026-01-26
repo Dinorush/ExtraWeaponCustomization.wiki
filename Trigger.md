@@ -14,6 +14,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
     - Useful to prevent an effect with no trigger from being automatically triggered by TempProperties.
     - Null is preferred otherwise.
   - **Setup | Init | Drop**: Triggers when dropping into the level.
+    - Can restrict to "Host" or "Client" by adding them to the name.
   - **Aim | Zoom In**: Triggers when entering aim down sights.
   - **Aim End | Zoom Out**: Triggers when exiting aim down sights.
   - [Clip | Mag](#clip-triggers): Triggers whenever the weapon's magazine changes, applying activations depending on the current amount of shots in the mag.
