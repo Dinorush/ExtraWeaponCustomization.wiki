@@ -66,6 +66,7 @@ The amount of enemies each bullet can hit.
 
 How the shrapnel is fired if occurring from a wall.
 - Accepted Types:
+  - HitPos: Bullets fire in the direction of the triggering shot.
   - HitNormal (Default): Bullets fire perpendicular to the surface.
   - HitReflect: Bullets fire using a "bounce" trajectory off the surface.
 
