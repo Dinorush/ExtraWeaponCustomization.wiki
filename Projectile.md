@@ -187,6 +187,18 @@ Fraction of RicochetSpeedMod that is affected by the bounce angle. If perpendicu
 - Type: float
 - Default: 0
 
+### RicochetIgnorePlayers
+
+Disables owner and friendly player collisions after ricocheting.
+- Type: bool
+- Default: false
+
+### RicochetResetHits
+
+Resets tracked hits after each ricochet, allowing the projectile to damage previously hit enemies again.
+- Type: bool
+- Default: false
+
 ### RicochetOnHit
 
 Allows ricocheting off targets hit. The projectile must have enough pierce and ricochet remaining to do so.
