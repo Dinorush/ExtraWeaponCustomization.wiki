@@ -61,6 +61,8 @@ Applies a modifier to shots/melees depending on the user's current health.
 Modifies the user's infection.
 ### [Noise](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Noise)
 Creates detectable noise where triggers occur.
+### [Push](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Push)
+Pushes the user in a direction.
 ### [Recoil Mod \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/RecoilMod-%5BPlayer%5D)
 Applies a recoil modifier.
 ### [Reference Trigger](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReferenceTrigger)
@@ -113,8 +115,6 @@ Releasing the trigger ends a burst early.
 Fires additional bullets per shot at given offsets.
 ### [Pierce Multi](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/PierceMulti)
 Applies a damage multiplier with each enemy pierced.
-### [Push](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Push)
-Pushes the user in a direction.
 ### [Projectile](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Projectile)
 Fires a projectile instead of a hitscan bullet.
 ### [Reserve Clip \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ReserveClip-%5BGun%5D)
