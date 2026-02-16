@@ -8,6 +8,13 @@ The number of bullets to fire.
 - Type: int
 - Default: 0
 
+### ArchetypeID
+
+Optional (ignored if 0). The archetype to pull damage-related stats from. Overrides Damage, DamageFalloff, PrecisionDamageMulti, StaggerDamageMulti, and PierceLimit if used.
+- Alt. Names: Archetype, ArchID, Arch
+- Type: int
+- Default: 0
+
 ### MaxRange
 
 The maximum distance bullets can fly. Does not apply if using Projectile.
@@ -15,12 +22,12 @@ The maximum distance bullets can fly. Does not apply if using Projectile.
 - Type: float
 - Default: 0
 
-### ArchetypeID
+### MaxAngle
 
-Optional (ignored if 0). The archetype to pull damage-related stats from. Overrides Damage, DamageFalloff, PrecisionDamageMulti, StaggerDamageMulti, and PierceLimit if used.
-- Alt. Names: Archetype, ArchID, Arch
-- Type: int
-- Default: 0
+The maximum angle bullets can spread. Ignored when originating from an enemy hit, unless using FireFrom set to HitPos.
+- Alt. Names: Angle
+- Type: float
+- Default: 180
 
 ### Damage
 
