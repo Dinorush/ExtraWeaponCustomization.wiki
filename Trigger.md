@@ -349,10 +349,10 @@ Clamps damage to the max health of the target.
 - Type: bool
 - Default: true
 
-### IgnoreXpMod
+### IgnoreInnateMod
 
-Ignores modifiers applied to damage by GtfXP. (Damage triggers only)
-- Alt. Names: IgnoreXpMods
+Ignores modifiers applied to damage by boosters and GtfXP (damage triggers only).
+- Alt. Names: IgnoreInnateMods, IgnoreXpMods, IgnoreXpMod
 - Type: bool
 - Default: false
 
