@@ -51,6 +51,13 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Sprint End | Run End**: Triggers when sprinting ends, including by jumps.
   - **Jump**: Triggers when jumping or falling.
   - **Jump End**: Triggers when landing.
+  - **Key | Key Down**: Triggers when the specified key is pressed.
+    - Specify the key or config bind (1-4) at the end of the name. Config binds are preferred to allow players to adjust the keybind.
+      - E.g. `KeyConfig1` or `KeyV`.
+  - **Key Up**: Triggers when the specified key is released.
+    - Specify the key or config bind (1-4) at the end of the name. Config binds are preferred to allow players to adjust the keybind.
+      - E.g. `KeyUpConfig2` or `KeyUpB`.
+    - Held keys are also released when the weapon is holstered.
   - [Reference](#reference-triggers): Triggers when the referenced property invokes a callback event.
     - Can use the ID of the property as the name instead (if it doesn't conflict with other trigger names).
     - Has expanded fields.
