@@ -31,6 +31,9 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Reload Start**: Triggers when a reload is started.
   - **Unwield**: Triggers when swapping off the weapon.
   - **Wield**: Triggers when swapping to the weapon.
+  - **Charge Start**: Triggers when the weapon starts charging.
+  - [Charge End]((#charge--charge-landed-triggers): Triggers when the weapon stops charging, applying an activation for the corresponding charge strength.
+    - Inherits Charge fields. (see under Damage Type Triggers)
   - **Bullet Landed | Melee Landed**: Triggers when a bullet or melee hits anything.
     - Inherits MaxPerShot from Damage Type Triggers.
     - Can restrict to terrain only by using **Bullet Landed Terrain**.
