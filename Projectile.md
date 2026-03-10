@@ -225,6 +225,13 @@ Distance in meters at which the projectile aligns with its true position. Projec
 - Type: float
 - Default: 5
 
+### MaxRange
+
+Distance in meters that the projectile can fly before disappearing. Ignored if 0 or less.
+- Alt. Names: Range
+- Type: float
+- Default: 0
+
 ### Lifetime
 
 The lifetime of the projectile in seconds.
@@ -500,4 +507,5 @@ Restricts homing to tagged enemies.
 Callback events used by [reference-type](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#reference-triggers) triggers.
 - Alive (Default): Invoked while the projectile is alive (flying).
 - Destroyed: Invoked whenever the projectile dies (despawns).
+- TimeOut: Invoked whenever the projectile dies (despawns) due to Lifetime or MaxRange.
   - These are positional triggers.
