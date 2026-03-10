@@ -43,6 +43,8 @@ Continually modifies magazine/reserve ammo counts.
 Applies a global armor reduction to shots/melees unique to each target. [Hit Triggers]
 ### [Bio Ping](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BioPing)
 Damaging an enemy applies a Bio Tracker ping.
+### [Charge Speed Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ChargeSpeedMod-%5BGun%5D)
+Applies a charge speed modifier.
 ### [Damage Over Time](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageOverTime)
 Applies a damage over time effect. [Hit Triggers]
 ### [Explosive](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Explosive)
@@ -53,6 +55,8 @@ Applies a fire rate modifier.
 Fires shots at offsets.
 ### [Foam](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Foam)
 Applies foam where bullets land. [Landed, Hit Triggers]
+### [Force Fire \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ForceFire-%5BPlayer%5D)
+Forces the weapon to fire.
 ### [Health Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthMod)
 Modifies the user's health.
 ### [Health Shot Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HealthShotMod)
