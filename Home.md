@@ -39,6 +39,8 @@ Fire rate and/or damage changes with continuous fire.
 Modifies the magazine/reserve ammo counts.
 ### [Ammo Regen \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoRegen-%5BGun%5D)
 Continually modifies magazine/reserve ammo counts.
+### [Armor Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ArmorMod)
+Applies a damage reduction modifier.
 ### [Armor Shred](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ArmorShred)
 Applies a global armor reduction to shots/melees unique to each target. [Hit Triggers]
 ### [Bio Ping](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BioPing)
