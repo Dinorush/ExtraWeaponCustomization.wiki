@@ -120,6 +120,12 @@ Causes enemies to suffer damage taken cooldowns on their abilities. This prevent
 - Type: bool
 - Default: false
 
+### HitmarkerCooldown
+
+The length of time in seconds before another hitmarker can be generated per target. Kill hitmarkers will always be shown. Ignored if 0 or less.
+- Type: float
+- Default: 0
+
 ### GlowColor
 
 The color of the glow applied to enemies afflicted with a damage over time effect.
