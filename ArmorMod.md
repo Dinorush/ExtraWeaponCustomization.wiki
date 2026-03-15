@@ -1,4 +1,4 @@
-When the trigger condition occurs, grants armor (damage reduction) for a duration. Damage taken is divided by the total armor, e.g. 2 armor = 1/2 damage, or 5 armor = 1/5 damage.
+When the trigger condition occurs, grants damage reduction (armor) for a duration. Damage taken is divided by the total armor, e.g. 2 armor = 1/2 damage, or 5 armor = 1/5 damage.
 
 # Fields
 
