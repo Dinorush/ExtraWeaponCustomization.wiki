@@ -43,9 +43,6 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - [Charge Landed](#charge--charge-landed-triggers): Triggers when a melee hits anything, applying an activation for the corresponding charge strength.
     - Inherits Charge fields. (see under Damage Type Triggers)
     - Can restrict to terrain only by using **Charge Landed Terrain**.
-  - **Hit Taken**: Triggers after the user takes damage.
-  - [Damage Taken](#damage--damage-taken-triggers): Triggers after the user takes damage, applying an activation for each damage taken.
-    - Includes Cap field. (See Damage under Damage Type Triggers)
   - [Health](#health-triggers): Triggers whenever the user's health changes, applying activations depending on the current health.
     - Has expanded fields.
   - **Crouch**: Triggers when entering crouch.
@@ -72,7 +69,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - **Hit**: Triggers after damage is dealt to a target.
   - [Miss](#miss-triggers): Triggers after failing to land hits.
     - Has different fields than other Damage Type Triggers.
-  - [Damage](#damage--damage-taken-triggers): Triggers after damage is dealt to a target, applying an activation for each damage dealt.
+  - [Damage](#damage-triggers): Triggers after damage is dealt to a target, applying an activation for each damage dealt.
     - Has expanded fields.
   - [Charge](#charge--charge-landed-triggers): Triggers after damage is dealt to a target, applying an activation for the corresponding charge strength.
     - Has expanded fields.
@@ -84,6 +81,10 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
     - Has expanded fields.
   - [Per Target](#per-target-triggers): Stores and applies triggers per target. Operates differently from other Damage Type Triggers.
     - Can use the format "Per[Activate]On[Apply]" to specify its triggers in its name (e.g. "PerHitOnKill").
+    - Has expanded fields.
+- [Player Damage Type Triggers](#player-damage-type-triggers)
+  - **Hit Taken**: Triggers after the user takes damage.
+  - [Damage Taken](#damage-taken-triggers): Triggers after the user takes damage, applying an activation for each damage taken.
     - Has expanded fields.
 
 All triggers have the "Amount" field:
@@ -343,7 +344,7 @@ The minimum number of hits required to avoid a miss.
 - Type: int
 - Default: 1
 
-## Damage & Damage Taken Triggers
+## Damage Triggers
 
 ### Cap
 
@@ -494,6 +495,33 @@ Forces the total applied amount to be Amount.
 - Type: bool
 - Default: false
 
+## Player Damage Type Triggers
+
+Triggers that may be restricted to player damage containing certain types. Types are specified in the name (anywhere). Type restrictions combine with AND conditions. Use the pipe character '|' to specify OR conditions between different type combinations. Set to Any by default. Accepted types:
+
+- Any
+- Enemy
+- Tentacle = Tongue
+- Shooter
+- Melee
+- Bleed
+- Player = Friendly
+- Bullet
+- Explo (Explosive)
+- DOT (Damage Over Time)
+- Shrapnel
+- Heal (negative HealthMod damage)
+- Syringe
+- Fall
+
+## Damage Taken Triggers
+
+### Cap
+
+The maximum amount of damage a single trigger will accept (activations are clamped to the Cap). Ignored if 0 or less.
+
+- Type: float
+- Default: 0
 
 # Trigger Coordinator
 
