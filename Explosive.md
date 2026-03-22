@@ -65,7 +65,7 @@ Ignores damage falloff (from the original hit, not explosion falloff) when calcu
 
 Damages the limb that the explosion hit. If disabled, the damage dealt is still affected by armor and weakspot multipliers.
 - Type: bool
-- Default: false
+- Default: true
 
 ### IgnoreArmor
 
