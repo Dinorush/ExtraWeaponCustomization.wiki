@@ -77,6 +77,18 @@ Determines how this effect stacks with other armor modifier effects.
 - Type: StackType
 - Default: Multiply
 
+### ApplyToTarget
+
+If triggered by hitting another player, applies the armor modifier to the player hit rather than the user.
+- Type: bool
+- Default: false 
+
+### GlobalID
+
+The global ID to store the modifier on. If not 0, all players that apply the buff share the same modifier rather than creating separate modifiers. Can be used across different properties if the fields are exactly the same (barring Trigger).
+- Type: uint | string
+- Default: 0
+
 ### Trigger
 
 The trigger for this effect.
