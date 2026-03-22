@@ -63,6 +63,12 @@ Determines how this effect stacks with other modifier effects.
 - Type: StackType
 - Default: Multiply
 
+### ApplyToTarget
+
+If triggered by hitting another player, applies the speed modifier to the player hit rather than the user.
+- Type: bool
+- Default: false 
+
 ### Trigger
 
 The trigger for this effect.
