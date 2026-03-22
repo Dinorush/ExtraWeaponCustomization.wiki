@@ -83,11 +83,11 @@ Applies a global stat modifier to shots/melees unique to each target. [Hit Trigg
 Applies a stat modifier to shots/melees unique to each target. [Hit Triggers]
 ### [Shrapnel](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Shrapnel)
 Causes bullets to fire out from where bullets land.
-### [Speed Mod \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpeedMod-%5BPlayer%5D)
+### [Speed Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpeedMod)
 Applies a modifier to the user's movement speed.
 ### [Spread Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/SpreadMod)
 Applies a spread modifier.
-### [Stamina Mod \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/StaminaMod-%5BPlayer%5D)
+### [Stamina Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/StaminaMod)
 Modifies the user's stamina.
 ### [Temp Properties](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/TempProperties)
 Temporarily adds another set of properties.
