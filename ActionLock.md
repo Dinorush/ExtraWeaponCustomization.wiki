@@ -1,0 +1,19 @@
+When triggered, prevents the player from performing certain actions for a time. Only active while the weapon is equipped.
+
+# Fields
+
+### Actions
+
+Determines which actions to lock.
+- Alt. Names: Action
+- Accepted Values:
+  - None (Default): No restrictions.
+  - Swap | Sprint: Prevents swapping weapons or sprinting.
+  - Fire | Shoot: Prevents firing the weapon. [Gun]
+  - Reload: Prevents reloading the weapon. [Gun]
+
+### Duration
+
+The length of time in seconds that the lock lasts.
+- Type: float
+- Default: 0
