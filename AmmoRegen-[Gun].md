@@ -15,6 +15,12 @@ The amount of bullets to add to reserves per second. Negative numbers take away 
 - Type: float
 - Default: 0
 
+### ChangeAmount
+
+The minimum amount of bullets accrued before they can be applied. Grants changes in multiples of this value.
+- Type: float
+- Default: 1
+
 ### OverflowToReserve
 
 Excess ammo changes in the clip overflow to reserve ammo. Applies to both negative or positive changes. Does nothing if PullFromReserve is enabled.
