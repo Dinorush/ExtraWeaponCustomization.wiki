@@ -59,7 +59,8 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
       - E.g. `KeyUpConfig2`, `KeyUpB`.
     - Held keys are also released when the weapon is holstered.
   - [Reference](#reference-triggers): Triggers when the referenced property invokes a callback event.
-    - Can use the ID of the property as the name instead (if it doesn't conflict with other trigger names).
+    - Can use the format "Reference[ID]" to specify the property's ID in the name.
+      - e.g. "ReferenceSomeProperty".
     - Has expanded fields.
   - [Mod Sync](#mod-sync-triggers): Triggers when the inner trigger occurs, applying amount equal to a referenced Mod effect.
     - Can use the format "[ID]Sync[Activate]" to specify the trigger and referenced ID in its name (e.g. "GrowthSyncKill").
