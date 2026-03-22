@@ -35,6 +35,8 @@ The following is a list of the properties. For additional documentation on these
 # Effects
 ### [Accelerate \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Accelerate-%5BGun%5D)
 Fire rate and/or damage changes with continuous fire.
+### [Action Lock](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ActionLock-%5BPlayer%5D)
+Prevents performing certain actions while active.
 ### [Ammo Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoMod)
 Modifies the magazine/reserve ammo counts.
 ### [Ammo Regen \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AmmoRegen-%5BGun%5D)
