@@ -35,7 +35,7 @@ Reduces reserve ammo by the amount changed on the clip. If the change is negativ
 
 ### UseRawAmmo
 
-Applies ammo changes as raw ammo values rather than bullets. Does not apply until the accrued amount exceeds 1 CostOfBullet.
+Applies ammo changes as raw ammo values rather than bullets.
 - Alt. Names: UseAmmo
 - Type: bool
 - Default: false
