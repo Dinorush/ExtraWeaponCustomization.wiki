@@ -16,7 +16,7 @@ Causes Activate triggers to apply as Reset triggers to Properties.
 
 ### SendToTrigger
 
-Sends applied triggers to the trigger objects of Properties instead of immediately activating the Properties. Triggers their Apply immediately if their Threshold was reached. Does not work for Reset without using ResetOnTrigger.
+Sends applied triggers to the trigger objects of Properties instead of immediately activating the Properties. Their trigger must be non-null. Activates them immediately if their Threshold was reached. Does not work for Reset without using ResetOnTrigger.
 - Alt. Names: SendTrigger
 - Type: bool
 - Default: false
