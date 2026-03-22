@@ -21,6 +21,12 @@ Cancels stamina regen when this effect is triggered, applying the `StaminaTimeBe
 - Type: bool
 - Default: false
 
+### ApplyToTarget
+
+If triggered by hitting another player, applies the stamina change to the player hit rather than the user.
+- Type: bool
+- Default: false 
+
 ### Trigger
 
 The trigger for this effect.
