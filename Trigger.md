@@ -603,6 +603,12 @@ When Threshold is reached, decrease the tracked activations by Threshold. Stored
 - Type: bool
 - Default: false
 
+### AllowOnce
+
+When activations have been Applied, prevents further activations until a Reset occurs.
+- Type: bool
+- Default: false
+
 ### ApplyDelay
 
 Delay in seconds after Apply triggers occur before the stored activations are applied. Resets will clear any applications still in the delay. If a list is provided, the stored activations are applied at every delay. *Reset cannot use the list format.
