@@ -147,9 +147,10 @@ Allows shrapnel to damage the user.
 - Type: bool
 - Default: true
 
-### DamageLocks
+### DamageObjects
 
-Allows shrapnel to damage locks.
+Allows shrapnel to damage locks and mines.
+- Alt. Names: DamageLocks
 - Type: bool
 - Default: true
 
