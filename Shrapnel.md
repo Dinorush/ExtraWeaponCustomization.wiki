@@ -29,6 +29,14 @@ The maximum angle bullets can spread. Ignored when originating from an enemy hit
 - Type: float
 - Default: 180
 
+### Offsets
+
+(x, y) offsets in degrees to fire the shrapnel at. x specifies the yaw (positive = right), y specifies the pitch (positive = up). Applies in sequence, i.e. the first offset applies to the first shrapnel, the second offset to the second shrapnel, etc. Does not apply to Search-based shrapnel.
+
+- Type: List[float] | List[List[float]]
+  - Accepts [x1, y1, x2, y2, ...] | [[x1, y1], [x2, y2], ...]
+- Default: []
+
 ### Damage
 
 The damage each bullet deals.
@@ -192,7 +200,7 @@ Determines where the effect occurs when using positional triggers. Otherwise, it
 - Accepted Values:
   - Relative: Trigger location remains relative to the object or enemy that was hit.
   - Absolute: Trigger location remains exactly where the hit occurred.
-  - User: Trigger location occurs at the user's position.
+  - User: Trigger location occurs at the user's position. If used with HitPos FireFrom, shrapnel FX originates from the weapon.
 
 ### SearchEnabled
 
