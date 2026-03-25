@@ -1,4 +1,4 @@
-Requires the trigger to be held to fire a burst. If the trigger is released, the burst is canceled early.
+Allows a burst to be canceled early by releasing the trigger, sprinting, or swapping weapons.
 
 # Fields
 
@@ -8,3 +8,10 @@ The number of shots that are forced before a burst can be canceled.
 - Alt. Names: Shots
 - Type: int
 - Default: 1
+
+### RequireHold
+
+Allows canceling the burst by releasing the trigger.
+- Alt. Names: Hold
+- Type: bool
+- Default: true
