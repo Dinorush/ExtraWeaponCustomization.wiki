@@ -1,10 +1,10 @@
-Sends Applies and Resets from this property's trigger to Reference Properties with triggers.
+Sends Applies and Resets from this property's trigger to properties with triggers.
 
 ## Fields
 
 ### Properties
 
-The Reference Properties to send Applies and Resets to. These properties must have a Trigger field themselves.
+The properties to send Applies and Resets to. These properties must have a Trigger field themselves.
 - Type: List[Property]
 - Default: []
 
