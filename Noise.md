@@ -41,12 +41,13 @@ The ID or name of the sound to play.
 - Type: uint | string
 - Default: 0
 
-### LocalSoundOnly
+### LocalSoundID
 
-Only plays the sound to the local player. Disables enemy interactions.
+The ID or name of the sound to play only to the user. If nonzero, SoundID will not play to the user.
+
 - Alt. Names: LocalSound
-- Type: bool
-- Default: false
+- Type: uint | string
+- Default: 0
 
 ### FollowUser
 
