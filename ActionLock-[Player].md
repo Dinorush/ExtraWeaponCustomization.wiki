@@ -17,3 +17,11 @@ Determines which actions to lock.
 The length of time in seconds that the lock lasts.
 - Type: float
 - Default: 0
+
+### Trigger
+
+The trigger for this effect.
+
+- Alt. Names: TriggerType
+- Type: Trigger
+- Default: Invalid
