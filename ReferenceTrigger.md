@@ -24,7 +24,6 @@ Sends applied triggers to the trigger objects of Properties instead of immediate
 ### SendReset
 
 Resets Properties whenever this property resets.
-- Alt. Names: SendReset
 - Type: bool
 - Default: true
 
