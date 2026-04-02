@@ -168,6 +168,19 @@ Time in seconds after a hit during which the projectile ignores walls. Useful wh
 - Type: float
 - Default: -1
 
+### HitDestroyDamageType
+
+Destroys the projectile when it does a hit with the specified damage type.
+- Alt. Names: DestroyDamageType
+- Default: Invalid
+- Accepted Values: [Damage Types](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#damage-type-triggers)
+
+### HitDestroyDelay
+
+Delay in seconds before the projectile is destroyed by HitDestroyDamageType.
+- Alt. Names: DestroyDelay
+- Default: 0
+
 ### RicochetCount
 
 Number of times bullets can ricochet off walls before dying.
