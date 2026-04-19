@@ -603,6 +603,12 @@ When Threshold is reached, decrease the tracked activations by Threshold. Stored
 - Type: bool
 - Default: false
 
+### ThresholdOffset
+
+Starts the Threshold with a partial amount of progress on drop.
+- Type: float
+- Default: 0
+
 ### AllowOnce
 
 When activations have been Applied, prevents further activations until a Reset occurs.
