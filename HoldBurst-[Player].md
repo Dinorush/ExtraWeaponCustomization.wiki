@@ -15,3 +15,10 @@ Allows canceling the burst by releasing the trigger.
 - Alt. Names: Hold
 - Type: bool
 - Default: true
+
+### CancelConsumeClip
+
+When the burst is canceled, moves the remaining burst rounds from the magazine to the reserves.
+- Alt. Names: CancelConsumeMag
+- Type: bool
+- Default: false
