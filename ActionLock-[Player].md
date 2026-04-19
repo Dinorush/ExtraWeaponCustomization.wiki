@@ -8,7 +8,8 @@ Determines which actions to lock.
 - Alt. Names: Action
 - Accepted Values:
   - None (Default): No restrictions.
-  - Swap | Sprint: Prevents swapping weapons or sprinting.
+  - Swap: Prevents swapping weapons or sprinting.
+  - Sprint: Prevents sprinting.
   - Fire | Shoot: Prevents firing the weapon. [Gun]
   - Reload: Prevents reloading the weapon. [Gun]
 
