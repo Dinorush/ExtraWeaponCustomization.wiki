@@ -28,6 +28,20 @@ The maximum radius from the explosion within which damage is dealt.
 - Type: float
 - Default: 0
 
+### FriendlyInnerRadius
+
+The radius from the explosion within which maximum damage is dealt to players. Must be smaller than or equal to FriendlyRadius. Uses InnerRadius if 0 or less.
+- Alt. Names: FriendlyMinRadius
+- Type: float
+- Default: 0
+
+### FriendlyRadius
+
+The maximum radius from the explosion within which damage is dealt to players. Uses Radius if 0 or less.
+- Alt. Names: FriendlyMaxRadius
+- Type: float
+- Default: 0
+
 ### Exponent
 
 The exponent used in damage calculations. Higher exponents cause damage to drop off sooner.
