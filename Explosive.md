@@ -30,7 +30,7 @@ The maximum radius from the explosion within which damage is dealt.
 
 ### FriendlyInnerRadius
 
-The radius from the explosion within which maximum damage is dealt to players. Must be smaller than or equal to FriendlyRadius. Uses InnerRadius if 0 or less.
+The radius from the explosion within which maximum damage is dealt to players. Must be smaller than or equal to FriendlyRadius. Uses InnerRadius if FriendlyRadius is 0 or less.
 - Alt. Names: FriendlyMinRadius
 - Type: float
 - Default: 0
