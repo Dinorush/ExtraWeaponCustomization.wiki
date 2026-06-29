@@ -43,7 +43,9 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
   - [Charge Landed](#charge--charge-landed-triggers): Triggers when a melee hits anything, applying an activation for the corresponding charge strength.
     - Inherits Charge fields. (see under Damage Type Triggers)
     - Can restrict to terrain only by using **Charge Landed Terrain**.
-  - [Health](#health-triggers): Triggers whenever the user's health changes, applying activations depending on the current health.
+  - [Health](#health--infection-triggers): Triggers whenever the user's health changes, applying activations depending on the current health.
+    - Has expanded fields.
+  - [Infection](#health--infection-triggers): Triggers whenever the user's health changes, applying activations depending on the current health.
     - Has expanded fields.
   - **Crouch**: Triggers when entering crouch.
   - **Crouch End | Uncrouch | Stand**: Triggers when standing/leaving crouch.
@@ -168,9 +170,11 @@ Flips the exponent curve applied to interpolation. Useful if AmountAtMin is grea
 - Type: bool
 - Default: false
 
-## Health Triggers
+## Health & Infection Triggers
 
 0 amount triggers are included if the effect with this trigger has a StackType of Override/None.
+
+Health and Infection triggers function identically, but fields with Health names are replaced with Infection and vice versa.
 
 ### AmountAtMin
 
@@ -186,17 +190,17 @@ The activation amount when at HealthMaxRel. Multiplies with Amount.
 - Type: float
 - Default: 1
 
-### HealthMinRel
+### HealthMinRel | InfectionMinRel
 
 The fraction of health at or below which AmountAtMin applies.
-- Alt. Names: HealthMin
+- Alt. Names: HealthMin | InfectionMin
 - Type: float
 - Default: 0
 
-### HealthMaxRel
+### HealthMaxRel | InfectionMaxRel
 
 The fraction of health at or above which AmountAtMax applies. Prioritized over HealthMinRel.
-- Alt. Names: HealthMax
+- Alt. Names: HealthMax | InfectionMax
 - Type: float
 - Default: 1
 
@@ -212,6 +216,12 @@ Flips the exponent curve applied to interpolation. Useful if AmountAtMin is grea
 - Alt. Names: Flip
 - Type: bool
 - Default: false
+
+### AllowBeyondBounds
+
+Allows the trigger to occur if the fraction of health is below HealthMinRel or above HealthMaxRel.
+- Type: bool
+- Default: true
 
 ## Reference Triggers
 
