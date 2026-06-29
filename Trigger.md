@@ -45,7 +45,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
     - Can restrict to terrain only by using **Charge Landed Terrain**.
   - [Health](#health--infection-triggers): Triggers whenever the user's health changes, applying activations depending on the current health.
     - Has expanded fields.
-  - [Infection](#health--infection-triggers): Triggers whenever the user's health changes, applying activations depending on the current health.
+  - [Infection](#health--infection-triggers): Triggers whenever the user's infection changes, applying activations depending on the current infection.
     - Has expanded fields.
   - **Crouch**: Triggers when entering crouch.
   - **Crouch End | Uncrouch | Stand**: Triggers when standing/leaving crouch.
