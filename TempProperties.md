@@ -29,3 +29,16 @@ Resets trigger-based effects when this one ends. Modifier effects will stop work
 
 - Type: bool
 - Default: false
+
+### Invert
+
+Applies properties passively and removes them while this effect is active, acting opposite to normal.
+- Type: bool
+- Default: false
+
+### Trigger
+
+The trigger for this effect. Automatically passes activates and resets to properties without a trigger themselves (excluding "Empty" triggers).
+- Alt. Names: TriggerType
+- Type: Trigger
+- Default: Invalid
