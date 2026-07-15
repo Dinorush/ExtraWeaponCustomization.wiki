@@ -47,7 +47,7 @@ Applies a damage reduction modifier.
 Applies a global armor reduction to shots/melees unique to each target. [Hit Triggers]
 ### [Bio Ping](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BioPing)
 Damaging an enemy applies a Bio Tracker ping.
-### [Charge Speed Mod \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ChargeSpeedMod-%5BGun%5D)
+### [Charge Speed Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ChargeSpeedMod)
 Applies a charge speed modifier.
 ### [Damage Over Time](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageOverTime)
 Applies a damage over time effect. [Hit Triggers]
