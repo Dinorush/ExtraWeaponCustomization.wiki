@@ -63,12 +63,6 @@ Determines how this effect stacks with other modifier effects.
 - Type: StackType
 - Default: Multiply
 
-### ForceUpdate
-
-Forces the weapon to update its charge timer when this effect triggers or resets. Otherwise, changes only apply the next time the weapon begins charging.
-- Type: bool
-- Default: false
-
 ### Trigger
 
 The trigger for this effect.
