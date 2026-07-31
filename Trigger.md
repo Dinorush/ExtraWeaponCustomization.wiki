@@ -15,6 +15,7 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
     - Null is preferred otherwise.
   - **Setup | Init | Drop**: Triggers when dropping into the level.
     - Can restrict to "Host" or "Client" by adding them to the name.
+    - Triggers even if the property cannot receive triggers normally.
   - **Aim | Zoom In**: Triggers when entering aim down sights.
   - **Aim End | Zoom Out**: Triggers when exiting aim down sights.
   - [Clip | Mag](#clip-triggers): Triggers whenever the weapon's magazine changes, applying activations depending on the current amount of shots in the mag.
@@ -62,6 +63,10 @@ Triggers may be expressed as a string with the name of a trigger OR as an object
     - Specify the key or config bind (1-4) at the end of the name. Config binds are preferred to allow players to adjust the keybind.
       - E.g. `KeyUpConfig2`, `KeyUpB`.
     - Held keys are also released when the weapon is holstered.
+  - **Sentry**: Triggers when the sentry is deployed.
+    - Only usable by held sentries.
+  - **SentryPickup | SentryHeld**: Triggers when the sentry is picked up.
+    - Only usable by held sentries.
   - [Reference](#reference-triggers): Triggers when the referenced property invokes a callback event.
     - Can use the format "Reference[ID]" to specify the property's ID in the name.
       - e.g. "ReferenceSomeProperty".
