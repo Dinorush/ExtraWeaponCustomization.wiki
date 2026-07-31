@@ -45,6 +45,8 @@ Continually modifies magazine/reserve ammo counts.
 Applies a damage reduction modifier.
 ### [Armor Shred](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ArmorShred)
 Applies a global armor reduction to shots/melees unique to each target. [Hit Triggers]
+### [Auto Pickup \[Sentry\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/AutoPickup-%5BSentry%5D)
+Picks up the sentry.
 ### [Bio Ping](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/BioPing)
 Damaging an enemy applies a Bio Tracker ping.
 ### [Charge Speed Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ChargeSpeedMod)
@@ -113,6 +115,8 @@ Applies a multiplier to backstab damage.
 Modifies the exponent applied to melee charge attacks.
 ### [Data Swap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DataSwap-%5BGun%5D)
 Toggles archetype and audio on a trigger.
+### [EMP Immunity](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EMPImmunity)
+Makes the gear immune to ExtraEnemyCustomization EMP effects.
 ### [Enforce Fire Rate \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BPlayer%5D)
 Fires more bullets per frame to match the exact fire rate.
 ### [Hitmarker Cooldown \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/HitmarkerCooldown-%5BPlayer%5D)
