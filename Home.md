@@ -17,7 +17,6 @@ If no custom files exist, EWC will generate a template file in your datablock pa
     - `ArchetypeID` [int]: ID of the Archetype datablock to modify.
     - `Name` [string]: Solely exists to help organize the file. Has no other use.
     - `DebuffIDs` [int | string | List]: Debuff IDs that apply to this weapon. Always includes 0 (the default).
-    - `IgnoreHeldSentry` [bool]: Does not apply properties to the sentry while it is on the player.
     - `Properties` [List[Object]]: A list of property objects.
       - [Object]
         - `Name` [string]: Name of the property to add.
@@ -25,6 +24,7 @@ If no custom files exist, EWC will generate a template file in your datablock pa
         - Additional fields may be modified, depending on the property.
       - OR [int | string]
         - Implicitly creates a Reference Property with the given ID.
+    - `HeldSentryProperties` [List[Object]]: Identical to `Properties`, but only applies on sentries currently in the player's inventory.
 
 Although the template and this wiki use the original names of properties and their fields, they are space- and case-insensitive (excluding IDs).
 
