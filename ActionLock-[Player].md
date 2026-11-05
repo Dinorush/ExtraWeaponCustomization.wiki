@@ -12,6 +12,7 @@ Determines which actions to lock.
   - Sprint: Prevents sprinting.
   - Fire | Shoot: Prevents firing the weapon. [Gun]
   - Reload: Prevents reloading the weapon. [Gun]
+  - Aim: Prevents aiming the weapon. [Gun]
 
 ### Duration
 
