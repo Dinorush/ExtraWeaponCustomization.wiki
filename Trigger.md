@@ -55,12 +55,12 @@ When triggered by a sub-trigger, applies an amount equal to the number of stacks
 <br>
 
 **Start Firing [Gun]**\
-Triggers when the user starts firing, before the first shot fires. [Gun]
+Triggers when the user starts firing, before the first shot fires.
 - On burst guns, triggers at the start of a burst.
 - On semi-auto guns, triggers before each shot.
 
 **End Firing | Stop Firing [Gun]**\
-Triggers when the user stops firing, after the last shot fires. [Gun]
+Triggers when the user stops firing, after the last shot fires.
 - On burst guns, triggers at the end of a burst.
 - On semi-auto guns, triggers after each shot.
 
