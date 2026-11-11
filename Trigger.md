@@ -674,7 +674,6 @@ The maximum amount of damage a single trigger will accept (activations are clamp
 - Type: float
 - Default: 0
 </details>
-<br>
 
 # Trigger Coordinator
 
