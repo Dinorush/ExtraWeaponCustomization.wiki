@@ -235,8 +235,7 @@ Triggers when landing.
 
 All triggers have the "Amount" field:
 
-#### Amount
-
+**Amount**\
 The amount of activations to apply when triggered.
 - Alt. Names: TriggerAmount
 - Type: float
@@ -258,52 +257,44 @@ List of triggers that are applicable for Effects that require hitting a living t
 
 0 amount triggers are included if the effect with this trigger has a StackType of Override/None.
 
-#### AmountAtMin
-
+**AmountAtMin**\
 The activation amount when at ClipMin. Multiplies with Amount.
 - Alt. Names: TriggerAmountAtMin
 - Type: float
 - Default: 1
 
-#### AmountAtMax
-
+**AmountAtMax**\
 The activation amount when at ClipMax. Multiplies with Amount.
 - Alt. Names: TriggerAmountAtMax
 - Type: float
 - Default: 1
 
-#### ClipMin
-
+**ClipMin**\
 The number of shots in the magazine at which AmountAtMin applies.
 - Type: int
 - Default: 0
 
-#### ClipMax
-
+**ClipMax**\
 The number of shots in the magazine at which AmountAtMax applies. Prioritized over ClipMin.
 - Type: int
 - Default: 1
 
-#### ClipMinRel
-
+**ClipMinRel**\
 Overrides ClipMin if at least 0. The fraction of ammo in the magazine at which AmountAtMin applies. 
 - Type: float
 - Default: -1
 
-#### ClipMaxRel
-
+**ClipMaxRel**\
 Overrides ClipMax if at least 0. The fraction of ammo in the magazine at which AmountAtMax applies. Prioritized over ClipMinRel.
 - Type: float
 - Default: -1
 
-#### Exponent
-
+**Exponent**\
 The exponent used when interpolating the amount from AmountAtMin to AmountAtMax.
 - Type: float
 - Default: 1
 
-#### FlipExponent
-
+**FlipExponent**\
 Flips the exponent curve applied to interpolation. Useful if AmountAtMin is greater than AmountAtMax. Specifically, this changes the value used in interpolation from `(Clip - ClipMin)^Exponent` to `(ClipMax - Clip)^Exponent`.
 - Alt. Names: Flip
 - Type: bool
@@ -315,49 +306,42 @@ Flips the exponent curve applied to interpolation. Useful if AmountAtMin is grea
 
 Health and Infection triggers function identically, but fields with Health names are replaced with Infection and vice versa.
 
-#### AmountAtMin
-
+**AmountAtMin**\
 The activation amount when at HealthMinRel. Multiplies with Amount.
 - Alt. Names: TriggerAmountAtMin
 - Type: float
 - Default: 1
 
-#### AmountAtMax
-
+**AmountAtMax**\
 The activation amount when at HealthMaxRel. Multiplies with Amount.
 - Alt. Names: TriggerAmountAtMax
 - Type: float
 - Default: 1
 
-#### HealthMinRel | InfectionMinRel
-
+**HealthMinRel | InfectionMinRel**\
 The fraction of health at or below which AmountAtMin applies.
 - Alt. Names: HealthMin | InfectionMin
 - Type: float
 - Default: 0
 
-#### HealthMaxRel | InfectionMaxRel
-
+**HealthMaxRel | InfectionMaxRel**\
 The fraction of health at or above which AmountAtMax applies. Prioritized over HealthMinRel.
 - Alt. Names: HealthMax | InfectionMax
 - Type: float
 - Default: 1
 
-#### Exponent
-
+**Exponent**\
 The exponent used when interpolating the amount from AmountAtMin to AmountAtMax.
 - Type: float
 - Default: 1
 
-#### FlipExponent
-
+**FlipExponent**\
 Flips the exponent curve applied to interpolation. Useful if AmountAtMin is greater than AmountAtMax. Specifically, this changes the value used in interpolation from `(Health - HealthMin)^Exponent` to `(HealthMax - Health)^Exponent`.
 - Alt. Names: Flip
 - Type: bool
 - Default: false
 
-#### AllowBeyondBounds
-
+**AllowBeyondBounds**\
 Allows the trigger to occur if the fraction of health is below HealthMinRel or above HealthMaxRel.
 - Type: bool
 - Default: true
@@ -366,14 +350,12 @@ Allows the trigger to occur if the fraction of health is below HealthMinRel or a
 
 Not to be confused with the property. Triggers when the referenced property invokes a callback event. Check a particular property's wiki page to see if it has any. Can use the format "Reference[ID]" to specify the property's ID in the name, or set it using the ID field.
 
-#### ID
-
+**ID**\
 The unique ID to reference.
 - Type: int | string
 - Default: 0
 
-#### Callback
-
+**Callback**\
 The callback event to trigger from. Uses the property's default callback if unspecified.
 - Type: string
 - Default: ""
@@ -382,40 +364,34 @@ The callback event to trigger from. Uses the property's default callback if unsp
 
 Triggers when the inner trigger occurs, applying an amount equal to the stored stacks on the referenced Mod. To define triggers in the object format, use the name "Mod Sync". To define triggers in the name format, use "[ID] Sync [Apply]", such as "Growth Sync Kill".
 
-#### Activate
-
+**Activate**\
 The inner trigger that causes this trigger to occur. If the synced Mod requires a target, e.g. "ShotModPerTarget", this trigger must be a [Hit Trigger](#hit-triggers) or Kill.
 - Alt. Names: Trigger
 - Type: Trigger
 
-#### ID
-
+**ID**\
 The unique ID to reference. Must reference a valid Mod.
 - Alt. Names: ReferenceID
 - Type: int | string
   - Valid Mods: Armor Shred, Fire Rate Mod, Recoil Mod, Reload Mod, Shot Mod, Shot Mod Debuff, Shot Mod Per Target, Speed Mod, Spread Mod
 - Default: 0
 
-#### Cap
-
+**Cap**\
 The maximum amount of activations to apply. Ignored if 0 or less.
 - Type: float
 - Default: 0
 
-#### Threshold
-
+**Threshold**\
 The minimum amount of activations required to apply them.
 - Type: float
 - Default: 0
 
-#### ApplyAboveThreshold
-
+**ApplyAboveThreshold**\
 Reduces the applied amount by Threshold.
 - Type: bool
 - Default: false
 
-#### OverrideAmount
-
+**OverrideAmount**\
 Forces the total applied amount to be Amount.
 - Alt. Names: ApplyOverrideAmount, ApplyAmount
 - Type: bool
@@ -445,41 +421,35 @@ Triggers that may be restricted to damage containing certain types. Types are sp
 
 Players and locks always use Body, Flesh, Unfoamed, and Unstaggered types.
 
-#### MinBackstabRequired
-
+**MinBackstabRequired**\
 The minimum backstab bonus needed for the trigger to register a hit.
 - Alt. Names: MinBackstab
 - Type: float
 - Default: 0
 
-#### MaxBackstabRequired
-
+**MaxBackstabRequired**\
 The maximum backstab bonus allowed for the trigger to register a hit.
 - Alt. Names: MaxBackstab
 - Type: float
 - Default: 1
 
-#### UniqueThreshold
-
+**UniqueThreshold**\
 The number of activations the trigger must accrue on at least one unique target before it allows an activation to apply. *Does not apply to Kill.
 - Type: float
 - Default: 0
 
-#### UniqueCap
-
+**UniqueCap**\
 The maximum number of activations the trigger can accrue on a unique target before it no longer allows an activation to apply. Ignored if 0 or less. *Does not apply to Kill.
 - Type: float
 - Default: 0
 
-#### UniqueConsumeOnTrigger
-
+**UniqueConsumeOnTrigger**\
 When a trigger occurs, decrease the accrued activations per target by UniqueThreshold.
 - Alt. Names: UniqueDecreaseOnTrigger
 - Type: bool
 - Default: true
 
-#### MaxPerShot
-
+**MaxPerShot**\
 The maximum number of hits from a single bullet/melee/explosion/DOT that will activate the trigger. UniqueThreshold will stop counting once this limit is reached. Ignored if 0.
 - Type: int
 - Default: 0
@@ -488,30 +458,26 @@ The maximum number of hits from a single bullet/melee/explosion/DOT that will ac
 
 Triggers after failing to land hits. Damage types specify the type of hit needed to avoid a miss. If a Bullet or Explosive damage type is used, it only checks attacks from that source. Projectiles check for a miss when they disappear.
 
-#### RequiredHits
-
+**RequiredHits**\
 The minimum number of hits required to avoid a miss.
 - Type: int
 - Default: 1
 
 ## Damage Triggers
 
-#### Cap
-
+**Cap**\
 The maximum amount of damage a single trigger will accept (activations are clamped to the Cap). Ignored if 0 or less.
 
 - Type: float
 - Default: 0
 
-#### ClampToHealth
-
+**ClampToHealth**\
 Clamps damage to the max health of the target.
 - Alt. Names: Clamp
 - Type: bool
 - Default: true
 
-#### IgnoreInnateMod
-
+**IgnoreInnateMod**\
 Ignores modifiers applied to damage by boosters and GtfXP (damage triggers only).
 - Alt. Names: IgnoreInnateMods, IgnoreXpMods, IgnoreXpMod
 - Type: bool
@@ -519,33 +485,28 @@ Ignores modifiers applied to damage by boosters and GtfXP (damage triggers only)
 
 ## Charge & Charge Landed Triggers
 
-#### Min
-
+**Min**\
 The modifier applied to amount when at MinRequired charge.
 - Type: float
 - Default: 0
 
-#### Max
-
+**Max**\
 The modifier applied to amount when at MaxRequired charge.
 - Type: float
 - Default: 1
 
-#### Exponent
-
+**Exponent**\
 The exponent used in calculations between MinRequired and MaxRequired charge.
 - Type: float
 - Default: 3
 
-#### MinRequired
-
+**MinRequired**\
 The minimum amount of charge that will apply an activation.
 - Alt. Names: MinReq
 - Type: float
 - Default: 0
 
-#### MaxRequired
-
+**MaxRequired**\
 The maximum amount of charge that will apply an activation.
 - Alt. Names: MaxReq
 - Type: float
@@ -553,22 +514,19 @@ The maximum amount of charge that will apply an activation.
 
 ## Stagger Triggers
 
-#### MaxDelay
-
+**MaxDelay**\
 The maximum allowed delay in seconds between hitting the enemy and it staggering.
 - Alt. Names: Delay
 - Type: float
 - Default: 0.5
 
-#### RequireLastHit
-
+**RequireLastHit**\
 Requires the parent weapon to have your last hit on the target.
 - Alt. Names: LastHit
 - Type: bool
 - Default: true
 
-#### IncludeLimbBreak
-
+**IncludeLimbBreak**\
 Includes limb breaks as a stagger.
 - Alt. Names: LimbBreak
 - Type: bool
@@ -576,15 +534,13 @@ Includes limb breaks as a stagger.
 
 ## Kill Triggers
 
-#### MaxDelay
-
+**MaxDelay**\
 The maximum allowed delay in seconds between hitting the enemy and it dying.
 - Alt. Names: Delay
 - Type: float
 - Default: 0.5
 
-#### RequireLastHit
-
+**RequireLastHit**\
 Requires the parent weapon to have your last hit on the target.
 - Alt. Names: LastHit
 - Type: bool
@@ -594,52 +550,44 @@ Requires the parent weapon to have your last hit on the target.
 
 Unlike other triggers, holds two triggers - one to store activations per target and another to determine when to apply to that target. Stored activations are applied as a single batch: `Amount * stored activations`. To define triggers in the object format, use the name "Per Target". To define triggers in the name format, use "Per [Activate] On [Apply]", such as "Per Hit On Kill".
 
-#### Activate
-
+**Activate**\
 The trigger that stores effect activations.
 - Alt. Names: Store
 - Type: Trigger
 - Valid Triggers: [Hit Triggers](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#hit-triggers)
 
-#### Apply
-
+**Apply**\
 The trigger that applies stored effect activations.
 - Type: Trigger
 - Valid Triggers: [Hit Triggers](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#hit-triggers), Kill
 
-#### Cancel
-
+**Cancel**\
 The trigger that resets stored effect activations.
 - Alt. Names: Reset
 - Type: Trigger
 - Valid Triggers: [Hit Triggers](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Trigger#hit-triggers)
 
-#### Cap
-
+**Cap**\
 The maximum Amount that can be applied at once. Ignored if 0.
 - Type: float
 - Default: 0
 
-#### Threshold
-
+**Threshold**\
 The minimum Amount that must be accrued before it can be applied.
 - Type: float
 - Default: 0
 
-#### ActivateScaleWithFalloff
-
+**ActivateScaleWithFalloff**\
 Scales stored activation amounts by the falloff of the hit.
 - Type: bool
 - Default: false
 
-#### ApplyAboveThreshold
-
+**ApplyAboveThreshold**\
 Reduces stored amount by Threshold when applied.
 - Type: bool
 - Default: false
 
-#### OverrideAmount
-
+**OverrideAmount**\
 Forces the total applied amount to be Amount.
 - Alt. Names: ApplyOverrideAmount, ApplyAmount
 - Type: bool
@@ -666,8 +614,7 @@ Triggers that may be restricted to player damage containing certain types. Types
 
 ## Damage Taken Triggers
 
-#### Cap
-
+**Cap**\
 The maximum amount of damage a single trigger will accept (activations are clamped to the Cap). Ignored if 0 or less.
 
 - Type: float
@@ -681,14 +628,12 @@ The Trigger Coordinator object allows for greater customization beyond a single 
 
 The separate categories triggers can be used in. Each inherits the common Trigger Holder fields (see below).
 
-#### Activate
-
+**Activate**\
 The trigger(s) that store and apply effect activations. Must have at least one trigger.
 - Alt. Names: Triggers, Trigger
 - Type: List[Trigger] | Trigger
 
-#### Reset
-
+**Reset**\
 The trigger(s) that reset the effect and clears stored activations.
 - Type: List[Trigger] | Trigger
 
@@ -696,89 +641,75 @@ The trigger(s) that reset the effect and clears stored activations.
 
 The fields for any given Holder category (Activate, Reset). Specify a category by prefixing it on the field name, e.g. ResetChance. Fields without a prefix default to Activate.
 
-#### Apply
-
+**Apply**\
 The trigger(s) that apply stored effect activations. If empty, the activations apply immediately.
 - Type: List[Trigger] | Trigger
 
-#### Cancel
-
+**Cancel**\
 The trigger(s) that reset stored effect activations.
 - Type: List[Trigger] | Trigger
 
-#### Chance
-
+**Chance**\
 The chance for triggers to occur. Does not cause a Cooldown if the chance failed.
 
 - Type: float
 - Default: 1
 
-#### Cap
-
+**Cap**\
 The maximum number of stored triggers. Any activations past the cap are ignored. Ignored if 0.
 
 - Type: float
 - Default: 0
 
-#### Threshold
-
+**Threshold**\
 The minimum number of stored triggers that must be accrued before they can be applied.
 
 - Type: float
 - Default: 0
 
-#### Cooldown
-
+**Cooldown**\
 After an Activate trigger occurs, the length of time in seconds before any activations can occur again.
 
 - Type: float
 - Default: 0
 
-#### CooldownThreshold
-
+**CooldownThreshold**\
 The number of stored triggers that must be accrued before Cooldown applies.
 - Type: float
 - Default: 0
 
-#### ResetDelay
-
+**ResetDelay**\
 Delay in seconds after the last activation before stored triggers are cleared and triggers are reset. Ignored if 0. *Activate must specify ActivateResetDelay for this field.
 - Type: float
 - Default: 0
 
-#### ConsumeThreshold
-
+**ConsumeThreshold**\
 When Threshold is reached, decrease the tracked activations by Threshold. Stored activations are not affected.
 - Type: bool
 - Default: false
 
-#### ThresholdOffset
-
+**ThresholdOffset**\
 Starts the Threshold with a partial amount of progress on drop.
 - Type: float
 - Default: 0
 
-#### AllowOnce
-
+**AllowOnce**\
 When activations have been Applied, prevents further activations until a Reset occurs.
 - Type: bool
 - Default: false
 
-#### ApplyDelay
-
+**ApplyDelay**\
 Delay in seconds after Apply triggers occur before the stored activations are applied. Resets will clear any applications still in the delay. If a list is provided, the stored activations are applied at every delay. *Reset cannot use the list format.
 - Alt. Names: Delay
 - Type: float | List[float]
 - Default: 0
 
-#### CancelReduceAmount
-
+**CancelReduceAmount**\
 When a Cancel occurs, reduces stored and tracked activations by the specified amount, removing the most recent first. If 0, clears all activations.
 - Type: float
 - Default: 0
 
-#### CancelApplyDelay
-
+**CancelApplyDelay**\
 When a Cancel occurs, clears any delayed applications.
 - Alt. Names: CancelDelay
 - Type: bool
@@ -788,33 +719,28 @@ When a Cancel occurs, clears any delayed applications.
 
 Additional fields stored exclusively on the Trigger Coordinator.
 
-#### CooldownOnApply
-
+**CooldownOnApply**\
 After an Apply trigger occurs, the Cooldown applied to Activate.
 - Type: float
 - Default: 0
 
-#### CooldownOnApplyThreshold
-
+**CooldownOnApplyThreshold**\
 The number of Apply triggers that must occur before CooldownOnApply applies. Unlike other thresholds, is not dependent on total stored triggers and only increments by 1 with every application.
 - Type: int
 - Default: 1
 
-#### ApplyAboveThreshold
-
+**ApplyAboveThreshold**\
 Only applies the stored activations that were stored when or after Threshold was reached. The most recent triggers are prioritized.
 - Type: bool
 - Default: false
 
-#### ApplyOverrideAmount
-
+**ApplyOverrideAmount**\
 Forces the total applied amount to match this value. Ignored if 0 or less. Uses most recently stored activations until the override amount is reached; underflow or overflow are fixed by modifying the oldest trigger.
 - Alt. Names: ApplyAmount
 - Type: float
 - Default: 0
 
-#### ResetPreviousOnly
-
+**ResetPreviousOnly**\
 Reset triggers only reset previous activations, allowing newly accumulated triggers to apply. Accumulated triggers are cleared if they fail to apply.
 
 - Alt. Names: ResetPrevious
