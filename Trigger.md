@@ -257,6 +257,10 @@ List of triggers that are applicable for Effects that require hitting a living t
 
 0 amount triggers are included if the effect with this trigger has a StackType of Override/None.
 
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
+
 **AmountAtMin**\
 The activation amount when at ClipMin. Multiplies with Amount.
 - Alt. Names: TriggerAmountAtMin
@@ -299,12 +303,17 @@ Flips the exponent curve applied to interpolation. Useful if AmountAtMin is grea
 - Alt. Names: Flip
 - Type: bool
 - Default: false
+</details>
 
 ## Health & Infection Triggers
 
 0 amount triggers are included if the effect with this trigger has a StackType of Override/None.
 
 Health and Infection triggers function identically, but fields with Health names are replaced with Infection and vice versa.
+
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
 
 **AmountAtMin**\
 The activation amount when at HealthMinRel. Multiplies with Amount.
@@ -345,10 +354,15 @@ Flips the exponent curve applied to interpolation. Useful if AmountAtMin is grea
 Allows the trigger to occur if the fraction of health is below HealthMinRel or above HealthMaxRel.
 - Type: bool
 - Default: true
+</details>
 
 ## Reference Triggers
 
 Not to be confused with the property. Triggers when the referenced property invokes a callback event. Check a particular property's wiki page to see if it has any. Can use the format "Reference[ID]" to specify the property's ID in the name, or set it using the ID field.
+
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
 
 **ID**\
 The unique ID to reference.
@@ -359,10 +373,15 @@ The unique ID to reference.
 The callback event to trigger from. Uses the property's default callback if unspecified.
 - Type: string
 - Default: ""
+</details>
 
 ## Mod Sync Triggers
 
 Triggers when the inner trigger occurs, applying an amount equal to the stored stacks on the referenced Mod. To define triggers in the object format, use the name "Mod Sync". To define triggers in the name format, use "[ID] Sync [Apply]", such as "Growth Sync Kill".
+
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
 
 **Activate**\
 The inner trigger that causes this trigger to occur. If the synced Mod requires a target, e.g. "ShotModPerTarget", this trigger must be a [Hit Trigger](#hit-triggers) or Kill.
@@ -396,6 +415,7 @@ Forces the total applied amount to be Amount.
 - Alt. Names: ApplyOverrideAmount, ApplyAmount
 - Type: bool
 - Default: false
+</details>
 
 ## Damage Type Triggers
 
@@ -420,6 +440,10 @@ Triggers that may be restricted to damage containing certain types. Types are sp
 - Lock
 
 Players and locks always use Body, Flesh, Unfoamed, and Unstaggered types.
+
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
 
 **MinBackstabRequired**\
 The minimum backstab bonus needed for the trigger to register a hit.
@@ -453,17 +477,27 @@ When a trigger occurs, decrease the accrued activations per target by UniqueThre
 The maximum number of hits from a single bullet/melee/explosion/DOT that will activate the trigger. UniqueThreshold will stop counting once this limit is reached. Ignored if 0.
 - Type: int
 - Default: 0
+</details>
 
 ## Miss Triggers
 
 Triggers after failing to land hits. Damage types specify the type of hit needed to avoid a miss. If a Bullet or Explosive damage type is used, it only checks attacks from that source. Projectiles check for a miss when they disappear.
 
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
+
 **RequiredHits**\
 The minimum number of hits required to avoid a miss.
 - Type: int
 - Default: 1
+</details>
 
 ## Damage Triggers
+
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
 
 **Cap**\
 The maximum amount of damage a single trigger will accept (activations are clamped to the Cap). Ignored if 0 or less.
@@ -482,8 +516,13 @@ Ignores modifiers applied to damage by boosters and GtfXP (damage triggers only)
 - Alt. Names: IgnoreInnateMods, IgnoreXpMods, IgnoreXpMod
 - Type: bool
 - Default: false
+</details>
 
 ## Charge & Charge Landed Triggers
+
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
 
 **Min**\
 The modifier applied to amount when at MinRequired charge.
@@ -511,8 +550,13 @@ The maximum amount of charge that will apply an activation.
 - Alt. Names: MaxReq
 - Type: float
 - Default: 1
+</details>
 
 ## Stagger Triggers
+
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
 
 **MaxDelay**\
 The maximum allowed delay in seconds between hitting the enemy and it staggering.
@@ -545,10 +589,15 @@ Requires the parent weapon to have your last hit on the target.
 - Alt. Names: LastHit
 - Type: bool
 - Default: true
+</details>
 
 ## Per Target Triggers
 
 Unlike other triggers, holds two triggers - one to store activations per target and another to determine when to apply to that target. Stored activations are applied as a single batch: `Amount * stored activations`. To define triggers in the object format, use the name "Per Target". To define triggers in the name format, use "Per [Activate] On [Apply]", such as "Per Hit On Kill".
+
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
 
 **Activate**\
 The trigger that stores effect activations.
@@ -592,6 +641,7 @@ Forces the total applied amount to be Amount.
 - Alt. Names: ApplyOverrideAmount, ApplyAmount
 - Type: bool
 - Default: false
+</details>
 
 ## Player Damage Type Triggers
 
@@ -614,11 +664,17 @@ Triggers that may be restricted to player damage containing certain types. Types
 
 ## Damage Taken Triggers
 
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
+
 **Cap**\
 The maximum amount of damage a single trigger will accept (activations are clamped to the Cap). Ignored if 0 or less.
 
 - Type: float
 - Default: 0
+</details>
+<br>
 
 # Trigger Coordinator
 
@@ -628,6 +684,10 @@ The Trigger Coordinator object allows for greater customization beyond a single 
 
 The separate categories triggers can be used in. Each inherits the common Trigger Holder fields (see below).
 
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
+
 **Activate**\
 The trigger(s) that store and apply effect activations. Must have at least one trigger.
 - Alt. Names: Triggers, Trigger
@@ -636,10 +696,15 @@ The trigger(s) that store and apply effect activations. Must have at least one t
 **Reset**\
 The trigger(s) that reset the effect and clears stored activations.
 - Type: List[Trigger] | Trigger
+</details>
 
 ## Trigger Holder Fields
 
 The fields for any given Holder category (Activate, Reset). Specify a category by prefixing it on the field name, e.g. ResetChance. Fields without a prefix default to Activate.
+
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
 
 **Apply**\
 The trigger(s) that apply stored effect activations. If empty, the activations apply immediately.
@@ -714,10 +779,15 @@ When a Cancel occurs, clears any delayed applications.
 - Alt. Names: CancelDelay
 - Type: bool
 - Default: false
+</details>
 
 ## Trigger Coordinator Fields
 
 Additional fields stored exclusively on the Trigger Coordinator.
+
+<details>
+  <summary><b>Fields (expand)</b></summary>
+<br>
 
 **CooldownOnApply**\
 After an Apply trigger occurs, the Cooldown applied to Activate.
@@ -746,3 +816,4 @@ Reset triggers only reset previous activations, allowing newly accumulated trigg
 - Alt. Names: ResetPrevious
 - Type: bool
 - Default: false
+</details>
