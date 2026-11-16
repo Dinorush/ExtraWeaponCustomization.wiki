@@ -130,7 +130,7 @@ Prioritizes the user's aim if they are looking directly at the locked enemy.
 
 ### HomingOnly
 
-Disables automatic aim. Should be used in tandem with the ["AutoAim" SearchInitialMode](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Projectile-%5BGun%5D#searchinitialmode) property on Projectile's homing settings.
+Disables automatic aim. Should be used in tandem with the ["AutoAim" SearchInitialMode](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Projectile#searchinitialmode) property on Projectile's homing settings.
 - Type: bool
 - Default: false
 
