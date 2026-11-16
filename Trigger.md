@@ -200,11 +200,21 @@ Triggers when the sentry is picked up.
 
 **Health**\
 Triggers whenever the user's health changes, applying activations depending on the current health.
-- [Has expanded fields.](#health--infection-triggers)
+- [Has expanded fields.](#health--infection--stamina-triggers)
+
+**Stamina**\
+Triggers whenever the user's infection changes, applying activations depending on the current infection.
+- [Has expanded fields.](#health--infection--stamina-triggers)
 
 **Infection**\
-Triggers whenever the user's infection changes, applying activations depending on the current infection.
-- [Has expanded fields.](#health--infection-triggers)
+Triggers whenever the user's stamina changes, applying activations depending on the current stamina.
+- [Has expanded fields.](#health--infection--stamina-triggers)
+
+**In Combat**\
+Triggers whenever the user enters combat, when an alarm starts or an enemy is awake.
+
+**Out of Combat**\
+Triggers whenever the user leaves combat, when no alarms are active and no enemies are awake.
 </details>
 <br>
 
@@ -305,37 +315,37 @@ Flips the exponent curve applied to interpolation. Useful if AmountAtMin is grea
 - Default: false
 </details>
 
-## Health & Infection Triggers
+## Health & Infection & Stamina Triggers
 
 0 amount triggers are included if the effect with this trigger has a StackType of Override/None.
 
-Health and Infection triggers function identically, but fields with Health names are replaced with Infection and vice versa.
+Each trigger functions identically, but uses the corresponding name for MinRel/MaxRel fields.
 
 <details>
   <summary><b>Fields (expand)</b></summary>
 <br>
 
 **AmountAtMin**\
-The activation amount when at HealthMinRel. Multiplies with Amount.
+The activation amount when at MinRel. Multiplies with Amount.
 - Alt. Names: TriggerAmountAtMin
 - Type: float
 - Default: 1
 
 **AmountAtMax**\
-The activation amount when at HealthMaxRel. Multiplies with Amount.
+The activation amount when at MaxRel. Multiplies with Amount.
 - Alt. Names: TriggerAmountAtMax
 - Type: float
 - Default: 1
 
-**HealthMinRel | InfectionMinRel**\
+**HealthMinRel | InfectionMinRel | StaminaMinRel**\
 The fraction of health at or below which AmountAtMin applies.
-- Alt. Names: HealthMin | InfectionMin
+- Alt. Names: HealthMin | InfectionMin | StaminaMax
 - Type: float
 - Default: 0
 
-**HealthMaxRel | InfectionMaxRel**\
+**HealthMaxRel | InfectionMaxRel | StaminaMaxRel**\
 The fraction of health at or above which AmountAtMax applies. Prioritized over HealthMinRel.
-- Alt. Names: HealthMax | InfectionMax
+- Alt. Names: HealthMax | InfectionMax | StaminaMax
 - Type: float
 - Default: 1
 
@@ -345,13 +355,13 @@ The exponent used when interpolating the amount from AmountAtMin to AmountAtMax.
 - Default: 1
 
 **FlipExponent**\
-Flips the exponent curve applied to interpolation. Useful if AmountAtMin is greater than AmountAtMax. Specifically, this changes the value used in interpolation from `(Health - HealthMin)^Exponent` to `(HealthMax - Health)^Exponent`.
+Flips the exponent curve applied to interpolation. Useful if AmountAtMin is greater than AmountAtMax. Specifically, this changes the value used in interpolation from `(Value - MinRel)^Exponent` to `(MaxRel - Value)^Exponent`.
 - Alt. Names: Flip
 - Type: bool
 - Default: false
 
 **AllowBeyondBounds**\
-Allows the trigger to occur if the fraction of health is below HealthMinRel or above HealthMaxRel.
+Allows the trigger to occur if the current value is below MinRel or above MaxRel.
 - Type: bool
 - Default: true
 </details>
