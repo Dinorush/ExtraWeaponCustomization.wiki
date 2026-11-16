@@ -211,10 +211,10 @@ Triggers whenever the user's stamina changes, applying activations depending on 
 - [Has expanded fields.](#health--infection--stamina-triggers)
 
 **In Combat**\
-Triggers whenever the user enters combat, when an alarm starts or an enemy is awake.
+Triggers whenever the user enters combat.
 
 **Out of Combat**\
-Triggers whenever the user leaves combat, when no alarms are active and no enemies are awake.
+Triggers whenever the user leaves combat.
 </details>
 <br>
 
