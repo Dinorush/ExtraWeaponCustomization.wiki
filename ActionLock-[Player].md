@@ -4,7 +4,7 @@ When triggered, prevents the player from performing certain actions for a time. 
 
 ### Actions
 
-Determines which actions to lock.
+Determines which actions to lock. Multiple actions can be locked in the same string.
 - Alt. Names: Action
 - Accepted Values:
   - None (Default): No restrictions.
