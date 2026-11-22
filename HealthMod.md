@@ -21,6 +21,12 @@ Cancels health regen when this effect is triggered, applying the `healthRegenSta
 - Type: bool
 - Default: false
 
+### StopBleed
+
+Stops active ExtraEnemyCustomization bleeds when triggered.
+- Type: bool
+- Default: false
+
 ### ApplyToTarget
 
 If triggered by hitting another player, applies the health change to the player hit rather than the user.
