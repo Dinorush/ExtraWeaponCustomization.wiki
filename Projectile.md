@@ -353,7 +353,7 @@ The exponent used when interpolating the modifier.
 Specifies the stat to modify.
 - Alt. Names: Stat
 - Default: Damage
-- Accepted Values: Damage, Precision | Prec, Stagger
+- Accepted Values: Damage, Precision | Prec, Stagger, Backstab
 
 ### Delay
 
