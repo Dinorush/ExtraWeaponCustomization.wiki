@@ -1,4 +1,4 @@
-When the trigger condition occurs, temporarily swaps the gun archetype and audio. If removed by TempProperties, DataSwap stops applying. If multiple Data Swaps are active, the last activated one of the highest priority is chosen.
+When the trigger condition occurs, temporarily swaps the gun archetype and audio. If removed by TempProperties, DataSwap stops applying. If multiple Data Swaps are active, the last one activated of the highest priority is chosen.
 
 # Fields
 
