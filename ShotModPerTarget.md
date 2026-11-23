@@ -13,7 +13,7 @@ The shot modifier to apply. The exact calculation depends on StackType.
 Specifies the stat of the shot to modify.
 - Alt. Names: ModStatType, ModStat, Stat
 - Default: Damage
-- Accepted Values: Damage, Precision | Prec, Stagger
+- Accepted Values: Damage, Precision | Prec, Stagger, Backstab
 
 ### DamageType
 
