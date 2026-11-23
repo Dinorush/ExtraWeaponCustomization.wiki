@@ -18,6 +18,13 @@ The WeaponAudio ID to swap to. Ignored if 0.
 - Type: int
 - Default: 0
 
+### Priority
+
+When multiple Data Swaps are active simultaneously, the highest priority is used. If multiple have the same priority, the last activated Data Swap is used.
+
+- Type: int
+- Default: 0
+
 ### Duration
 
 The length of time in seconds that this swap lasts.
