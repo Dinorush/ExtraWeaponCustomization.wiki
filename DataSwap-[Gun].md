@@ -20,7 +20,7 @@ The WeaponAudio ID to swap to. Ignored if 0.
 
 ### Priority
 
-When multiple Data Swaps are active simultaneously, the highest priority is used. If multiple have the same priority, the last activated Data Swap is used.
+When multiple Data Swaps are active simultaneously, the Data Swaps of the highest Priority are used.
 
 - Type: int
 - Default: 0
