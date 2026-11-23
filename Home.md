@@ -53,6 +53,8 @@ Damaging an enemy applies a Bio Tracker ping.
 Applies a charge speed modifier.
 ### [Damage Over Time](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DamageOverTime)
 Applies a damage over time effect. [Hit Triggers]
+### [Data Swap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DataSwap-%5BGun%5D)
+Toggles archetype and audio on a trigger.
 ### [Explosive](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/Explosive)
 Causes explosions where bullets land.
 ### [Fire Rate Mod](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/FireRateMod)
@@ -113,8 +115,6 @@ Hold the trigger to fire.
 Applies a multiplier to backstab damage.
 ### [Charge Exponent \[Melee\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/ChargeExponent-%5BMelee%5D)
 Modifies the exponent applied to melee charge attacks.
-### [Data Swap \[Gun\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/DataSwap-%5BGun%5D)
-Toggles archetype and audio on a trigger.
 ### [EMP Immunity](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EMPImmunity)
 Makes the gear immune to ExtraEnemyCustomization EMP effects.
 ### [Enforce Fire Rate \[Player\]](https://github.com/Dinorush/ExtraWeaponCustomization/wiki/EnforceFireRate-%5BPlayer%5D)
