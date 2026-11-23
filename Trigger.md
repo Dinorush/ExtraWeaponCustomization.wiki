@@ -222,11 +222,17 @@ Triggers whenever the user leaves combat.
   <summary><b>Movement Triggers (expand)</b></summary>
 <br>
 
+**Stand | Walk**\
+Triggers when standing/walking.
+
+**Stand End | Walk End**\
+Triggers when standing/walking ends.
+
 **Crouch**\
 Triggers when entering crouch.
 
-**Crouch End | Uncrouch | Stand**\
-Triggers when standing/leaving crouch.
+**Crouch End | Uncrouch**\
+Triggers when leaving crouch.
 
 **Sprint | Run**\
 Triggers when sprinting starts.
