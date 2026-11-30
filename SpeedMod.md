@@ -71,7 +71,7 @@ If triggered by hitting another player, applies the speed modifier to the player
 
 ### IsPersistent
 
-Allows this property to apply even while the property is not attached (e.g. by TempProperties).
+Allows this property to apply even while the property is not attached (e.g. by TempProperties). Does not apply to other targets when ApplyToTarget is enabled.
 
 - Alt. Names: Persistent
 - Type: bool
