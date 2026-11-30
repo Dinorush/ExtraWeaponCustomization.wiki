@@ -69,6 +69,14 @@ Updates the crosshair reticle size (when AccurateCrosshair is installed).
 - Type: bool
 - Default: true
 
+### IsPersistent
+
+Allows this property to apply even while the property is not attached (e.g. by TempProperties).
+
+- Alt. Names: Persistent
+- Type: bool
+- Default: false
+
 ### Trigger
 
 The trigger for this effect.
