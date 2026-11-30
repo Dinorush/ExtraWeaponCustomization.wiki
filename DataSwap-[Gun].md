@@ -60,6 +60,14 @@ Preserves the total bullet cost in the magazine when triggered. Otherwise, prese
 - Type: bool
 - Default: false
 
+### IsPersistent
+
+Allows this property to apply even while the property is not attached (e.g. by TempProperties).
+
+- Alt. Names: Persistent
+- Type: bool
+- Default: false
+
 ### Trigger
 
 The trigger for this trait.
