@@ -472,6 +472,7 @@ Determines how the first target is chosen.
 - Alt. Names: InitialMode
 - Default: Normal
 - Accepted Values:
+  - None: Does not perform any initial search when the projectile spawns.
   - Normal: Follows TargetPriority rules.
   - AimDir | AimDirection: Follows TargetPriority rules, but angle is determined by the user's aim.
   - AutoAim: Chooses the target locked by auto aim. If no lock exists, homing is disabled.
