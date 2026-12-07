@@ -63,6 +63,14 @@ Determines how this effect stacks with other modifier effects.
 - Type: StackType
 - Default: Multiply
 
+### IsPersistent
+
+Allows this property to apply even while the property is not attached (e.g. by TempProperties).
+
+- Alt. Names: Persistent
+- Type: bool
+- Default: false
+
 ### Trigger
 
 The trigger for this effect.
